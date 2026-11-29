@@ -16,10 +16,16 @@ import json, os, re, subprocess, sys, pathlib, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".harvest" / "api"
-CONSOLES = {"nes": 7, "snes": 3, "genesis": 1, "tg16": 8, "gba": 5, "nds": 18}
+CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": 8, "gba": 5, "nds": 18}  # genesis also matches Sega CD (9)
 KEY = os.environ.get("RA_KEY", "")
 UA = "Mozilla/5.0 (retro-gaming-journey bundle builder)"
 RELAX_UNLICENSED = False
+# Library titles whose RA name shares no useful token with ours, so scoring cannot
+# find them. Keyed by norm_title(). "Puyo Puyo 2" shipped on Genesis as "Puyo Puyo
+# Tsuu"; without this it lands on plain "Puyo Puyo", a different game.
+FORCE = {
+    "puyo puyo 2": "Puyo Puyo Tsuu",
+}
 JUNK = re.compile(r"^~|\[subset|~hack~|~prototype~|~unsolved~|~demo~|~bootleg~|translat|\(hack\)", re.I)
 
 
@@ -82,8 +88,18 @@ def score(query, cand):
         return 0
     if a == b:
         return 100
-    if b.startswith(a) or a.startswith(b) or a in b:
-        base = 40
+    if b.startswith(a):
+        # The candidate is our title plus a subtitle: "Columns III" ->
+        # "Columns III: Revenge of Columns". The right kind of extension.
+        base = 60
+    elif a.startswith(b):
+        # The candidate is a truncation of our title: "Columns III" -> "Columns",
+        # "Phantasy Star III" -> "Phantasy Star II". A *different, shorter* game, so
+        # it must never tie with the subtitle match above ("Puyo Puyo 2" is RA's
+        # "Puyo Puyo Tsuu", not plain "Puyo Puyo").
+        base = 22
+    elif a in b:
+        base = 45
     else:
         base = 0
     ta, tb = set(toks(query)), set(toks(cand))
@@ -159,16 +175,34 @@ def main(argv):
         console = CONSOLES.get(platform)
         if not console:
             continue
+        consoles = console if isinstance(console, list) else [console]
         cache_file = CACHE / f"gamelist-{platform}.json"
         if cache_file.exists():
             games = json.loads(cache_file.read_text())
         else:
-            games = api(f"API_GetGameList.php?i={console}&f=1") or []
+            games = []
+            for cid in consoles:
+                games += api(f"API_GetGameList.php?i={cid}&f=1") or []
+                time.sleep(0.3)
             cache_file.write_text(json.dumps(games))
-            time.sleep(0.3)
 
         done = miss = 0
         for title in titles:
+            forced = FORCE.get(norm_title(title))
+            if forced:
+                hits = [g for g in games if g.get("Title") == forced]
+                if hits:
+                    gfile = CACHE / f"game-{hits[0]['ID']}.json"
+                    ext = json.loads(gfile.read_text()) if gfile.exists() else (api(f"API_GetGameExtended.php?i={hits[0]['ID']}") or {})
+                    if not gfile.exists(): gfile.write_text(json.dumps(ext))
+                    rows = [{"id": a["ID"], "title": a["Title"], "desc": a.get("Description", ""),
+                             "points": int(a.get("Points") or 0), "ratio": int(a.get("TrueRatio") or 0),
+                             "type": a.get("type") or ""} for a in (ext.get("Achievements") or {}).values()]
+                    out["games"][f"{platform}|{norm_title(title)}"] = {
+                        "raId": hits[0]["ID"], "raTitle": hits[0]["Title"], "raConsole": hits[0].get("ConsoleName"),
+                        "matchScore": 100, "picks": tier(rows), "unmatched": False}
+                    done += 1
+                    continue
             best, best_score = None, 22
             for unlicensed_ok in (False, True):
                 best, best_score = match_title(title, games, unlicensed_ok)

@@ -563,8 +563,69 @@ const JOURNEY_MAPS = [
     blurb: "The NES point-and-click route — Shadowgate to Home Alone across a mystery island of " +
            "haunted mansions, neon crime cities, jungle temples and time-travel clock towers.",
   },
+
+  // SEGA Genesis: the same five-genre structure, twenty points each, built from the same
+  // template as the NES worlds. Sega CD titles ride along on the points where the disc was
+  // the only way to play it, and the point says so.
+  {
+    id: "genesis-action",
+    label: "Genesis · Action",
+    platform: "Genesis",
+    genre: "Action",
+    file: "journey-map-genesis-action.html",
+    marker: "SEGA Genesis Action",
+    sea: "#0a6f7d",
+    blurb: "The Genesis action route — Sonic to Dynamite Headdy across one coastline of casino " +
+           "night, rocket gantries, bone deserts and a castle on the ridge, twenty points in a " +
+           "single unbroken trail.",
+  },
+  {
+    id: "genesis-adventure",
+    label: "Genesis · Adventure",
+    platform: "Genesis",
+    genre: "Adventure",
+    file: "journey-map-genesis-adventure.html",
+    marker: "SEGA Genesis Adventure",
+    sea: "#1f8fa8",
+    blurb: "The Genesis adventure route — Pirates! Gold to Crusader of Centy over an island of " +
+           "jungle temples, neon piers, pirate coves and a mountainside castle.",
+  },
+  {
+    id: "genesis-rpg",
+    label: "Genesis · RPG",
+    platform: "Genesis",
+    genre: "RPG",
+    file: "journey-map-genesis-rpg.html",
+    marker: "SEGA Genesis RPG",
+    sea: "#2a6f89",
+    blurb: "The Genesis role-playing route — Phantasy Star II to Rings of Power across towers, " +
+           "desert shrines, drowned ruins and dungeon keeps, one region per game.",
+  },
+  {
+    id: "genesis-puzzle",
+    label: "Genesis · Puzzle",
+    platform: "Genesis",
+    genre: "Puzzle",
+    file: "journey-map-genesis-puzzle.html",
+    marker: "SEGA Genesis Puzzle",
+    sea: "#176d7a",
+    blurb: "The Genesis puzzle route — Columns III to Gear Works through a world of bean labs, " +
+           "marble runs, cargo yards and block temples.",
+  },
+  {
+    id: "genesis-vn",
+    label: "Genesis · Adventure Games",
+    platform: "Genesis",
+    genre: "Visual Novels / Point & Click",
+    file: "journey-map-genesis-vn.html",
+    marker: "SEGA Genesis Visual Novels",
+    sea: "#1b2a5e",
+    blurb: "The Genesis point-and-click route — Night Trap to Sewer Shark down a rainy neon " +
+           "boulevard of haunted houses, FMV studios and sandworm deserts, with the Sega CD " +
+           "points marked as such.",
+  },
 ];
-const JOURNEY_MAP_VERSION = "iter26";
+const JOURNEY_MAP_VERSION = "iter27";
 const JOURNEY_MAP_KEY = "rgj.journeyMap";
 
 function currentJourneyMap() {

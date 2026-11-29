@@ -4886,2790 +4886,6 @@
   "tg16|nadia secret of blue water": {
    "unmatched": true
   },
-  "genesis|gunstar heroes": {
-   "raId": 7,
-   "raTitle": "Gunstar Heroes",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 72420,
-     "title": "Sliding Professional",
-     "desc": "Perform the Super Slide technique",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 72402,
-     "title": "Chained Vulcan",
-     "desc": "Defeat the Hanging Gunship without taking damage on Normal difficulty or higher",
-     "points": 5,
-     "ratio": 25,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 1588,
-     "title": "Sacrifice",
-     "desc": "Complete the game on Expert difficulty",
-     "points": 50,
-     "ratio": 856,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|sonic hedgehog 2": {
-   "raId": 10,
-   "raTitle": "Sonic the Hedgehog 2",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 57,
-     "title": "Chemical Madness",
-     "desc": "Reach Chemical Plant Zone without using level select",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 56160,
-     "title": "Robotnik Sees Stars",
-     "desc": "Reach and attack the boss in Chemical Plant Zone Act 2 while under the effect of an Invincibility monitor",
-     "points": 10,
-     "ratio": 38,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 56166,
-     "title": "West Side Island Champion",
-     "desc": "Complete the game without dying or using level select",
-     "points": 50,
-     "ratio": 298,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|streets of rage 2": {
-   "raId": 3,
-   "raTitle": "Streets of Rage 2",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 91,
-     "title": "Lucky Charm",
-     "desc": "Earn a 1-Up on Normal difficulty or higher.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 87,
-     "title": "Street-Smart Scorer II",
-     "desc": "Score over 200,000 points in 1-Player mode on Normal difficulty or higher.",
-     "points": 25,
-     "ratio": 32,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 590426,
-     "title": "X Marks the Spot",
-     "desc": "Complete Stage 8 and beat the game on Hardest or Mania difficulty.",
-     "points": 50,
-     "ratio": 961,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|shinobi iii": {
-   "raId": 64,
-   "raTitle": "Shinobi III: Return of the Ninja Master",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 3100,
-     "title": "Shuriken Collector",
-     "desc": "Stockpile 100 shurikins in addition to your default amount",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 3103,
-     "title": "Hold Your Fire",
-     "desc": "Enter any round with at least 10 shurikins and complete the round without using any",
-     "points": 10,
-     "ratio": 37,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 62666,
-     "title": "At Death's Dimension",
-     "desc": "Defeat the Shadow Master without taking damage or using ninjitsu",
-     "points": 50,
-     "ratio": 652,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|contra hard corps": {
-   "raId": 120,
-   "raTitle": "Contra: Hard Corps",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4315,
-     "title": "Heavy Explosives",
-     "desc": "Collect a bomb",
-     "points": 3,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 24874,
-     "title": "Flight of the Falcon",
-     "desc": "Defeat the Yellow Airship form of the Takedda Robot without dying or using bombs",
-     "points": 10,
-     "ratio": 36,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 24840,
-     "title": "The Big Bad Wolf",
-     "desc": "Defeat Bahamut Overdrive and beat the game as Fang without picking up any weapons or bombs",
-     "points": 50,
-     "ratio": 445,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|castlevania bloodlines": {
-   "raId": 69,
-   "raTitle": "Castlevania: Bloodlines",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 3894,
-     "title": "Laser Whip",
-     "desc": "Upgrade John's whip to full power",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 238227,
-     "title": "A Quite Lively Swing",
-     "desc": "Catch the 1up in stage 2 mid-swing and reach the next screen without taking damage.",
-     "points": 5,
-     "ratio": 66,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 3900,
-     "title": "Legacy of the Vampire Killer",
-     "desc": "Complete the game on Expert without using any continues",
-     "points": 50,
-     "ratio": 628,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|golden axe ii": {
-   "raId": 87,
-   "raTitle": "Golden Axe II",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 11065,
-     "title": "Apprentice",
-     "desc": "Kill 20 Enemies in one playthrough on any difficulty",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 163834,
-     "title": "Golden Company",
-     "desc": "Beat the 11th stage of Duel mode without losing a life bar on normal difficulty or higher",
-     "points": 3,
-     "ratio": 14,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 163924,
-     "title": "Riding Through the Ruins",
-     "desc": "Finish the second stage mounting a bizarrian on normal difficulty or higher",
-     "points": 25,
-     "ratio": 237,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|rocket knight adventures": {
-   "raId": 34,
-   "raTitle": "Rocket Knight Adventures",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 13526,
-     "title": "Critical Failure",
-     "desc": "Hold on to a charge a bit too much.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 13524,
-     "title": "What a Ride",
-     "desc": "Complete stage 2. Difficulty: US-Normal+, EU & JP-Very Hard+. No level select.",
-     "points": 10,
-     "ratio": 28,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 13574,
-     "title": "Who Wants Bacon?",
-     "desc": "Complete stage 7. Difficulty: US-Hard, EU & JP-Crazy Hard",
-     "points": 50,
-     "ratio": 734,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|alien soldier": {
-   "raId": 480,
-   "raTitle": "Alien Soldier",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 13692,
-     "title": "Unlocked & Loaded",
-     "desc": "Switch Attack Modes while in-game",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 13764,
-     "title": "Croaking Calisthenics",
-     "desc": "Defeat Joker and clear Stage 06",
-     "points": 10,
-     "ratio": 25,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 13868,
-     "title": "Set the 68K Heart on Fire!",
-     "desc": "Beat the game on SUPERHARD difficulty in one session",
-     "points": 50,
-     "ratio": 491,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|comix zone": {
-   "raId": 53,
-   "raTitle": "Comix Zone",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 236034,
-     "title": "Martial Arts Specialist",
-     "desc": "Perform all special attacks by direct input only. (Custom Block or Macho Yell)",
-     "points": 1,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 236033,
-     "title": "Work Smarter, Not Harder!",
-     "desc": "In Episode 3-2 eliminate all 3 Gravis without using any attacks or items.",
-     "points": 5,
-     "ratio": 61,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 73172,
-     "title": "I Don't Need All This Stuff",
-     "desc": "Save Alissa never possessing any item or Roadkill ",
-     "points": 50,
-     "ratio": 880,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|vectorman": {
-   "raId": 25,
-   "raTitle": "Vectorman",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 111,
-     "title": "Wrong Side of the Tracks",
-     "desc": "Complete Day 2: Metalhead on Wicked difficulty or higher",
-     "points": 3,
-     "ratio": 3,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 58220,
-     "title": "Grounds of What Once Was",
-     "desc": "Complete Day 13: Dark Ruins on Wicked difficulty or higher",
-     "points": 10,
-     "ratio": 32,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 58279,
-     "title": "Vectorial Insanity",
-     "desc": "Beat the game on Insane difficulty",
-     "points": 50,
-     "ratio": 328,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|earthworm jim": {
-   "raId": 11,
-   "raTitle": "Earthworm Jim",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 86755,
-     "title": "I'm Jimmy-Helicopter",
-     "desc": "Fly a second without interruption in helicopter mode",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 86749,
-     "title": "Buttville",
-     "desc": "Complete the game [no cheat menu]",
-     "points": 5,
-     "ratio": 33,
-     "type": "win_condition",
-     "tier": "intermediate"
-    },
-    {
-     "id": 87852,
-     "title": "King of the Worms",
-     "desc": "Complete the game without dying [Normal+] [no cheat menu]",
-     "points": 50,
-     "ratio": 986,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|strider": {
-   "raId": 250,
-   "raTitle": "Strider",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1356,
-     "title": "Rings of Destruction",
-     "desc": "Collect a Dipodal Saucer",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 1362,
-     "title": "Champions of Kunaing Martial Arts",
-     "desc": "Defeat the Captain and clear Stage 2 on Hard difficulty",
-     "points": 10,
-     "ratio": 37,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 1368,
-     "title": "A Global Battle Concludes",
-     "desc": "Defeat Grand Master Meio and clear Stage 5 on Hard difficulty",
-     "points": 50,
-     "ratio": 399,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|aladdin": {
-   "raId": 2,
-   "raTitle": "Aladdin",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 11,
-     "title": "Fruity Street Rat",
-     "desc": "Collect 90 apples!",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 27229,
-     "title": "Robber's Loot",
-     "desc": "Get 50000 Points",
-     "points": 10,
-     "ratio": 25,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 10931,
-     "title": "The King of Thieves",
-     "desc": "Complete the Game on Difficult Mode.",
-     "points": 50,
-     "ratio": 174,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|mercs": {
-   "raId": 303,
-   "raTitle": "Mercs",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1251,
-     "title": "Lone Jet",
-     "desc": "Clear Mission 1 in Arcade Mode",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 1268,
-     "title": "Tech Support",
-     "desc": "Clear Mission 6 in Arcade Mode",
-     "points": 10,
-     "ratio": 42,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 1269,
-     "title": "Wolf of the Battlefield",
-     "desc": "Clear Mission 7 in Arcade mode on Hard difficulty",
-     "points": 50,
-     "ratio": 320,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|ghouls n ghosts": {
-   "raId": 212,
-   "raTitle": "Ghouls 'n Ghosts",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1568,
-     "title": "Gold Arthur",
-     "desc": "Obtain golden armor",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 27027,
-     "title": "Fight Fire with Fire",
-     "desc": "Defeat Cerberus and complete Stage 2 with the blue flame",
-     "points": 10,
-     "ratio": 33,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 27254,
-     "title": "Ultimate Victory",
-     "desc": "Defeat Lucifer without using a continue",
-     "points": 100,
-     "ratio": 1070,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|thunder force iv": {
-   "raId": 293,
-   "raTitle": "Thunder Force IV",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 25270,
-     "title": "Furious Cutter",
-     "desc": "Obtain the Blade weapon",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 25266,
-     "title": "Great Sea Power",
-     "desc": "Clear stage 6: Volbados",
-     "points": 10,
-     "ratio": 53,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 25282,
-     "title": "Legendary Hi-Score",
-     "desc": "Score over 6,000,000 points on Normal difficulty or higher",
-     "points": 50,
-     "ratio": 2714,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|splatterhouse 3": {
-   "raId": 67,
-   "raTitle": "Splatterhouse 3",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 63922,
-     "title": "Yet the Story Continues",
-     "desc": "Obtain a Book of Life",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 63933,
-     "title": "Trials of a Father",
-     "desc": "Clear Stage 3 without transforming into Mutant Rick",
-     "points": 10,
-     "ratio": 41,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 63938,
-     "title": "West Mansion's New God",
-     "desc": "Beat the game with both Jennifer and David saved on Game Master difficulty without using any continues",
-     "points": 100,
-     "ratio": 1477,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|musha": {
-   "unmatched": true
-  },
-  "genesis|dynamite headdy": {
-   "raId": 221,
-   "raTitle": "Dynamite Headdy",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 13301,
-     "title": "A Good Head on My Shoulders",
-     "desc": "Clear \"Meet HeadCase\" in Scene 2-1 and collect the Secret Bonus Point",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 13487,
-     "title": "Flight and Faces",
-     "desc": "Clear Scene 6 after collecting all 3 of the Secret Bonus Points",
-     "points": 10,
-     "ratio": 100,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 13493,
-     "title": "They Don't Pay Me Enough",
-     "desc": "Clear the post-game scene in one-hit death mode!",
-     "points": 50,
-     "ratio": 2173,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|landstalker": {
-   "raId": 561,
-   "raTitle": "Landstalker: The Treasures of King Nole",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 40,
-   "picks": [
-    {
-     "id": 19985,
-     "title": "The Sage at the Waterfall Shrine",
-     "desc": "Find and talk to Prospero",
-     "points": 3,
-     "ratio": 3,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 20050,
-     "title": "Ending",
-     "desc": "Finish the game !",
-     "points": 25,
-     "ratio": 77,
-     "type": "win_condition",
-     "tier": "intermediate"
-    },
-    {
-     "id": 20051,
-     "title": "Ending 4 life!",
-     "desc": "Finish the game without taking any life stocks!",
-     "points": 50,
-     "ratio": 885,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|beyond oasis": {
-   "raId": 143,
-   "raTitle": "Beyond Oasis",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 25977,
-     "title": "Water Fairy",
-     "desc": "Unlock Dytto the Water Spirit.",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 25988,
-     "title": "Piece of Crab Cake",
-     "desc": "Defeat Crab Nabber without taking damage.",
-     "points": 10,
-     "ratio": 40,
-     "type": "missable",
-     "tier": "intermediate"
-    },
-    {
-     "id": 26010,
-     "title": "Rank-King",
-     "desc": "Finish the game with rank 1 and no deaths.",
-     "points": 50,
-     "ratio": 318,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|crusader of centy": {
-   "raId": 1438,
-   "raTitle": "Crusader of Centy",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 28569,
-     "title": "Kitty",
-     "desc": "Recruit Cat",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 276913,
-     "title": "Beginner Sprinter",
-     "desc": "Complete the Beginner Course and obtain the Bronze Medal in 1 minute and 25 seconds (no animal buddies equipped, jumping, or Sword Throw usage; starts from entering at the world map)",
-     "points": 5,
-     "ratio": 17,
-     "type": "missable",
-     "tier": "intermediate"
-    },
-    {
-     "id": 276912,
-     "title": "Warrior of the Heavens",
-     "desc": "Release and defeat Maldra without losing health apples (Dog equipped in Slot A, no animal equipped in Slot B)",
-     "points": 25,
-     "ratio": 144,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|wonder boy in monster world": {
-   "raId": 140,
-   "raTitle": "Wonder Boy in Monster World",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4931,
-     "title": "We'll Leave the Light On for Ya",
-     "desc": "Spend a night at the Inn in Alsedo, the Fairy Village",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 49465,
-     "title": "World of Wyverns",
-     "desc": "Arrive at Begonia, the Dragon Village",
-     "points": 5,
-     "ratio": 12,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 49485,
-     "title": "Shion the Savior",
-     "desc": "Restore peace to Monster World!",
-     "points": 50,
-     "ratio": 151,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|monster world iv": {
-   "raId": 1432,
-   "raTitle": "Monster World IV",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 87590,
-     "title": "Value Of Life",
-     "desc": "Make a purchase on the little heart machine.",
-     "points": 3,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 87555,
-     "title": "How Much Is The Risk Worth?",
-     "desc": "Collect all coins in Handera Volcano.",
-     "points": 10,
-     "ratio": 51,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 87620,
-     "title": "Helpless Heart VIII - Nothing's Worth If You're Not Here",
-     "desc": "Complete Underground Fort holding a Healing Medicine without having any Blue Hearts.",
-     "points": 50,
-     "ratio": 854,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|flashback": {
-   "raId": 165,
-   "raTitle": "Flashback: The Quest for Identity",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 37436,
-     "title": "Dear Future Self",
-     "desc": "Obtain and use the Holocube",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 37459,
-     "title": "Squeak for Mercy",
-     "desc": "Obtain and equip the Exploding Mice",
-     "points": 5,
-     "ratio": 13,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 37429,
-     "title": "Final Resting Space",
-     "desc": "Complete Level 7: The Planet of Morphs, Part 2 and beat the game on Expert difficulty",
-     "points": 50,
-     "ratio": 162,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|out of this world": {
-   "raId": 136,
-   "raTitle": "Out of This World | Another World",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 54,
-   "picks": [
-    {
-     "id": 310915,
-     "title": "Welcome to Another World",
-     "desc": "Finish Level 1",
-     "points": 5,
-     "ratio": 8,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 319304,
-     "title": "Time Trial 7",
-     "desc": "Finish Level 7 in 3:00min or less",
-     "points": 5,
-     "ratio": 27,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 319307,
-     "title": "Master Time Trial",
-     "desc": "Finish the game in 30min or less",
-     "points": 25,
-     "ratio": 218,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|quackshot": {
-   "raId": 218,
-   "raTitle": "QuackShot starring Donald Duck",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 1992,
-     "title": "Hero Key",
-     "desc": "Get the Hero Key and use it",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2002,
-     "title": "Count Duckula",
-     "desc": "Defeat Count Duckula",
-     "points": 10,
-     "ratio": 14,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 60178,
-     "title": "One Shot",
-     "desc": "Beat the game without continuing",
-     "points": 25,
-     "ratio": 72,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|castle of illusion": {
-   "raId": 9,
-   "raTitle": "Castle of Illusion Starring Mickey Mouse",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 58,
-     "title": "Keeping the Doctor Away",
-     "desc": "Collect 30 apples",
-     "points": 5,
-     "ratio": 5,
-     "type": "missable",
-     "tier": "easy"
-    },
-    {
-     "id": 4318,
-     "title": "High-Scoring Mouse",
-     "desc": "Score at least 250,000 points on Normal difficulty or higher",
-     "points": 10,
-     "ratio": 26,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 4347,
-     "title": "Mighty Mouse",
-     "desc": "Rescue Minnie from Mizrabel on Hard difficulty",
-     "points": 50,
-     "ratio": 317,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|alisia dragoon": {
-   "raId": 39,
-   "raTitle": "Alisia Dragoon",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 619,
-     "title": "The Tale Begins",
-     "desc": "Traverse the forest and enter the castle",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 3463,
-     "title": "Super Ninja Bros.",
-     "desc": "Complete Stage 1 on hard difficulty",
-     "points": 10,
-     "ratio": 46,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 155515,
-     "title": "Three is Enough",
-     "desc": "Beat the game without upgrading your maximum health",
-     "points": 50,
-     "ratio": 973,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|light crusader": {
-   "raId": 207,
-   "raTitle": "Light Crusader",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 39981,
-     "title": "Floor 1",
-     "desc": "Reached the first floor",
-     "points": 5,
-     "ratio": 6,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 39993,
-     "title": "Giant Spider",
-     "desc": "Defeated the Giant Spider",
-     "points": 10,
-     "ratio": 17,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 40005,
-     "title": "Ramiah",
-     "desc": "Defeated Ramiah and viewed the ending",
-     "points": 25,
-     "ratio": 57,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|ecco dolphin": {
-   "raId": 8,
-   "raTitle": "Ecco the Dolphin",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 61,
-     "title": "Ecco Location",
-     "desc": "Sing to another dolphin",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 5698,
-     "title": "Bottlenose Snowboarding",
-     "desc": "Slide on top of ice",
-     "points": 5,
-     "ratio": 29,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 5725,
-     "title": "Flawless Fin-ish",
-     "desc": "Beat the game in one session without using any passwords",
-     "points": 50,
-     "ratio": 575,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|ecco tides of time": {
-   "raId": 1440,
-   "raTitle": "Ecco: The Tides of Time",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 267805,
-     "title": "Home Bay (Normal+)",
-     "desc": "Clear Home Bay (2 parts) in Normal or higher",
-     "points": 2,
-     "ratio": 4,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 267820,
-     "title": "Fin to Feather (Hard)",
-     "desc": "Clear Fin to Feather in Hard",
-     "points": 4,
-     "ratio": 29,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 267863,
-     "title": "City of Forever (Hard)",
-     "desc": "Clear City of Forever in Hard",
-     "points": 25,
-     "ratio": 210,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|chakan forever man": {
-   "raId": 23,
-   "raTitle": "Chakan: The Forever Man",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 119,
-     "title": "Unseen",
-     "desc": "Become invisible for the first time",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 86458,
-     "title": "Squid Ward",
-     "desc": "Terrestrial Water Plane 2: Kill all 3 squids",
-     "points": 4,
-     "ratio": 19,
-     "type": "missable",
-     "tier": "intermediate"
-    },
-    {
-     "id": 86480,
-     "title": "Death Dealer",
-     "desc": "Complete the Terrestrial and Elemental Planes on Hard",
-     "points": 50,
-     "ratio": 369,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|jurassic park": {
-   "raId": 105,
-   "raTitle": "Jurassic Park",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 159871,
-     "title": "Power Pass",
-     "desc": "Finish Power Station as Grant on any difficulty.",
-     "points": 2,
-     "ratio": 4,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 27831,
-     "title": "Sewer Saurus",
-     "desc": "Finish Jungle, Power Station, and Pumping Station without using passwords as Raptor.",
-     "points": 10,
-     "ratio": 53,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 27828,
-     "title": "Weakest Link in the Food Chain",
-     "desc": "Finish the entire game in one sitting without using passwords as Grant on Hard Mode.",
-     "points": 100,
-     "ratio": 697,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|x men 2 clone wars": {
-   "raId": 80,
-   "raTitle": "X-Men 2: Clone Wars",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 67435,
-     "title": "Siberia Level Completed",
-     "desc": "Complete Siberia level",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 73410,
-     "title": "Aquaphobia-1",
-     "desc": "Complete Savage land-3 without touching the poisonous water",
-     "points": 5,
-     "ratio": 29,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 67437,
-     "title": "You are X-man",
-     "desc": "Complete the game without losing a life",
-     "points": 50,
-     "ratio": 761,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|lost world jurassic park": {
-   "raId": 4320,
-   "raTitle": "The Lost World: Jurassic Park",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 140533,
-     "title": "Desperation Move",
-     "desc": "Solicit a premature supply drop",
-     "points": 1,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 140517,
-     "title": "Sorna Fried Chicken",
-     "desc": "[Rough Road] Bait a T-Rex to its death by intermittent electric fence",
-     "points": 3,
-     "ratio": 36,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 140510,
-     "title": "Extreme Pacifism",
-     "desc": "[Hunter Camp Sabotage] Complete the level using only the Taser or Tranquilizer Darts to damage enemies, without disabling alarms or using continues",
-     "points": 25,
-     "ratio": 510,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|pirates gold": {
-   "unmatched": true
-  },
-  "genesis|another world": {
-   "raId": 136,
-   "raTitle": "Out of This World | Another World",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 310915,
-     "title": "Welcome to Another World",
-     "desc": "Finish Level 1",
-     "points": 5,
-     "ratio": 8,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 319304,
-     "title": "Time Trial 7",
-     "desc": "Finish Level 7 in 3:00min or less",
-     "points": 5,
-     "ratio": 27,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 319307,
-     "title": "Master Time Trial",
-     "desc": "Finish the game in 30min or less",
-     "points": 25,
-     "ratio": 218,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|cadash": {
-   "raId": 6239,
-   "raTitle": "Cadash",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 52295,
-     "title": "Fighter",
-     "desc": "Reach Level 5 as the Warrior.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 52292,
-     "title": "Wizard",
-     "desc": "Reach Level 10 as the Mage.",
-     "points": 5,
-     "ratio": 9,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 52288,
-     "title": "A Mage's Miracle",
-     "desc": "Through tempest and tribulation, the Balrog is no more. These old bones shall never rest...",
-     "points": 25,
-     "ratio": 47,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|phantasy star iv": {
-   "raId": 50,
-   "raTitle": "Phantasy Star IV: The End of the Millennium",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 3807,
-     "title": "Hahn",
-     "desc": "Recruit Hahn.",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 3815,
-     "title": "Psychic Nullification",
-     "desc": "Recover the Psycho Wand.",
-     "points": 10,
-     "ratio": 16,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 161264,
-     "title": "Limit: Profound Darkness",
-     "desc": "Defeat the Profound Darkness. Combined level limit: 170 with a party of 5, or 155 with a party of 4.",
-     "points": 50,
-     "ratio": 268,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|phantasy star ii": {
-   "raId": 1436,
-   "raTitle": "Phantasy Star II",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 37689,
-     "title": "For All the Nei-sayers",
-     "desc": "Equip Nei with a weapon",
-     "points": 1,
-     "ratio": 1,
-     "type": "missable",
-     "tier": "easy"
-    },
-    {
-     "id": 45364,
-     "title": "Lend Me Your Strength",
-     "desc": "Learn Megid, Rolf's final technique",
-     "points": 5,
-     "ratio": 10,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 45382,
-     "title": "Mental Health",
-     "desc": "Defeat Mother Brain without using the Megid technique",
-     "points": 50,
-     "ratio": 104,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|phantasy star iii": {
-   "raId": 1436,
-   "raTitle": "Phantasy Star II",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 37689,
-     "title": "For All the Nei-sayers",
-     "desc": "Equip Nei with a weapon",
-     "points": 1,
-     "ratio": 1,
-     "type": "missable",
-     "tier": "easy"
-    },
-    {
-     "id": 45364,
-     "title": "Lend Me Your Strength",
-     "desc": "Learn Megid, Rolf's final technique",
-     "points": 5,
-     "ratio": 10,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 45382,
-     "title": "Mental Health",
-     "desc": "Defeat Mother Brain without using the Megid technique",
-     "points": 50,
-     "ratio": 104,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|shining force": {
-   "raId": 65,
-   "raTitle": "Shining Force",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 21144,
-     "title": "Four Hooves of Vengeance",
-     "desc": "Recruit Mae in Chapter 1",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 20728,
-     "title": "Because You Are... a Puppet",
-     "desc": "Defeat the Marionette and win the seventh battle",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 21431,
-     "title": "Light Plunges into the Darkness",
-     "desc": "Defeat the Dark Dragon and win the thirtieth and final battle",
-     "points": 25,
-     "ratio": 46,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|shining force ii": {
-   "raId": 75,
-   "raTitle": "Shining Force II",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 2694,
-     "title": "A Scam-a-Lot for Camelot",
-     "desc": "Access the hidden Configuration Mode - this will block ALL other achievements!",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2680,
-     "title": "Fast on Your Feet",
-     "desc": "Retrieve the Running Ring from Creed's Mansion",
-     "points": 10,
-     "ratio": 18,
-     "type": "missable",
-     "tier": "intermediate"
-    },
-    {
-     "id": 2723,
-     "title": "Get Thee Behind Me",
-     "desc": "Defeat Zeon in the fourty-third battle on Super difficulty",
-     "points": 50,
-     "ratio": 144,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|shining in darkness": {
-   "raId": 192,
-   "raTitle": "Shining in the Darkness",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 38181,
-     "title": "Best Be Wary, Mercenary",
-     "desc": "Rescue Gila in the Cave of Strength",
-     "points": 10,
-     "ratio": 11,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 38587,
-     "title": "Clash of Mortal Men",
-     "desc": "Defeat the Dark Knight on the fourth floor of the Labyrinth",
-     "points": 25,
-     "ratio": 44,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 38588,
-     "title": "Hiro of Thornwood",
-     "desc": "Defeat Dark Sol on the fifth floor of the Labyrinth",
-     "points": 50,
-     "ratio": 89,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|shadowrun": {
-   "raId": 4748,
-   "raTitle": "Shadowrun",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 68808,
-     "title": "And I~I Will Always Love Youuuuu",
-     "desc": "Complete any bodyguard shadowrun",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 193120,
-     "title": "Naked Snake",
-     "desc": "Complete any Shadowrun in the Fuchi Office without raising an alert or using invisibility",
-     "points": 10,
-     "ratio": 33,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 68806,
-     "title": "This One's Personal",
-     "desc": "Go to Elysia's Tomb alone and unarmed and defeat Thon and his thugs using only your bare hands, hand razors or spurs",
-     "points": 50,
-     "ratio": 186,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|sword of vermilion": {
-   "raId": 4466,
-   "raTitle": "Sword of Vermilion",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 239804,
-     "title": "Here's a Useful Map",
-     "desc": "Obtain a map of the Wyclif area.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 248889,
-     "title": "Passed His Test",
-     "desc": "Show the Crown to Bruno and get the Ring of Water.",
-     "points": 5,
-     "ratio": 17,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 251312,
-     "title": "Evil Will Never Prevail!",
-     "desc": "Defeat both forms of Tsarkon without letting your HP drop below 900.",
-     "points": 25,
-     "ratio": 152,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|warsong": {
-   "raId": 2157,
-   "raTitle": "Warsong | Langrisser: The Descendants of Light",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 40,
-   "picks": [
-    {
-     "id": 121532,
-     "title": "Before The Fall",
-     "desc": "Escape Castle Baltia in Scenario 1",
-     "points": 5,
-     "ratio": 9,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 121752,
-     "title": "Lock Up The Wolves",
-     "desc": "Protect all Citizens from any attack using only Thorne, Garett, and two other commanders in Scenario 14",
-     "points": 10,
-     "ratio": 68,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 121628,
-     "title": "Tenacious Rival",
-     "desc": "In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9",
-     "points": 50,
-     "ratio": 536,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|langrisser ii": {
-   "raId": 13454,
-   "raTitle": "Langrisser II",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 301500,
-     "title": "Smells Like Hedgehog",
-     "desc": "Grab the hidden Speedboots in Scenario 2.",
-     "points": 1,
-     "ratio": 5,
-     "type": "missable",
-     "tier": "easy"
-    },
-    {
-     "id": 301593,
-     "title": "Awaken, My Masters!",
-     "desc": "Summon Aniki.",
-     "points": 5,
-     "ratio": 67,
-     "type": "missable",
-     "tier": "intermediate"
-    },
-    {
-     "id": 301594,
-     "title": "The Tower of Death",
-     "desc": "After finishing the game, clear Hidden Scenario X4. (see notes)",
-     "points": 50,
-     "ratio": 855,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|buck rogers countdown to doomsday": {
-   "raId": 12865,
-   "raTitle": "Buck Rogers: Countdown to Doomsday",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 417841,
-     "title": "RAM Robbed of Air Superiority",
-     "desc": "Finsih the Chicagorg mission",
-     "points": 5,
-     "ratio": 26,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 418377,
-     "title": "Talon Summons You",
-     "desc": "Smash all of the consoles to disable the power plant on the pirate ship mission",
-     "points": 10,
-     "ratio": 107,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 417425,
-     "title": "You Saved Earth From the Evil Scourge of RAM",
-     "desc": "Escape the Mariposa III and finish the game",
-     "points": 25,
-     "ratio": 319,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|faery tale adventure": {
-   "raId": 9771,
-   "raTitle": "The Faery Tale Adventure",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 603042,
-     "title": "Well Prepared",
-     "desc": "Find all five hidden items in the starting village of Tambry",
-     "points": 2,
-     "ratio": 26,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 603017,
-     "title": "No Spellbook Necessary",
-     "desc": "Find the Magic Wand in the Dragon's Cave",
-     "points": 5,
-     "ratio": 159,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 603035,
-     "title": "The Path of Darkness and Evil",
-     "desc": "As Kevin, reach at least 50 Bravery and 5 or less Kindness without any password restores",
-     "points": 50,
-     "ratio": 1595,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|might and magic iii": {
-   "unmatched": true
-  },
-  "genesis|sorcerer s kingdom": {
-   "raId": 4444,
-   "raTitle": "Sorcerer's Kingdom",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 28338,
-     "title": "Magic Stone",
-     "desc": "Receive the Magic Stone from the wizard.",
-     "points": 2,
-     "ratio": 3,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 28365,
-     "title": "Wind Spirit",
-     "desc": "Free the Wind Spirit.",
-     "points": 5,
-     "ratio": 15,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 28386,
-     "title": "Light Spirit",
-     "desc": "Free the final Spirit.",
-     "points": 25,
-     "ratio": 82,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|fatal labyrinth": {
-   "raId": 99,
-   "raTitle": "Fatal Labyrinth",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 27433,
-     "title": "Thunder & Lightning Strikes",
-     "desc": "Enter the castle gate from town",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 27481,
-     "title": "Mastered Lightning Sword",
-     "desc": "Get 25 kills with the Lightning Sword",
-     "points": 5,
-     "ratio": 17,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 27438,
-     "title": "This Mission Was Too Easy",
-     "desc": "Beat the game without dying",
-     "points": 50,
-     "ratio": 306,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|rings of power": {
-   "raId": 4414,
-   "raTitle": "Rings of Power",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 543571,
-     "title": "Now You Know",
-     "desc": "Pass the tutorial, and begin the game's overarching quest.",
-     "points": 1,
-     "ratio": 8,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 543605,
-     "title": "Ship Shape",
-     "desc": "Use the ship craft for the first time.",
-     "points": 4,
-     "ratio": 63,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 543664,
-     "title": "The Rod Of Creation",
-     "desc": "Defeat Darius and reassemble the Rod of Creation",
-     "points": 25,
-     "ratio": 503,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|columns": {
-   "raId": 145,
-   "raTitle": "Columns",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 5325,
-     "title": "Baby's First Jewels",
-     "desc": "Destroy 10 jewels [Arcade mode]",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 5327,
-     "title": "For Jewels",
-     "desc": "Destroy 300 jewels [Arcade mode]",
-     "points": 10,
-     "ratio": 17,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 67040,
-     "title": "Real Pro",
-     "desc": "Get 100.000 Score at Pro Difficulty [Original mode]",
-     "points": 50,
-     "ratio": 394,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|dr robotnik s mean bean machine": {
-   "raId": 209,
-   "raTitle": "Dr. Robotnik's Mean Bean Machine",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 5504,
-     "title": "Bean Broom",
-     "desc": "Clear 50 beans in Exercise Mode.",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2960,
-     "title": "Snooping as Usual",
-     "desc": "Defeat Dr. Robotnik in Scenario Mode without using passwords.",
-     "points": 25,
-     "ratio": 62,
-     "type": "win_condition",
-     "tier": "intermediate"
-    },
-    {
-     "id": 8131,
-     "title": "Hero of Beanville",
-     "desc": "Complete the game without continuing in Scenario Mode on Hardest difficulty without using passwords.",
-     "points": 100,
-     "ratio": 986,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|puyo puyo 2": {
-   "raId": 7530,
-   "raTitle": "Puyo Puyo",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 468539,
-     "title": "Tea!",
-     "desc": "Defeat Skeleton-T in battle in Single-Player Mode.",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 473754,
-     "title": "Raging Elephant",
-     "desc": "Starting from Stage 1, defeat Zoh Daimaoh in battle in Single-Player Mode on Hardest difficulty.",
-     "points": 10,
-     "ratio": 23,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 473817,
-     "title": "Puyo Puyo Master",
-     "desc": "Clear all 13 stages without continuing on Normal or harder difficulty.",
-     "points": 50,
-     "ratio": 181,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|lost vikings": {
-   "raId": 4346,
-   "raTitle": "The Lost Vikings",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 62391,
-     "title": "First Exit",
-     "desc": "Complete level 1",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 62396,
-     "title": "Starship",
-     "desc": "Complete level 38",
-     "points": 5,
-     "ratio": 18,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 62431,
-     "title": "Wacky [NFL8] Challenge - Immortal (Single player)",
-     "desc": "Complete all Wacky levels without any restarts and deaths",
-     "points": 50,
-     "ratio": 332,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|lemmings": {
-   "unmatched": true
-  },
-  "genesis|pac attack": {
-   "raId": 4378,
-   "raTitle": "Pac-Attack",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 372494,
-     "title": "1-10 Clear",
-     "desc": "Clear Stages 1-10 in Puzzle Mode! (Using Appendix for Puzzle Mode is allowed)",
-     "points": 5,
-     "ratio": 20,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 372492,
-     "title": "Breath Of A Thousand Chomps",
-     "desc": "Defeat at least 1000 Monsters in one session of Normal Mode!",
-     "points": 10,
-     "ratio": 229,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 376660,
-     "title": "30th Anniversary Celebration",
-     "desc": "Earn 30 Levels, defeat 300 Monsters, and cancel 3 Fairies in one session of Level 300 Start in Normal Mode!",
-     "points": 50,
-     "ratio": 2638,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|shove it warehouse game": {
-   "raId": 4430,
-   "raTitle": "Shove It!",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 431407,
-     "title": "A Starting Push",
-     "desc": "Complete rooms 1 and 2.",
-     "points": 2,
-     "ratio": 2,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 432481,
-     "title": "Boxes All Around",
-     "desc": "Complete rooms 31 and 32.",
-     "points": 3,
-     "ratio": 13,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 432960,
-     "title": "Warehouse Warrior",
-     "desc": "Complete rooms 159 and 160.",
-     "points": 10,
-     "ratio": 75,
-     "type": "progression",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|zoom": {
-   "raId": 1355,
-   "raTitle": "Zoom!",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 570422,
-     "title": "Hourglass 100%",
-     "desc": "Complete level 1X1 without using a feather",
-     "points": 1,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 624052,
-     "title": "Wombo Combo",
-     "desc": "Get an 8x multiplier combo or higher",
-     "points": 10,
-     "ratio": 84,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 624046,
-     "title": "Come on, Boy!",
-     "desc": "Reach the max score of 999,990 points before level 2X1 on the first loop",
-     "points": 50,
-     "ratio": 3568,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|klax": {
-   "unmatched": true
-  },
-  "genesis|marble madness": {
-   "raId": 176,
-   "raTitle": "Marble Madness",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 155725,
-     "title": "What Are You Waiting For?",
-     "desc": "Don't be shy, go for it!",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 155716,
-     "title": "40k",
-     "desc": "Score more than 40.000 points (normal or hard).",
-     "points": 10,
-     "ratio": 24,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 155720,
-     "title": "Balls of Steel",
-     "desc": "Complete the game with less than 3 deaths (normal or hard).",
-     "points": 25,
-     "ratio": 308,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|flicky": {
-   "raId": 59,
-   "raTitle": "Flicky",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 183,
-     "title": "Out of the Nest",
-     "desc": "Beat the initial high score of 100,000",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 5489,
-     "title": "No Omelette for You",
-     "desc": "Catch every Chirp in Round 35",
-     "points": 10,
-     "ratio": 34,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 5481,
-     "title": "Flew the Coop",
-     "desc": "Beat the game",
-     "points": 50,
-     "ratio": 268,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|blockout": {
-   "unmatched": true
-  },
-  "genesis|trampoline terror": {
-   "raId": 4481,
-   "raTitle": "Trampoline Terror!",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 107855,
-     "title": "Fully Loaded",
-     "desc": "Have 4 P-Balls at once.",
-     "points": 5,
-     "ratio": 11,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 107844,
-     "title": "Prismatic Chaser V",
-     "desc": "On Stage 17, beat the stage while never triggering the same color twice in a row. (Normal Difficulty)",
-     "points": 5,
-     "ratio": 148,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 107854,
-     "title": "Evil Commander Destroyed!",
-     "desc": "Defeat the final boss and beat the game without dying. (Normal, No Level Select)",
-     "points": 50,
-     "ratio": 2206,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|bonanza bros": {
-   "raId": 4123,
-   "raTitle": "Bonanza Bros.",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 8522,
-     "title": "Rejecting Company",
-     "desc": "Beat Company on any difficulty",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 8541,
-     "title": "Mutiny! (Hard)",
-     "desc": "Beat Deluxe Liner on hard difficulty",
-     "points": 10,
-     "ratio": 20,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 8546,
-     "title": "Legendary Thief",
-     "desc": "Beat the game on hard difficulty without having lost a continue",
-     "points": 50,
-     "ratio": 158,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|columns iii": {
-   "raId": 145,
-   "raTitle": "Columns",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 5325,
-     "title": "Baby's First Jewels",
-     "desc": "Destroy 10 jewels [Arcade mode]",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 5327,
-     "title": "For Jewels",
-     "desc": "Destroy 300 jewels [Arcade mode]",
-     "points": 10,
-     "ratio": 17,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 67040,
-     "title": "Real Pro",
-     "desc": "Get 100.000 Score at Pro Difficulty [Original mode]",
-     "points": 50,
-     "ratio": 394,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|mega bomberman": {
-   "raId": 494,
-   "raTitle": "Mega Bomberman",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 35184,
-     "title": "Fire in the Hole",
-     "desc": "Get the Max With Fire Power",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 42434,
-     "title": "Bomber Belmont",
-     "desc": "Clear every stage in Area 4 and defeat the Crankin' Castle Boss (single session)",
-     "points": 10,
-     "ratio": 26,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 356343,
-     "title": "Scott Bomber vs. the World",
-     "desc": "Win a tag match with a team of one human against 3 CPUs on any battle map (must be a first to five wins)",
-     "points": 25,
-     "ratio": 121,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|krush kill n destroy": {
-   "unmatched": true
-  },
-  "genesis|paperboy": {
-   "raId": 177,
-   "raTitle": "Paperboy",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1683,
-     "title": "Show-off",
-     "desc": "Complete the Training Course",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 1684,
-     "title": "Entrepreneur",
-     "desc": "Earn over 50000 points",
-     "points": 10,
-     "ratio": 44,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 1688,
-     "title": "Hard Way",
-     "desc": "Complete a Week of Deliveries on Hard Way",
-     "points": 50,
-     "ratio": 661,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|ultimate q bert": {
-   "raId": 22299,
-   "raTitle": "~Homebrew~ Mega Q*bert",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 24,
-   "picks": [
-    {
-     "id": 532186,
-     "title": "Tricking Coily",
-     "desc": "Make Coily fall off the Stage",
-     "points": 1,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 530777,
-     "title": "Not 100% Like the Arcade Version",
-     "desc": "Complete Level 3 on Arcade Mode",
-     "points": 5,
-     "ratio": 174,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 531034,
-     "title": "What the !#?@! Is He Accomplishing?",
-     "desc": "Complete Level 9! on Big Pyramid Mode",
-     "points": 50,
-     "ratio": 6881,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|gear works": {
-   "unmatched": true
-  },
-  "genesis|snatcher": {
-   "unmatched": true
-  },
-  "genesis|scooby doo mystery": {
-   "raId": 118,
-   "raTitle": "Scooby-Doo Mystery",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 179949,
-     "title": "The Cold Shoulder",
-     "desc": "Like, chill with the snowman for a bit, dude",
-     "points": 1,
-     "ratio": 1,
-     "type": "missable",
-     "tier": "easy"
-    },
-    {
-     "id": 179957,
-     "title": "Zoinks!",
-     "desc": "Find and rescue Uncle Blake",
-     "points": 5,
-     "ratio": 8,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 179975,
-     "title": "Scooooby Dooby Doooo!",
-     "desc": "Solve the Ha Ha Carnival mystery in under 30 minutes",
-     "points": 25,
-     "ratio": 61,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|king s quest v": {
-   "raId": 3175,
-   "raTitle": "King's Bounty: The Conqueror's Quest",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 36,
-   "picks": [
-    {
-     "id": 7641,
-     "title": "One Ring to Rule Them All",
-     "desc": "Find the Ring of Heroism artifact in Continentia",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 7658,
-     "title": "The Fallen Prince",
-     "desc": "Defeat and imprison Prince Barrowpine",
-     "points": 10,
-     "ratio": 30,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 7726,
-     "title": "The Ultimate Achievement",
-     "desc": "All villains, artifacts and the sceptre in impossible mode",
-     "points": 50,
-     "ratio": 293,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|phantasy star text adventures": {
-   "raId": 408,
-   "raTitle": "Phantasy Star II: Text Adventures",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 54,
-   "picks": [
-    {
-     "id": 525731,
-     "title": "[Amia] Itsamiamia!",
-     "desc": "Defeat the bat and find a mushroom.",
-     "points": 1,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 525716,
-     "title": "[Huey] Prince Nez",
-     "desc": "Sneak past the troublesome students.",
-     "points": 2,
-     "ratio": 14,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 525729,
-     "title": "[Kinds] Coolio, I Guess",
-     "desc": "Complete Kinds's Adventure.",
-     "points": 10,
-     "ratio": 74,
-     "type": "progression",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|maniac mansion": {
-   "unmatched": true
-  },
-  "genesis|valis iii": {
-   "raId": 2268,
-   "raTitle": "Valis III",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4997,
-     "title": "Turn Up the Heat",
-     "desc": "Collect the Flame spell.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 331365,
-     "title": "Human World Handicap",
-     "desc": "Complete Act 1 without collecting any Power-Up or Charging Speed pickups. (No level select cheat)",
-     "points": 5,
-     "ratio": 35,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 331382,
-     "title": "Champion of Dreamland",
-     "desc": "Finish the game without continuing. (No level select cheat)",
-     "points": 50,
-     "ratio": 790,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|willy beamish": {
-   "unmatched": true
-  },
-  "genesis|rise of dragon": {
-   "unmatched": true
-  },
-  "genesis|monkey island": {
-   "raId": 8598,
-   "raTitle": "Cutthroat Island",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 26,
-   "picks": [
-    {
-     "id": 557338,
-     "title": "Swashbuckling Beginning!",
-     "desc": "Clear \"His Majesty's Prison\"",
-     "points": 5,
-     "ratio": 15,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 557340,
-     "title": "Downtown Riot",
-     "desc": "Clear \"Spittalfield\"",
-     "points": 5,
-     "ratio": 108,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 557362,
-     "title": "A Flawless Final Showdown",
-     "desc": "As Morgan, defeat the final boss in \"Sea Battle\" without taking damage",
-     "points": 25,
-     "ratio": 1245,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|terminator cd": {
-   "raId": 544,
-   "raTitle": "The Terminator",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 245935,
-     "title": "Now We're Talking",
-     "desc": "Find a machine gun in the first level",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 245933,
-     "title": "Metal Fatigue",
-     "desc": "Beat the game by killing Terminator in the factory (normal or higher difficulty)",
-     "points": 10,
-     "ratio": 24,
-     "type": "win_condition",
-     "tier": "intermediate"
-    },
-    {
-     "id": 245946,
-     "title": "Every Second Counts",
-     "desc": "Beat the game in 8 minutes 30 seconds or less",
-     "points": 50,
-     "ratio": 197,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|dune": {
-   "raId": 4239,
-   "raTitle": "DUNE: The Battle for Arrakis",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 66013,
-     "title": "Sand Snake",
-     "desc": "Complete level 1   (Music is on)",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 66050,
-     "title": "Earn 15000 credits",
-     "desc": "Have 15000 credits   (Start with music is on)",
-     "points": 5,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 66043,
-     "title": "9 - Ordos Challenge - All your base belongs to us",
-     "desc": "Complete level 9-Ord destroying no more than 16 enemy structures   (Music is on)",
-     "points": 50,
-     "ratio": 233,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|dracula unleashed": {
-   "unmatched": true
-  },
-  "genesis|night trap": {
-   "unmatched": true
-  },
-  "genesis|sewer shark": {
-   "raId": 2267,
-   "raTitle": "Fire Shark",
-   "raConsole": "Genesis/Mega Drive",
-   "matchScore": 26,
-   "picks": [
-    {
-     "id": 447371,
-     "title": "New High Score",
-     "desc": "Beat the default high score of 132500 points",
-     "points": 3,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 447356,
-     "title": "Mobile Command",
-     "desc": "Complete Stage 2 on Hard difficulty",
-     "points": 10,
-     "ratio": 51,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 447372,
-     "title": "Fire Shark Ace",
-     "desc": "Beat stages 1 to 10 without using continues on Normal or Hard difficulty",
-     "points": 50,
-     "ratio": 735,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "genesis|ground zero texas": {
-   "unmatched": true
-  },
-  "genesis|double switch": {
-   "unmatched": true
-  },
   "snes|super metroid": {
    "raId": 236,
    "raTitle": "Super Metroid",
@@ -16679,6 +13895,3087 @@
      "desc": "Complete the case with 80% or more health left [Episode 5]",
      "points": 10,
      "ratio": 18,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|gunstar heroes": {
+   "raId": 7,
+   "raTitle": "Gunstar Heroes",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 72420,
+     "title": "Sliding Professional",
+     "desc": "Perform the Super Slide technique",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 72402,
+     "title": "Chained Vulcan",
+     "desc": "Defeat the Hanging Gunship without taking damage on Normal difficulty or higher",
+     "points": 5,
+     "ratio": 25,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 1588,
+     "title": "Sacrifice",
+     "desc": "Complete the game on Expert difficulty",
+     "points": 50,
+     "ratio": 856,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|sonic hedgehog 2": {
+   "raId": 10,
+   "raTitle": "Sonic the Hedgehog 2",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 57,
+     "title": "Chemical Madness",
+     "desc": "Reach Chemical Plant Zone without using level select",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 56160,
+     "title": "Robotnik Sees Stars",
+     "desc": "Reach and attack the boss in Chemical Plant Zone Act 2 while under the effect of an Invincibility monitor",
+     "points": 10,
+     "ratio": 38,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 56166,
+     "title": "West Side Island Champion",
+     "desc": "Complete the game without dying or using level select",
+     "points": 50,
+     "ratio": 298,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|streets of rage 2": {
+   "raId": 3,
+   "raTitle": "Streets of Rage 2",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 91,
+     "title": "Lucky Charm",
+     "desc": "Earn a 1-Up on Normal difficulty or higher.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 87,
+     "title": "Street-Smart Scorer II",
+     "desc": "Score over 200,000 points in 1-Player mode on Normal difficulty or higher.",
+     "points": 25,
+     "ratio": 32,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 590426,
+     "title": "X Marks the Spot",
+     "desc": "Complete Stage 8 and beat the game on Hardest or Mania difficulty.",
+     "points": 50,
+     "ratio": 961,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|shinobi iii": {
+   "raId": 64,
+   "raTitle": "Shinobi III: Return of the Ninja Master",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 3100,
+     "title": "Shuriken Collector",
+     "desc": "Stockpile 100 shurikins in addition to your default amount",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 3103,
+     "title": "Hold Your Fire",
+     "desc": "Enter any round with at least 10 shurikins and complete the round without using any",
+     "points": 10,
+     "ratio": 37,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 62666,
+     "title": "At Death's Dimension",
+     "desc": "Defeat the Shadow Master without taking damage or using ninjitsu",
+     "points": 50,
+     "ratio": 652,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|contra hard corps": {
+   "raId": 120,
+   "raTitle": "Contra: Hard Corps",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4315,
+     "title": "Heavy Explosives",
+     "desc": "Collect a bomb",
+     "points": 3,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 24874,
+     "title": "Flight of the Falcon",
+     "desc": "Defeat the Yellow Airship form of the Takedda Robot without dying or using bombs",
+     "points": 10,
+     "ratio": 36,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 24840,
+     "title": "The Big Bad Wolf",
+     "desc": "Defeat Bahamut Overdrive and beat the game as Fang without picking up any weapons or bombs",
+     "points": 50,
+     "ratio": 445,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|castlevania bloodlines": {
+   "raId": 69,
+   "raTitle": "Castlevania: Bloodlines",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 3894,
+     "title": "Laser Whip",
+     "desc": "Upgrade John's whip to full power",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 238227,
+     "title": "A Quite Lively Swing",
+     "desc": "Catch the 1up in stage 2 mid-swing and reach the next screen without taking damage.",
+     "points": 5,
+     "ratio": 66,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 3900,
+     "title": "Legacy of the Vampire Killer",
+     "desc": "Complete the game on Expert without using any continues",
+     "points": 50,
+     "ratio": 628,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|golden axe ii": {
+   "raId": 87,
+   "raTitle": "Golden Axe II",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 11065,
+     "title": "Apprentice",
+     "desc": "Kill 20 Enemies in one playthrough on any difficulty",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 163834,
+     "title": "Golden Company",
+     "desc": "Beat the 11th stage of Duel mode without losing a life bar on normal difficulty or higher",
+     "points": 3,
+     "ratio": 14,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 163924,
+     "title": "Riding Through the Ruins",
+     "desc": "Finish the second stage mounting a bizarrian on normal difficulty or higher",
+     "points": 25,
+     "ratio": 237,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|rocket knight adventures": {
+   "raId": 34,
+   "raTitle": "Rocket Knight Adventures",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 13526,
+     "title": "Critical Failure",
+     "desc": "Hold on to a charge a bit too much.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 13524,
+     "title": "What a Ride",
+     "desc": "Complete stage 2. Difficulty: US-Normal+, EU & JP-Very Hard+. No level select.",
+     "points": 10,
+     "ratio": 28,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 13574,
+     "title": "Who Wants Bacon?",
+     "desc": "Complete stage 7. Difficulty: US-Hard, EU & JP-Crazy Hard",
+     "points": 50,
+     "ratio": 734,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|alien soldier": {
+   "raId": 480,
+   "raTitle": "Alien Soldier",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 13692,
+     "title": "Unlocked & Loaded",
+     "desc": "Switch Attack Modes while in-game",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 13764,
+     "title": "Croaking Calisthenics",
+     "desc": "Defeat Joker and clear Stage 06",
+     "points": 10,
+     "ratio": 25,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 13868,
+     "title": "Set the 68K Heart on Fire!",
+     "desc": "Beat the game on SUPERHARD difficulty in one session",
+     "points": 50,
+     "ratio": 491,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|comix zone": {
+   "raId": 53,
+   "raTitle": "Comix Zone",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 236034,
+     "title": "Martial Arts Specialist",
+     "desc": "Perform all special attacks by direct input only. (Custom Block or Macho Yell)",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 236033,
+     "title": "Work Smarter, Not Harder!",
+     "desc": "In Episode 3-2 eliminate all 3 Gravis without using any attacks or items.",
+     "points": 5,
+     "ratio": 61,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 73172,
+     "title": "I Don't Need All This Stuff",
+     "desc": "Save Alissa never possessing any item or Roadkill ",
+     "points": 50,
+     "ratio": 880,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|vectorman": {
+   "raId": 25,
+   "raTitle": "Vectorman",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 111,
+     "title": "Wrong Side of the Tracks",
+     "desc": "Complete Day 2: Metalhead on Wicked difficulty or higher",
+     "points": 3,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 58220,
+     "title": "Grounds of What Once Was",
+     "desc": "Complete Day 13: Dark Ruins on Wicked difficulty or higher",
+     "points": 10,
+     "ratio": 32,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 58279,
+     "title": "Vectorial Insanity",
+     "desc": "Beat the game on Insane difficulty",
+     "points": 50,
+     "ratio": 328,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|earthworm jim": {
+   "raId": 11,
+   "raTitle": "Earthworm Jim",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 86755,
+     "title": "I'm Jimmy-Helicopter",
+     "desc": "Fly a second without interruption in helicopter mode",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 86749,
+     "title": "Buttville",
+     "desc": "Complete the game [no cheat menu]",
+     "points": 5,
+     "ratio": 33,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 87852,
+     "title": "King of the Worms",
+     "desc": "Complete the game without dying [Normal+] [no cheat menu]",
+     "points": 50,
+     "ratio": 986,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|strider": {
+   "raId": 250,
+   "raTitle": "Strider",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1356,
+     "title": "Rings of Destruction",
+     "desc": "Collect a Dipodal Saucer",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 1362,
+     "title": "Champions of Kunaing Martial Arts",
+     "desc": "Defeat the Captain and clear Stage 2 on Hard difficulty",
+     "points": 10,
+     "ratio": 37,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 1368,
+     "title": "A Global Battle Concludes",
+     "desc": "Defeat Grand Master Meio and clear Stage 5 on Hard difficulty",
+     "points": 50,
+     "ratio": 399,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|aladdin": {
+   "raId": 2,
+   "raTitle": "Aladdin",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 11,
+     "title": "Fruity Street Rat",
+     "desc": "Collect 90 apples!",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 27229,
+     "title": "Robber's Loot",
+     "desc": "Get 50000 Points",
+     "points": 10,
+     "ratio": 25,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 10931,
+     "title": "The King of Thieves",
+     "desc": "Complete the Game on Difficult Mode.",
+     "points": 50,
+     "ratio": 174,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|mercs": {
+   "raId": 303,
+   "raTitle": "Mercs",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1251,
+     "title": "Lone Jet",
+     "desc": "Clear Mission 1 in Arcade Mode",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 1268,
+     "title": "Tech Support",
+     "desc": "Clear Mission 6 in Arcade Mode",
+     "points": 10,
+     "ratio": 42,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 1269,
+     "title": "Wolf of the Battlefield",
+     "desc": "Clear Mission 7 in Arcade mode on Hard difficulty",
+     "points": 50,
+     "ratio": 320,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|ghouls n ghosts": {
+   "raId": 212,
+   "raTitle": "Ghouls 'n Ghosts",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1568,
+     "title": "Gold Arthur",
+     "desc": "Obtain golden armor",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 27027,
+     "title": "Fight Fire with Fire",
+     "desc": "Defeat Cerberus and complete Stage 2 with the blue flame",
+     "points": 10,
+     "ratio": 33,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 27254,
+     "title": "Ultimate Victory",
+     "desc": "Defeat Lucifer without using a continue",
+     "points": 100,
+     "ratio": 1070,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|thunder force iv": {
+   "raId": 293,
+   "raTitle": "Thunder Force IV",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 25270,
+     "title": "Furious Cutter",
+     "desc": "Obtain the Blade weapon",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 25266,
+     "title": "Great Sea Power",
+     "desc": "Clear stage 6: Volbados",
+     "points": 10,
+     "ratio": 53,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 25282,
+     "title": "Legendary Hi-Score",
+     "desc": "Score over 6,000,000 points on Normal difficulty or higher",
+     "points": 50,
+     "ratio": 2714,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|splatterhouse 3": {
+   "raId": 67,
+   "raTitle": "Splatterhouse 3",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 63922,
+     "title": "Yet the Story Continues",
+     "desc": "Obtain a Book of Life",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 63933,
+     "title": "Trials of a Father",
+     "desc": "Clear Stage 3 without transforming into Mutant Rick",
+     "points": 10,
+     "ratio": 41,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 63938,
+     "title": "West Mansion's New God",
+     "desc": "Beat the game with both Jennifer and David saved on Game Master difficulty without using any continues",
+     "points": 100,
+     "ratio": 1477,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|musha": {
+   "unmatched": true
+  },
+  "genesis|dynamite headdy": {
+   "raId": 221,
+   "raTitle": "Dynamite Headdy",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 13301,
+     "title": "A Good Head on My Shoulders",
+     "desc": "Clear \"Meet HeadCase\" in Scene 2-1 and collect the Secret Bonus Point",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 13487,
+     "title": "Flight and Faces",
+     "desc": "Clear Scene 6 after collecting all 3 of the Secret Bonus Points",
+     "points": 10,
+     "ratio": 100,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 13493,
+     "title": "They Don't Pay Me Enough",
+     "desc": "Clear the post-game scene in one-hit death mode!",
+     "points": 50,
+     "ratio": 2173,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|pirates gold": {
+   "unmatched": true
+  },
+  "genesis|beyond oasis": {
+   "raId": 143,
+   "raTitle": "Beyond Oasis",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 25977,
+     "title": "Water Fairy",
+     "desc": "Unlock Dytto the Water Spirit.",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 25988,
+     "title": "Piece of Crab Cake",
+     "desc": "Defeat Crab Nabber without taking damage.",
+     "points": 10,
+     "ratio": 40,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 26010,
+     "title": "Rank-King",
+     "desc": "Finish the game with rank 1 and no deaths.",
+     "points": 50,
+     "ratio": 318,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|monster world iv": {
+   "raId": 1432,
+   "raTitle": "Monster World IV",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 87590,
+     "title": "Value Of Life",
+     "desc": "Make a purchase on the little heart machine.",
+     "points": 3,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 87555,
+     "title": "How Much Is The Risk Worth?",
+     "desc": "Collect all coins in Handera Volcano.",
+     "points": 10,
+     "ratio": 51,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 87620,
+     "title": "Helpless Heart VIII - Nothing's Worth If You're Not Here",
+     "desc": "Complete Underground Fort holding a Healing Medicine without having any Blue Hearts.",
+     "points": 50,
+     "ratio": 854,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|wonder boy in monster world": {
+   "raId": 140,
+   "raTitle": "Wonder Boy in Monster World",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4931,
+     "title": "We'll Leave the Light On for Ya",
+     "desc": "Spend a night at the Inn in Alsedo, the Fairy Village",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 49465,
+     "title": "World of Wyverns",
+     "desc": "Arrive at Begonia, the Dragon Village",
+     "points": 5,
+     "ratio": 12,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 49485,
+     "title": "Shion the Savior",
+     "desc": "Restore peace to Monster World!",
+     "points": 50,
+     "ratio": 151,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|landstalker": {
+   "raId": 561,
+   "raTitle": "Landstalker: The Treasures of King Nole",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 60,
+   "picks": [
+    {
+     "id": 19985,
+     "title": "The Sage at the Waterfall Shrine",
+     "desc": "Find and talk to Prospero",
+     "points": 3,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 20050,
+     "title": "Ending",
+     "desc": "Finish the game !",
+     "points": 25,
+     "ratio": 77,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 20051,
+     "title": "Ending 4 life!",
+     "desc": "Finish the game without taking any life stocks!",
+     "points": 50,
+     "ratio": 885,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|flashback": {
+   "raId": 165,
+   "raTitle": "Flashback: The Quest for Identity",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 37436,
+     "title": "Dear Future Self",
+     "desc": "Obtain and use the Holocube",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 37459,
+     "title": "Squeak for Mercy",
+     "desc": "Obtain and equip the Exploding Mice",
+     "points": 5,
+     "ratio": 13,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 37429,
+     "title": "Final Resting Space",
+     "desc": "Complete Level 7: The Planet of Morphs, Part 2 and beat the game on Expert difficulty",
+     "points": 50,
+     "ratio": 162,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|out of this world": {
+   "raId": 136,
+   "raTitle": "Out of This World | Another World",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 310915,
+     "title": "Welcome to Another World",
+     "desc": "Finish Level 1",
+     "points": 5,
+     "ratio": 8,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 319304,
+     "title": "Time Trial 7",
+     "desc": "Finish Level 7 in 3:00min or less",
+     "points": 5,
+     "ratio": 27,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 319307,
+     "title": "Master Time Trial",
+     "desc": "Finish the game in 30min or less",
+     "points": 25,
+     "ratio": 218,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|quackshot": {
+   "raId": 218,
+   "raTitle": "QuackShot starring Donald Duck",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 1992,
+     "title": "Hero Key",
+     "desc": "Get the Hero Key and use it",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2002,
+     "title": "Count Duckula",
+     "desc": "Defeat Count Duckula",
+     "points": 10,
+     "ratio": 14,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 60178,
+     "title": "One Shot",
+     "desc": "Beat the game without continuing",
+     "points": 25,
+     "ratio": 72,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|castle of illusion": {
+   "raId": 9,
+   "raTitle": "Castle of Illusion Starring Mickey Mouse",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 58,
+     "title": "Keeping the Doctor Away",
+     "desc": "Collect 30 apples",
+     "points": 5,
+     "ratio": 5,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 4318,
+     "title": "High-Scoring Mouse",
+     "desc": "Score at least 250,000 points on Normal difficulty or higher",
+     "points": 10,
+     "ratio": 26,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 4347,
+     "title": "Mighty Mouse",
+     "desc": "Rescue Minnie from Mizrabel on Hard difficulty",
+     "points": 50,
+     "ratio": 317,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|alisia dragoon": {
+   "raId": 39,
+   "raTitle": "Alisia Dragoon",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 619,
+     "title": "The Tale Begins",
+     "desc": "Traverse the forest and enter the castle",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 3463,
+     "title": "Super Ninja Bros.",
+     "desc": "Complete Stage 1 on hard difficulty",
+     "points": 10,
+     "ratio": 46,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 155515,
+     "title": "Three is Enough",
+     "desc": "Beat the game without upgrading your maximum health",
+     "points": 50,
+     "ratio": 973,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|light crusader": {
+   "raId": 207,
+   "raTitle": "Light Crusader",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 39981,
+     "title": "Floor 1",
+     "desc": "Reached the first floor",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 39993,
+     "title": "Giant Spider",
+     "desc": "Defeated the Giant Spider",
+     "points": 10,
+     "ratio": 17,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 40005,
+     "title": "Ramiah",
+     "desc": "Defeated Ramiah and viewed the ending",
+     "points": 25,
+     "ratio": 57,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|ecco dolphin": {
+   "raId": 8,
+   "raTitle": "Ecco the Dolphin",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 61,
+     "title": "Ecco Location",
+     "desc": "Sing to another dolphin",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 5698,
+     "title": "Bottlenose Snowboarding",
+     "desc": "Slide on top of ice",
+     "points": 5,
+     "ratio": 29,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 5725,
+     "title": "Flawless Fin-ish",
+     "desc": "Beat the game in one session without using any passwords",
+     "points": 50,
+     "ratio": 575,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|ecco tides of time": {
+   "raId": 1440,
+   "raTitle": "Ecco: The Tides of Time",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 267805,
+     "title": "Home Bay (Normal+)",
+     "desc": "Clear Home Bay (2 parts) in Normal or higher",
+     "points": 2,
+     "ratio": 4,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 267820,
+     "title": "Fin to Feather (Hard)",
+     "desc": "Clear Fin to Feather in Hard",
+     "points": 4,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 267863,
+     "title": "City of Forever (Hard)",
+     "desc": "Clear City of Forever in Hard",
+     "points": 25,
+     "ratio": 210,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|chakan forever man": {
+   "raId": 23,
+   "raTitle": "Chakan: The Forever Man",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 119,
+     "title": "Unseen",
+     "desc": "Become invisible for the first time",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 86458,
+     "title": "Squid Ward",
+     "desc": "Terrestrial Water Plane 2: Kill all 3 squids",
+     "points": 4,
+     "ratio": 19,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 86480,
+     "title": "Death Dealer",
+     "desc": "Complete the Terrestrial and Elemental Planes on Hard",
+     "points": 50,
+     "ratio": 369,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|jurassic park": {
+   "raId": 105,
+   "raTitle": "Jurassic Park",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 159871,
+     "title": "Power Pass",
+     "desc": "Finish Power Station as Grant on any difficulty.",
+     "points": 2,
+     "ratio": 4,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 27831,
+     "title": "Sewer Saurus",
+     "desc": "Finish Jungle, Power Station, and Pumping Station without using passwords as Raptor.",
+     "points": 10,
+     "ratio": 53,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 27828,
+     "title": "Weakest Link in the Food Chain",
+     "desc": "Finish the entire game in one sitting without using passwords as Grant on Hard Mode.",
+     "points": 100,
+     "ratio": 697,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|x men 2 clone wars": {
+   "raId": 80,
+   "raTitle": "X-Men 2: Clone Wars",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 67435,
+     "title": "Siberia Level Completed",
+     "desc": "Complete Siberia level",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 73410,
+     "title": "Aquaphobia-1",
+     "desc": "Complete Savage land-3 without touching the poisonous water",
+     "points": 5,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 67437,
+     "title": "You are X-man",
+     "desc": "Complete the game without losing a life",
+     "points": 50,
+     "ratio": 761,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|lost world jurassic park": {
+   "raId": 4320,
+   "raTitle": "The Lost World: Jurassic Park",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 140533,
+     "title": "Desperation Move",
+     "desc": "Solicit a premature supply drop",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 140517,
+     "title": "Sorna Fried Chicken",
+     "desc": "[Rough Road] Bait a T-Rex to its death by intermittent electric fence",
+     "points": 3,
+     "ratio": 36,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 140510,
+     "title": "Extreme Pacifism",
+     "desc": "[Hunter Camp Sabotage] Complete the level using only the Taser or Tranquilizer Darts to damage enemies, without disabling alarms or using continues",
+     "points": 25,
+     "ratio": 510,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|cadash": {
+   "raId": 6239,
+   "raTitle": "Cadash",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 52295,
+     "title": "Fighter",
+     "desc": "Reach Level 5 as the Warrior.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 52292,
+     "title": "Wizard",
+     "desc": "Reach Level 10 as the Mage.",
+     "points": 5,
+     "ratio": 9,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 52288,
+     "title": "A Mage's Miracle",
+     "desc": "Through tempest and tribulation, the Balrog is no more. These old bones shall never rest...",
+     "points": 25,
+     "ratio": 47,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|starflight": {
+   "raId": 4456,
+   "raTitle": "Starflight",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 396703,
+     "title": "A Song About What Was",
+     "desc": "Encounter a Minstrel and listen to their poem.",
+     "points": 1,
+     "ratio": 7,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 396706,
+     "title": "Envoy of Arth",
+     "desc": "Encounter all alien civilizations in one session.",
+     "points": 3,
+     "ratio": 50,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 396719,
+     "title": "Float Like a Buttlerfly, Sting Like a Bee",
+     "desc": "Destroy an 8 ship Uhlek battlegroup without enabling your shields.",
+     "points": 25,
+     "ratio": 374,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|crusader of centy": {
+   "raId": 1438,
+   "raTitle": "Crusader of Centy",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 28569,
+     "title": "Kitty",
+     "desc": "Recruit Cat",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 276913,
+     "title": "Beginner Sprinter",
+     "desc": "Complete the Beginner Course and obtain the Bronze Medal in 1 minute and 25 seconds (no animal buddies equipped, jumping, or Sword Throw usage; starts from entering at the world map)",
+     "points": 5,
+     "ratio": 17,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 276912,
+     "title": "Warrior of the Heavens",
+     "desc": "Release and defeat Maldra without losing health apples (Dog equipped in Slot A, no animal equipped in Slot B)",
+     "points": 25,
+     "ratio": 144,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|phantasy star ii": {
+   "raId": 1436,
+   "raTitle": "Phantasy Star II",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 37689,
+     "title": "For All the Nei-sayers",
+     "desc": "Equip Nei with a weapon",
+     "points": 1,
+     "ratio": 1,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 45364,
+     "title": "Lend Me Your Strength",
+     "desc": "Learn Megid, Rolf's final technique",
+     "points": 5,
+     "ratio": 10,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 45382,
+     "title": "Mental Health",
+     "desc": "Defeat Mother Brain without using the Megid technique",
+     "points": 50,
+     "ratio": 104,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|phantasy star iv": {
+   "raId": 50,
+   "raTitle": "Phantasy Star IV: The End of the Millennium",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 3807,
+     "title": "Hahn",
+     "desc": "Recruit Hahn.",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 3815,
+     "title": "Psychic Nullification",
+     "desc": "Recover the Psycho Wand.",
+     "points": 10,
+     "ratio": 16,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 161264,
+     "title": "Limit: Profound Darkness",
+     "desc": "Defeat the Profound Darkness. Combined level limit: 170 with a party of 5, or 155 with a party of 4.",
+     "points": 50,
+     "ratio": 268,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|phantasy star iii": {
+   "raId": 1435,
+   "raTitle": "Phantasy Star III: Generations of Doom",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 53644,
+     "title": "I'm Not A Lyan's People!",
+     "desc": "Recruit the cyborg Mieu.(Rhys)",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 53655,
+     "title": "Dynastic Union",
+     "desc": "Marry Lena and rule the Kingdom of Landen and Satera.(Rhys)",
+     "points": 10,
+     "ratio": 18,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 53697,
+     "title": "Greetings from Planet Earth",
+     "desc": "Win the game with Aron and watch his ending.",
+     "points": 25,
+     "ratio": 55,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|shining force": {
+   "raId": 65,
+   "raTitle": "Shining Force",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 21144,
+     "title": "Four Hooves of Vengeance",
+     "desc": "Recruit Mae in Chapter 1",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 20728,
+     "title": "Because You Are... a Puppet",
+     "desc": "Defeat the Marionette and win the seventh battle",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 21431,
+     "title": "Light Plunges into the Darkness",
+     "desc": "Defeat the Dark Dragon and win the thirtieth and final battle",
+     "points": 25,
+     "ratio": 46,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|shining force ii": {
+   "raId": 75,
+   "raTitle": "Shining Force II",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 2694,
+     "title": "A Scam-a-Lot for Camelot",
+     "desc": "Access the hidden Configuration Mode - this will block ALL other achievements!",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2680,
+     "title": "Fast on Your Feet",
+     "desc": "Retrieve the Running Ring from Creed's Mansion",
+     "points": 10,
+     "ratio": 18,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 2723,
+     "title": "Get Thee Behind Me",
+     "desc": "Defeat Zeon in the fourty-third battle on Super difficulty",
+     "points": 50,
+     "ratio": 144,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|fatal labyrinth": {
+   "raId": 99,
+   "raTitle": "Fatal Labyrinth",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 27433,
+     "title": "Thunder & Lightning Strikes",
+     "desc": "Enter the castle gate from town",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 27481,
+     "title": "Mastered Lightning Sword",
+     "desc": "Get 25 kills with the Lightning Sword",
+     "points": 5,
+     "ratio": 17,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 27438,
+     "title": "This Mission Was Too Easy",
+     "desc": "Beat the game without dying",
+     "points": 50,
+     "ratio": 306,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|shadowrun": {
+   "raId": 4748,
+   "raTitle": "Shadowrun",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 68808,
+     "title": "And I~I Will Always Love Youuuuu",
+     "desc": "Complete any bodyguard shadowrun",
+     "points": 5,
+     "ratio": 6,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 193120,
+     "title": "Naked Snake",
+     "desc": "Complete any Shadowrun in the Fuchi Office without raising an alert or using invisibility",
+     "points": 10,
+     "ratio": 33,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 68806,
+     "title": "This One's Personal",
+     "desc": "Go to Elysia's Tomb alone and unarmed and defeat Thon and his thugs using only your bare hands, hand razors or spurs",
+     "points": 50,
+     "ratio": 186,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|sword of vermilion": {
+   "raId": 4466,
+   "raTitle": "Sword of Vermilion",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 239804,
+     "title": "Here's a Useful Map",
+     "desc": "Obtain a map of the Wyclif area.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 248889,
+     "title": "Passed His Test",
+     "desc": "Show the Crown to Bruno and get the Ring of Water.",
+     "points": 5,
+     "ratio": 17,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 251312,
+     "title": "Evil Will Never Prevail!",
+     "desc": "Defeat both forms of Tsarkon without letting your HP drop below 900.",
+     "points": 25,
+     "ratio": 152,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|warsong": {
+   "raId": 2157,
+   "raTitle": "Warsong | Langrisser: The Descendants of Light",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 60,
+   "picks": [
+    {
+     "id": 121532,
+     "title": "Before The Fall",
+     "desc": "Escape Castle Baltia in Scenario 1",
+     "points": 5,
+     "ratio": 9,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 121752,
+     "title": "Lock Up The Wolves",
+     "desc": "Protect all Citizens from any attack using only Thorne, Garett, and two other commanders in Scenario 14",
+     "points": 10,
+     "ratio": 68,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 121628,
+     "title": "Tenacious Rival",
+     "desc": "In one session and without Interruption, encounter and defeat Lance in Scenarios 7, 8, and 9",
+     "points": 50,
+     "ratio": 536,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|langrisser ii": {
+   "raId": 13454,
+   "raTitle": "Langrisser II",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 301500,
+     "title": "Smells Like Hedgehog",
+     "desc": "Grab the hidden Speedboots in Scenario 2.",
+     "points": 1,
+     "ratio": 5,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 301593,
+     "title": "Awaken, My Masters!",
+     "desc": "Summon Aniki.",
+     "points": 5,
+     "ratio": 67,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 301594,
+     "title": "The Tower of Death",
+     "desc": "After finishing the game, clear Hidden Scenario X4. (see notes)",
+     "points": 50,
+     "ratio": 855,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|buck rogers countdown to doomsday": {
+   "raId": 12865,
+   "raTitle": "Buck Rogers: Countdown to Doomsday",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 417841,
+     "title": "RAM Robbed of Air Superiority",
+     "desc": "Finsih the Chicagorg mission",
+     "points": 5,
+     "ratio": 26,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 418377,
+     "title": "Talon Summons You",
+     "desc": "Smash all of the consoles to disable the power plant on the pirate ship mission",
+     "points": 10,
+     "ratio": 107,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 417425,
+     "title": "You Saved Earth From the Evil Scourge of RAM",
+     "desc": "Escape the Mariposa III and finish the game",
+     "points": 25,
+     "ratio": 319,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|faery tale adventure": {
+   "raId": 9771,
+   "raTitle": "The Faery Tale Adventure",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 603042,
+     "title": "Well Prepared",
+     "desc": "Find all five hidden items in the starting village of Tambry",
+     "points": 2,
+     "ratio": 26,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 603017,
+     "title": "No Spellbook Necessary",
+     "desc": "Find the Magic Wand in the Dragon's Cave",
+     "points": 5,
+     "ratio": 159,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 603035,
+     "title": "The Path of Darkness and Evil",
+     "desc": "As Kevin, reach at least 50 Bravery and 5 or less Kindness without any password restores",
+     "points": 50,
+     "ratio": 1595,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|shining in darkness": {
+   "raId": 192,
+   "raTitle": "Shining in the Darkness",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 38181,
+     "title": "Best Be Wary, Mercenary",
+     "desc": "Rescue Gila in the Cave of Strength",
+     "points": 10,
+     "ratio": 11,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 38587,
+     "title": "Clash of Mortal Men",
+     "desc": "Defeat the Dark Knight on the fourth floor of the Labyrinth",
+     "points": 25,
+     "ratio": 44,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 38588,
+     "title": "Hiro of Thornwood",
+     "desc": "Defeat Dark Sol on the fifth floor of the Labyrinth",
+     "points": 50,
+     "ratio": 89,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|sorcerer s kingdom": {
+   "raId": 4444,
+   "raTitle": "Sorcerer's Kingdom",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 28338,
+     "title": "Magic Stone",
+     "desc": "Receive the Magic Stone from the wizard.",
+     "points": 2,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 28365,
+     "title": "Wind Spirit",
+     "desc": "Free the Wind Spirit.",
+     "points": 5,
+     "ratio": 15,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 28386,
+     "title": "Light Spirit",
+     "desc": "Free the final Spirit.",
+     "points": 25,
+     "ratio": 82,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|might and magic ii": {
+   "unmatched": true
+  },
+  "genesis|rings of power": {
+   "raId": 4414,
+   "raTitle": "Rings of Power",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 543571,
+     "title": "Now You Know",
+     "desc": "Pass the tutorial, and begin the game's overarching quest.",
+     "points": 1,
+     "ratio": 8,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 543605,
+     "title": "Ship Shape",
+     "desc": "Use the ship craft for the first time.",
+     "points": 4,
+     "ratio": 63,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 543664,
+     "title": "The Rod Of Creation",
+     "desc": "Defeat Darius and reassemble the Rod of Creation",
+     "points": 25,
+     "ratio": 503,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|columns iii": {
+   "raId": 170,
+   "raTitle": "Columns III: Revenge of Columns",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 118997,
+     "title": "Master Goldsmith - Lapis Lazuli",
+     "desc": "Score 35 Columns on the same round. (Normal or Hard)",
+     "points": 3,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 118978,
+     "title": "I've Never Seen So Much Ectoplasm",
+     "desc": "Defeat the Wraith on Hard difficulty without losing any rounds.  ",
+     "points": 10,
+     "ratio": 43,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 118996,
+     "title": "It Would Be Nice If Time Came Back, But That Is Not The Reality",
+     "desc": "Finish the game without using the Hourglass. (Normal or Hard)",
+     "points": 50,
+     "ratio": 594,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|dr robotnik s mean bean machine": {
+   "raId": 209,
+   "raTitle": "Dr. Robotnik's Mean Bean Machine",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 5504,
+     "title": "Bean Broom",
+     "desc": "Clear 50 beans in Exercise Mode.",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2960,
+     "title": "Snooping as Usual",
+     "desc": "Defeat Dr. Robotnik in Scenario Mode without using passwords.",
+     "points": 25,
+     "ratio": 62,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 8131,
+     "title": "Hero of Beanville",
+     "desc": "Complete the game without continuing in Scenario Mode on Hardest difficulty without using passwords.",
+     "points": 100,
+     "ratio": 986,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|puyo puyo 2": {
+   "raId": 1431,
+   "raTitle": "Puyo Puyo Tsuu",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 589341,
+     "title": "Tsuu Pair",
+     "desc": "Perform a 2-chain or higher in 1P Mode.",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 589365,
+     "title": "The 5-5-5 Rule",
+     "desc": "With the Sousai Rule Off and Margin Time set to 0, beat the game using Default Settings.",
+     "points": 10,
+     "ratio": 60,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 589357,
+     "title": "Risking It All for Satan Salmon",
+     "desc": "Defeat Owlbear on the 2nd Floor of the Tower in 1P Mode",
+     "points": 50,
+     "ratio": 1253,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|lost vikings": {
+   "raId": 4346,
+   "raTitle": "The Lost Vikings",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 62391,
+     "title": "First Exit",
+     "desc": "Complete level 1",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 62396,
+     "title": "Starship",
+     "desc": "Complete level 38",
+     "points": 5,
+     "ratio": 18,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 62431,
+     "title": "Wacky [NFL8] Challenge - Immortal (Single player)",
+     "desc": "Complete all Wacky levels without any restarts and deaths",
+     "points": 50,
+     "ratio": 332,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|lemmings": {
+   "unmatched": true
+  },
+  "genesis|pac attack": {
+   "raId": 4378,
+   "raTitle": "Pac-Attack",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 372494,
+     "title": "1-10 Clear",
+     "desc": "Clear Stages 1-10 in Puzzle Mode! (Using Appendix for Puzzle Mode is allowed)",
+     "points": 5,
+     "ratio": 20,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 372492,
+     "title": "Breath Of A Thousand Chomps",
+     "desc": "Defeat at least 1000 Monsters in one session of Normal Mode!",
+     "points": 10,
+     "ratio": 229,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 376660,
+     "title": "30th Anniversary Celebration",
+     "desc": "Earn 30 Levels, defeat 300 Monsters, and cancel 3 Fairies in one session of Level 300 Start in Normal Mode!",
+     "points": 50,
+     "ratio": 2638,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|shove it warehouse game": {
+   "raId": 4430,
+   "raTitle": "Shove It!",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 36,
+   "picks": [
+    {
+     "id": 431407,
+     "title": "A Starting Push",
+     "desc": "Complete rooms 1 and 2.",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 432481,
+     "title": "Boxes All Around",
+     "desc": "Complete rooms 31 and 32.",
+     "points": 3,
+     "ratio": 13,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 432960,
+     "title": "Warehouse Warrior",
+     "desc": "Complete rooms 159 and 160.",
+     "points": 10,
+     "ratio": 75,
+     "type": "progression",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|blockout": {
+   "unmatched": true
+  },
+  "genesis|klax": {
+   "unmatched": true
+  },
+  "genesis|marble madness": {
+   "raId": 176,
+   "raTitle": "Marble Madness",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 155725,
+     "title": "What Are You Waiting For?",
+     "desc": "Don't be shy, go for it!",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 155716,
+     "title": "40k",
+     "desc": "Score more than 40.000 points (normal or hard).",
+     "points": 10,
+     "ratio": 24,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 155720,
+     "title": "Balls of Steel",
+     "desc": "Complete the game with less than 3 deaths (normal or hard).",
+     "points": 25,
+     "ratio": 308,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|flicky": {
+   "raId": 59,
+   "raTitle": "Flicky",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 183,
+     "title": "Out of the Nest",
+     "desc": "Beat the initial high score of 100,000",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 5489,
+     "title": "No Omelette for You",
+     "desc": "Catch every Chirp in Round 35",
+     "points": 10,
+     "ratio": 34,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 5481,
+     "title": "Flew the Coop",
+     "desc": "Beat the game",
+     "points": 50,
+     "ratio": 268,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|columns": {
+   "raId": 145,
+   "raTitle": "Columns",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 5325,
+     "title": "Baby's First Jewels",
+     "desc": "Destroy 10 jewels [Arcade mode]",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 5327,
+     "title": "For Jewels",
+     "desc": "Destroy 300 jewels [Arcade mode]",
+     "points": 10,
+     "ratio": 17,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 67040,
+     "title": "Real Pro",
+     "desc": "Get 100.000 Score at Pro Difficulty [Original mode]",
+     "points": 50,
+     "ratio": 394,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|trampoline terror": {
+   "raId": 4481,
+   "raTitle": "Trampoline Terror!",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 107855,
+     "title": "Fully Loaded",
+     "desc": "Have 4 P-Balls at once.",
+     "points": 5,
+     "ratio": 11,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 107844,
+     "title": "Prismatic Chaser V",
+     "desc": "On Stage 17, beat the stage while never triggering the same color twice in a row. (Normal Difficulty)",
+     "points": 5,
+     "ratio": 148,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 107854,
+     "title": "Evil Commander Destroyed!",
+     "desc": "Defeat the final boss and beat the game without dying. (Normal, No Level Select)",
+     "points": 50,
+     "ratio": 2206,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|bonanza bros": {
+   "raId": 4123,
+   "raTitle": "Bonanza Bros.",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 8522,
+     "title": "Rejecting Company",
+     "desc": "Beat Company on any difficulty",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 8541,
+     "title": "Mutiny! (Hard)",
+     "desc": "Beat Deluxe Liner on hard difficulty",
+     "points": 10,
+     "ratio": 20,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 8546,
+     "title": "Legendary Thief",
+     "desc": "Beat the game on hard difficulty without having lost a continue",
+     "points": 50,
+     "ratio": 158,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|zoom": {
+   "raId": 1355,
+   "raTitle": "Zoom!",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 570422,
+     "title": "Hourglass 100%",
+     "desc": "Complete level 1X1 without using a feather",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 624052,
+     "title": "Wombo Combo",
+     "desc": "Get an 8x multiplier combo or higher",
+     "points": 10,
+     "ratio": 84,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 624046,
+     "title": "Come on, Boy!",
+     "desc": "Reach the max score of 999,990 points before level 2X1 on the first loop",
+     "points": 50,
+     "ratio": 3568,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|mega bomberman": {
+   "raId": 494,
+   "raTitle": "Mega Bomberman",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 35184,
+     "title": "Fire in the Hole",
+     "desc": "Get the Max With Fire Power",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 42434,
+     "title": "Bomber Belmont",
+     "desc": "Clear every stage in Area 4 and defeat the Crankin' Castle Boss (single session)",
+     "points": 10,
+     "ratio": 26,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 356343,
+     "title": "Scott Bomber vs. the World",
+     "desc": "Win a tag match with a team of one human against 3 CPUs on any battle map (must be a first to five wins)",
+     "points": 25,
+     "ratio": 121,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|dune ii battle for arrakis": {
+   "raId": 4239,
+   "raTitle": "DUNE: The Battle for Arrakis",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 54,
+   "picks": [
+    {
+     "id": 66013,
+     "title": "Sand Snake",
+     "desc": "Complete level 1   (Music is on)",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 66050,
+     "title": "Earn 15000 credits",
+     "desc": "Have 15000 credits   (Start with music is on)",
+     "points": 5,
+     "ratio": 15,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 66043,
+     "title": "9 - Ordos Challenge - All your base belongs to us",
+     "desc": "Complete level 9-Ord destroying no more than 16 enemy structures   (Music is on)",
+     "points": 50,
+     "ratio": 233,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|paperboy": {
+   "raId": 177,
+   "raTitle": "Paperboy",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1683,
+     "title": "Show-off",
+     "desc": "Complete the Training Course",
+     "points": 5,
+     "ratio": 6,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 1684,
+     "title": "Entrepreneur",
+     "desc": "Earn over 50000 points",
+     "points": 10,
+     "ratio": 44,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 1688,
+     "title": "Hard Way",
+     "desc": "Complete a Week of Deliveries on Hard Way",
+     "points": 50,
+     "ratio": 661,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|mickey s ultimate challenge": {
+   "raId": 90,
+   "raTitle": "Mickey's Ultimate Challenge",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 544225,
+     "title": "Going for Dip",
+     "desc": "Obtain the hammer without lowering the drawbridge",
+     "points": 1,
+     "ratio": 1,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 544214,
+     "title": "Feather Duster",
+     "desc": "Obtain the gold bar from Daisy",
+     "points": 3,
+     "ratio": 4,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 544224,
+     "title": "The Ultimate Challenge",
+     "desc": "Beat the game on Challenging difficulty",
+     "points": 10,
+     "ratio": 19,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|gear works": {
+   "unmatched": true
+  },
+  "genesis|snatcher": {
+   "raId": 10067,
+   "raTitle": "Snatcher",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 96043,
+     "title": "The Big Boss",
+     "desc": "Use Jordan to look up Snatcher's creator",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 95985,
+     "title": "Pesticide",
+     "desc": "Survive the insector swarm in Act II without taking damage",
+     "points": 10,
+     "ratio": 30,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 96039,
+     "title": "Sweet Smell of Success",
+     "desc": "Complete Act III with the General rank",
+     "points": 50,
+     "ratio": 330,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|scooby doo mystery": {
+   "raId": 118,
+   "raTitle": "Scooby-Doo Mystery",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 179949,
+     "title": "The Cold Shoulder",
+     "desc": "Like, chill with the snowman for a bit, dude",
+     "points": 1,
+     "ratio": 1,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 179957,
+     "title": "Zoinks!",
+     "desc": "Find and rescue Uncle Blake",
+     "points": 5,
+     "ratio": 8,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 179975,
+     "title": "Scooooby Dooby Doooo!",
+     "desc": "Solve the Ha Ha Carnival mystery in under 30 minutes",
+     "points": 25,
+     "ratio": 61,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|king s bounty conqueror s quest": {
+   "raId": 3175,
+   "raTitle": "King's Bounty: The Conqueror's Quest",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 7641,
+     "title": "One Ring to Rule Them All",
+     "desc": "Find the Ring of Heroism artifact in Continentia",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 7658,
+     "title": "The Fallen Prince",
+     "desc": "Defeat and imprison Prince Barrowpine",
+     "points": 10,
+     "ratio": 30,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 7726,
+     "title": "The Ultimate Achievement",
+     "desc": "All villains, artifacts and the sceptre in impossible mode",
+     "points": 50,
+     "ratio": 293,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|phantasy star ii text adventures": {
+   "raId": 408,
+   "raTitle": "Phantasy Star II: Text Adventures",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 525731,
+     "title": "[Amia] Itsamiamia!",
+     "desc": "Defeat the bat and find a mushroom.",
+     "points": 1,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 525716,
+     "title": "[Huey] Prince Nez",
+     "desc": "Sneak past the troublesome students.",
+     "points": 2,
+     "ratio": 14,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 525729,
+     "title": "[Kinds] Coolio, I Guess",
+     "desc": "Complete Kinds's Adventure.",
+     "points": 10,
+     "ratio": 74,
+     "type": "progression",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|addams family": {
+   "raId": 12,
+   "raTitle": "The Addams Family",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1708,
+     "title": "Teeing Off Thing",
+     "desc": "Collect a golf ball pickup",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 107717,
+     "title": "Contaminated with Cobwebs II",
+     "desc": "Enter the secret area \"Now That's Tasty\" within The Kitchen",
+     "points": 5,
+     "ratio": 17,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 1752,
+     "title": "The Mad Castilian",
+     "desc": "Finish the game without increasing your heart quota",
+     "points": 50,
+     "ratio": 317,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|valis iii": {
+   "raId": 2268,
+   "raTitle": "Valis III",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4997,
+     "title": "Turn Up the Heat",
+     "desc": "Collect the Flame spell.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 331365,
+     "title": "Human World Handicap",
+     "desc": "Complete Act 1 without collecting any Power-Up or Charging Speed pickups. (No level select cheat)",
+     "points": 5,
+     "ratio": 35,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 331382,
+     "title": "Champion of Dreamland",
+     "desc": "Finish the game without continuing. (No level select cheat)",
+     "points": 50,
+     "ratio": 790,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|willy beamish": {
+   "raId": 16006,
+   "raTitle": "The Adventures of Willy Beamish",
+   "raConsole": "Sega CD",
+   "matchScore": 51,
+   "picks": [
+    {
+     "id": 121073,
+     "title": "If It Was Important, They'll Call Back",
+     "desc": "Listen to all the answering machine messages",
+     "points": 3,
+     "ratio": 10,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 121076,
+     "title": "I Believe That's Mine",
+     "desc": "Recover the Nintari key on day one",
+     "points": 5,
+     "ratio": 25,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 121091,
+     "title": "It Was Nothing, Dad",
+     "desc": "Rescue your father",
+     "points": 10,
+     "ratio": 64,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|rise of dragon": {
+   "raId": 12870,
+   "raTitle": "Rise of the Dragon",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 293992,
+     "title": "Something to Piss About",
+     "desc": "Take a wrong step to the bathroom",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 294002,
+     "title": "On a Mission",
+     "desc": "Obtain the assault rifle at the police HQ",
+     "points": 4,
+     "ratio": 12,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 294013,
+     "title": "Hooray for L.A.",
+     "desc": "Save Los Angeles along with Karyn",
+     "points": 25,
+     "ratio": 75,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|monkey island": {
+   "raId": 10065,
+   "raTitle": "The Secret of Monkey Island",
+   "raConsole": "Sega CD",
+   "matchScore": 51,
+   "picks": [
+    {
+     "id": 182597,
+     "title": "I'll Go and Play Some Loom Instead",
+     "desc": "I've met a strange person who told me about another wonderful Lucasfilm adventure.",
+     "points": 1,
+     "ratio": 1,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 182601,
+     "title": "True Detective",
+     "desc": "I managed to find the Sword Master's hideout within the woods of Melee Island!",
+     "points": 5,
+     "ratio": 8,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 187733,
+     "title": "No Secrets for Me Here",
+     "desc": "I completed the whole game without using passwords. No big deal.",
+     "points": 25,
+     "ratio": 63,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|terminator cd": {
+   "raId": 544,
+   "raTitle": "The Terminator",
+   "raConsole": "Genesis/Mega Drive",
+   "matchScore": 36,
+   "picks": [
+    {
+     "id": 245935,
+     "title": "Now We're Talking",
+     "desc": "Find a machine gun in the first level",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 245933,
+     "title": "Metal Fatigue",
+     "desc": "Beat the game by killing Terminator in the factory (normal or higher difficulty)",
+     "points": 10,
+     "ratio": 24,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 245946,
+     "title": "Every Second Counts",
+     "desc": "Beat the game in 8 minutes 30 seconds or less",
+     "points": 50,
+     "ratio": 197,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|dune": {
+   "raId": 17007,
+   "raTitle": "Dune",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 530106,
+     "title": "Fremen",
+     "desc": "Equip House Atreides with Stillsuits.",
+     "points": 1,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 530112,
+     "title": "Mushtamal",
+     "desc": "Find the hidden garden.",
+     "points": 4,
+     "ratio": 61,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 530136,
+     "title": "Warmaster",
+     "desc": "Lead and win the battle for the conquest of a fortress without losing any men, and with as many or fewer troops than your opponent. There must be no prisoners in the fortress.",
+     "points": 25,
+     "ratio": 684,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|dracula unleashed": {
+   "raId": 10022,
+   "raTitle": "Dracula Unleashed",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 182091,
+     "title": "Harker",
+     "desc": "Obtain Jonathan Harker's address",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 182071,
+     "title": "Dear Diary",
+     "desc": "Alexander has written his 25th journal entry!",
+     "points": 5,
+     "ratio": 23,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 182073,
+     "title": "Dear Diary, I Hate London",
+     "desc": "Alexander has written his 80th journal entry!",
+     "points": 25,
+     "ratio": 237,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|night trap": {
+   "raId": 17011,
+   "raTitle": "Night Trap",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 220297,
+     "title": "The Brains or the Guts",
+     "desc": "You're wasting time. Get over there, now!",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 220299,
+     "title": "Shame On You!",
+     "desc": "Watch the Augers capture Lisa in the Bathroom",
+     "points": 5,
+     "ratio": 19,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 220311,
+     "title": "Nobody's ever done that!",
+     "desc": "Beat Night Trap perfectly with all 100 captures",
+     "points": 50,
+     "ratio": 384,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|sewer shark": {
+   "raId": 10583,
+   "raTitle": "Sewer Shark",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 99309,
+     "title": "DC Dogmeat",
+     "desc": "Hit up the recharge station as Dogmeat",
+     "points": 5,
+     "ratio": 10,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 99308,
+     "title": "1,000,000 lbs",
+     "desc": "Blast 1,000,000 lbs of sewer vermin",
+     "points": 10,
+     "ratio": 58,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 99314,
+     "title": "A Clean Sewer is a Happy Sewer",
+     "desc": "Blast enough Zerks to total over 3,200,000 lbs of sewer vermin before reaching Solar City",
+     "points": 50,
+     "ratio": 371,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|ground zero texas": {
+   "raId": 17008,
+   "raTitle": "Ground Zero Texas",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 471216,
+     "title": "We Got a Chance",
+     "desc": "Get a second chance from Reece after failing.",
+     "points": 1,
+     "ratio": 26,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 471209,
+     "title": "One Shot One Kill",
+     "desc": "Kill 20 enemies without missing a shot.",
+     "points": 5,
+     "ratio": 322,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 471214,
+     "title": "Carlos Hathcock",
+     "desc": "Complete the game with an overall hit rate of at least 30%.",
+     "points": 25,
+     "ratio": 3205,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "genesis|double switch": {
+   "raId": 10222,
+   "raTitle": "Double Switch",
+   "raConsole": "Sega CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 501324,
+     "title": "Welcome to the Party Pal!",
+     "desc": "Save Alex on the game's first trap in act 1.",
+     "points": 1,
+     "ratio": 5,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 501345,
+     "title": "An Electrifying Performance",
+     "desc": "Trap the mummy with power surge in the band's room.",
+     "points": 5,
+     "ratio": 138,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 501339,
+     "title": "Maximum Effort",
+     "desc": "Beat Act 1 with the most amount of captures.",
+     "points": 25,
+     "ratio": 3407,
      "type": "missable",
      "tier": "advanced"
     }

@@ -67,10 +67,10 @@ const GAME_LIBRARY = {
       "Tiger Road", "New Adventure Island", "Gargoyle's Quest II", "Somer Assault", "Bravoman"
     ],
     "genesis": [
-      "Landstalker", "Beyond Oasis", "Crusader of Centy", "Wonder Boy in Monster World", "Monster World IV",
+      "Pirates! Gold", "Beyond Oasis", "Monster World IV", "Wonder Boy in Monster World", "Landstalker",
       "Flashback", "Out of this World", "QuackShot", "Castle of Illusion", "Alisia Dragoon",
       "Light Crusader", "Ecco the Dolphin", "Ecco: The Tides of Time", "Chakan: The Forever Man", "Jurassic Park",
-      "X-Men 2: Clone Wars", "The Lost World: Jurassic Park", "Pirates! Gold", "Another World", "Cadash"
+      "X-Men 2: Clone Wars", "The Lost World: Jurassic Park", "Cadash", "Starflight", "Crusader of Centy"
     ],
     "snes": [
       "The Legend of Zelda: A Link to the Past", "Super Metroid", "Super Mario RPG", "Secret of Mana", "Terranigma",
@@ -105,10 +105,10 @@ const GAME_LIBRARY = {
       "Shiryu Fushigi no Ryu", "Sorcerian", "Vasteel", "World Court Tennis", "Digital Comic Monsters"
     ],
     "genesis": [
-      "Phantasy Star IV", "Phantasy Star II", "Phantasy Star III", "Shining Force", "Shining Force II",
-      "Shining in the Darkness", "Shadowrun", "Sword of Vermilion", "Warsong", "Langrisser II",
+      "Phantasy Star II", "Phantasy Star IV", "Phantasy Star III", "Shining Force", "Shining Force II",
+      "Fatal Labyrinth", "Shadowrun", "Sword of Vermilion", "Warsong", "Langrisser II",
       "Crusader of Centy", "Beyond Oasis", "Landstalker", "Light Crusader", "Buck Rogers: Countdown to Doomsday",
-      "Faery Tale Adventure", "Might and Magic III", "Sorcerer's Kingdom", "Fatal Labyrinth", "Rings of Power"
+      "Faery Tale Adventure", "Shining in the Darkness", "Sorcerer's Kingdom", "Might and Magic II", "Rings of Power"
     ],
     "snes": [
       "Chrono Trigger", "Final Fantasy VI", "EarthBound", "Super Mario RPG", "Final Fantasy IV",
@@ -143,10 +143,10 @@ const GAME_LIBRARY = {
       "Columns", "Puzznic", "Zipang", "Yo' Bro", "Pushover"
     ],
     "genesis": [
-      "Columns", "Dr. Robotnik's Mean Bean Machine", "Puyo Puyo 2", "The Lost Vikings", "Lemmings",
-      "Pac-Attack", "Shove It! The Warehouse Game", "Zoom!", "Klax", "Marble Madness",
-      "Flicky", "Blockout", "Trampoline Terror!", "Bonanza Bros.", "Columns III",
-      "Mega Bomberman", "Krush Kill 'n Destroy", "Paperboy", "Ultimate Q*bert", "Gear Works"
+      "Columns III", "Dr. Robotnik's Mean Bean Machine", "Puyo Puyo 2", "The Lost Vikings", "Lemmings",
+      "Pac-Attack", "Shove It! The Warehouse Game", "Blockout", "Klax", "Marble Madness",
+      "Flicky", "Columns", "Trampoline Terror!", "Bonanza Bros.", "Zoom!",
+      "Mega Bomberman", "Dune II: Battle for Arrakis", "Paperboy", "Mickey's Ultimate Challenge", "Gear Works"
     ],
     "snes": [
       "Tetris Attack", "Super Puyo Puyo 2", "Tetris & Dr. Mario", "Kirby's Avalanche", "Wario's Woods",
@@ -181,8 +181,8 @@ const GAME_LIBRARY = {
       "Gradius Story", "Valis Visuals", "Yserbius", "Wonder Boy Visual", "Nadia: Secret of Blue Water"
     ],
     "genesis": [
-      "Snatcher", "Scooby-Doo Mystery", "Shadowrun", "The King's Quest V", "Phantasy Star Text Adventures",
-      "Maniac Mansion", "Jurassic Park", "Flashback", "Out of this World", "Valis III",
+      "Snatcher", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Phantasy Star II: Text Adventures",
+      "The Addams Family", "Jurassic Park", "Flashback", "Out of this World", "Valis III",
       "Willy Beamish", "Rise of the Dragon", "Monkey Island", "The Terminator CD", "Dune",
       "Dracula Unleashed", "Night Trap", "Sewer Shark", "Ground Zero Texas", "Double Switch"
     ],
