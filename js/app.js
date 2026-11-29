@@ -625,7 +625,7 @@ const JOURNEY_MAPS = [
            "points marked as such.",
   },
 ];
-const JOURNEY_MAP_VERSION = "iter27";
+const JOURNEY_MAP_VERSION = "iter28";
 const JOURNEY_MAP_KEY = "rgj.journeyMap";
 
 function currentJourneyMap() {
