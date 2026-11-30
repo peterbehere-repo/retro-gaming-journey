@@ -233,3 +233,10 @@ const ALL_GAMES = flattenLibrary();
 // Iteration 2: add "tg16" here; later iterations add genesis, snes, gba, nds.
 const ACTIVE_PLATFORMS = ["nes"];
 const ACTIVE_GAMES = ALL_GAMES.filter(g => ACTIVE_PLATFORMS.includes(g.platform));
+
+// Platforms that have Journey worlds but are not on the dashboard yet. Their RetroAchievements
+// progress is still read on every pull so the map's stars can light up; only the dashboard,
+// library and achievements tab stay gated to ACTIVE_PLATFORMS.
+const MAP_PLATFORMS = ["genesis"];
+const TRACKED_PLATFORMS = ACTIVE_PLATFORMS.concat(MAP_PLATFORMS);
+const TRACKED_GAMES = ALL_GAMES.filter(g => TRACKED_PLATFORMS.includes(g.platform));

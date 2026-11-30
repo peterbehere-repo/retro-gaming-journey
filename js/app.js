@@ -82,11 +82,16 @@ function platformProgress(platform) {
   return { done, total: TOTAL_GAMES }; // each active platform carries the full active library
 }
 function overallProgress() {
-  const done = Object.values(state.statuses).filter(s => s === "completed").length;
+  // Counted over the dashboard's own scope: Genesis is tracked for the Journey maps only, so
+  // its completions must not push this past the NES denominator.
+  let done = 0;
+  for (const g of ACTIVE_GAMES) if (state.statuses[g.id] === "completed") done++;
   return { done, total: TOTAL_GAMES };
 }
 function totalUnlocks() {
-  return Object.values(state.unlocks).reduce((n, u) => n + (u.count || 0), 0);
+  let n = 0;
+  for (const g of ACTIVE_GAMES) n += ((state.unlocks[g.id] || {}).count || 0);
+  return n;
 }
 
 
@@ -148,7 +153,7 @@ function outOfScopeNote() {
   const counts = (state.ra && state.ra.consoles) || {};
   const names = { nes: "NES", snes: "SNES", genesis: "Genesis", tg16: "TurboGrafx-16", gba: "GBA", nds: "DS" };
   const outside = Object.entries(counts)
-    .filter(([k, n]) => n > 0 && !ACTIVE_PLATFORMS.includes(k))
+    .filter(([k, n]) => n > 0 && !TRACKED_PLATFORMS.includes(k))
     .sort((a, b) => b[1] - a[1]);
   if (!outside.length) return "";
   const total = outside.reduce((n, [, c]) => n + c, 0);
@@ -229,11 +234,13 @@ function renderLibrary() {
 /* Achievements                                                        */
 /* ------------------------------------------------------------------ */
 
-// NES titles grouped by genre — the same 20-per-genre library the Journey map draws.
-function achGroups() {
+// Titles grouped by genre for one platform — by default the same 20-per-genre NES library the
+// Journey map draws. Genesis asks for its own worlds through the same shape.
+function achGroups(platform) {
+  const p = platform || "nes";
   const out = [];
   for (const genre of GENRES) {
-    const titles = (GAME_LIBRARY[genre] && GAME_LIBRARY[genre].nes) || [];
+    const titles = (GAME_LIBRARY[genre] && GAME_LIBRARY[genre][p]) || [];
     if (titles.length) out.push([genre, titles]);
   }
   return out;
@@ -964,14 +971,14 @@ async function pullProfile(opts) {
     return null;
   }
   try {
-    const res = await RA.pullIntoState(ACTIVE_GAMES, state);
+    const res = await RA.pullIntoState(TRACKED_GAMES, state);
     saveState();
     render();
     // Which of the three picks are earned can only come from RA's per-game detail, so
     // it is fetched here for the games this account has actually played (and cached).
     await markEarnedForPlayed({ force: !!o.force });
     logSync(`RetroAchievements: ${res.applied} game${res.applied === 1 ? "" : "s"} updated ` +
-      `(${res.matched} of ${ACTIVE_GAMES.length} titles found on RA).`,
+      `(${res.matched} of ${TRACKED_GAMES.length} titles found on RA).`,
       res.applied ? "ok" : undefined);
     return res;
   } catch (err) {
@@ -986,7 +993,7 @@ async function markEarnedForPlayed(opts) {
   // Every title this account has played. Their earned marks come from RA's per-game detail;
   // the fresh window in ACH.ensureEarned (2 min) means a reload is enough to see a new unlock,
   // and the Sync tab's Pull button forces the read.
-  const played = ACTIVE_GAMES.filter(g => ((state.unlocks || {})[g.id] || {}).count > 0);
+  const played = TRACKED_GAMES.filter(g => ((state.unlocks || {})[g.id] || {}).count > 0);
   let marked = 0;
   for (const g of played) {
     try {
@@ -1343,8 +1350,23 @@ $("#ach-load").addEventListener("click", async () => {
       achHint(`Reading your earned achievements (${played.length} played title${played.length === 1 ? "" : "s"})…`);
       for (const t of played) { try { await ACH.ensureEarned("nes", t); } catch (e) { /* leave unmarked */ } }
     }
+    // The Genesis Journey worlds read the same catalogue and the same earned store, so this
+    // button has to fill them too — otherwise those maps open with every point still at zero.
+    for (const [genre, titles] of achGroups("genesis")) {
+      achHint(`Fetching Genesis ${genre}…`);
+      await ACH.ensure("genesis", titles, {
+        onProgress: (done, total) => total && achHint(`Genesis ${genre}: ${done}/${total}…`)
+      });
+    }
+    const genPlayed = TRACKED_GAMES
+      .filter(g => g.platform === "genesis" && ((state.unlocks || {})[g.id] || {}).count > 0);
+    if (genPlayed.length) {
+      achHint(`Reading earned Genesis achievements (${genPlayed.length})…`);
+      for (const g of genPlayed) { try { await ACH.ensureEarned("genesis", g.title); } catch (e) { /* leave unmarked */ } }
+    }
     renderAchievements();
-    logSync(`Achievements loaded: ${ACH.summary("nes", groups.flatMap(([, t]) => t)).filled} NES titles now carry three picks.`, "ok");
+    logSync(`Achievements loaded: ${ACH.summary("nes", achGroups().flatMap(([, t]) => t)).filled} NES titles ` +
+      `and ${ACH.summary("genesis", achGroups("genesis").flatMap(([, t]) => t)).filled} Genesis titles now carry three picks.`, "ok");
   } catch (err) {
     achHint(`Load failed: ${err.message}`, "err");
   } finally {
