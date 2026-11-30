@@ -314,15 +314,15 @@ function artMode(){
   catch(e){ artMem = "cart"; }   // sandboxed preview: no storage, keep it in memory
   return artMem;
 }
-function artSrc(g){ return artMode() === "art" ? (g.box || g.img) : g.img; }
+function artSrc(g){ return artMode() === "art" ? (g.art || g.box || g.img) : g.img; }
 function applyArt(img, g){ img.src = artSrc(g); }
 function artTog(g){
-  const m = artMode(), noBox = !g.box;
+  const m = artMode(), none = !(g.art || g.box);
   return `<div class="arttog" role="group" aria-label="Art style">`
-    + `<button data-art="cart" aria-pressed="${m === "cart" || noBox}">Cartridge</button>`
-    + `<button data-art="art" aria-pressed="${m === "art" && !noBox}"`
-    + (noBox ? ` disabled title="No retail cover found for this title"` : ``) + `>Box art</button></div>`
-    + (noBox ? `<div class="artnote">no retail cover for this title &mdash; showing the cartridge</div>` : ``);
+    + `<button data-art="cart" aria-pressed="${m === "cart" || none}">Cartridge</button>`
+    + `<button data-art="art" aria-pressed="${m === "art" && !none}"`
+    + (none ? ` disabled title="No artwork found for this title"` : ``) + `>Art</button></div>`
+    + (none ? `<div class="artnote">no artwork for this title &mdash; showing the cartridge</div>` : ``);
 }
 function setArtMode(m){
   artMem = m;
