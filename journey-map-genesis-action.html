@@ -196,16 +196,43 @@ document.querySelectorAll(".pnode").forEach(el=>{
         return `<div class="tier ${on?'earned':'locked'}">${on?'&#9733;':'&#9734;'} <b>${t}</b> &mdash; ${p.t}<div class="tier-desc">${p.d}</div></div>`;}).join("")
       : `<div class="tier locked">&#9734; <b>No RetroAchievements set</b><div class="tier-desc">RetroAchievements has no set for this title, so there is nothing to unlock at this point.</div></div>`}
       <div class="hint">click anywhere to close</div></div></div>`;
-    pop.classList.add("open");
+    showPop();
   });
 });
 }
 drawNodes();
 // Achievement marks arrive later (a pull, or a device import): repaint the map.
-window.addEventListener("message", e=>{ if(e.data && e.data.type==="rgj-ach"){ drawNodes(); if(pop.classList.contains("open")) pop.classList.remove("open"); } });
+window.addEventListener("message", e=>{ if(e.data && e.data.type==="rgj-ach"){ drawNodes(); if(popOpen()) hidePop(false); } });
 const pop=document.getElementById("pop"), card=document.getElementById("popcard");
-pop.addEventListener("click", ()=>pop.classList.remove("open"));
-document.addEventListener("keydown", e=>{ if(e.key==="Escape") pop.classList.remove("open"); });
+
+/* Mobile Back should cancel this card, not walk back through the worlds you have visited.
+   Opening pushes one history entry; Back pops it and closes the card. Closing by tap or
+   Escape consumes that same entry so the history stays balanced. */
+let popPushed = false, popSelfBack = false;
+function popOpen(){ return pop.classList.contains("open"); }
+function hidePop(fromHistory){
+  const was = popOpen();
+  if(was) pop.classList.remove("open");
+  if(popPushed){
+    popPushed = false;
+    // Tap or Escape: give the entry back. The traversal it starts is ours, not the user's Back,
+    // so it is flagged and ignored rather than treated as another cancel.
+    if(!fromHistory && was){ popSelfBack = true; try{ history.back(); }catch(e){ popSelfBack = false; } }
+  }
+  return was;
+}
+function showPop(){
+  if(popOpen()) return;
+  pop.classList.add("open");
+  if(!popPushed){ try{ history.pushState({rgjPop:1}, ""); popPushed = true; }catch(e){} }
+}
+window.addEventListener("popstate", ()=>{
+  if(popSelfBack){ popSelfBack = false; return; }
+  if(popPushed || popOpen()) hidePop(true);
+});
+
+pop.addEventListener("click", ()=>hidePop(false));
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") hidePop(false); });
 
 // ---------- zoom & pan ----------
 const vp = document.getElementById("viewport"), inner = document.getElementById("inner"), zl = document.getElementById("zl");

@@ -446,7 +446,7 @@ function applyGate() {
   // page source too.
   const f = $("#journey-frame");
   if (f) {
-    if (f.dataset.loaded) { f.dataset.loaded = ""; f.removeAttribute("src"); }
+    if (f.dataset.loaded) { f.dataset.loaded = ""; navigateFrame(f, "about:blank"); }
     setMapLoading(false);
   }
   const set = (sel, txt) => { const el = $(sel); if (el) el.textContent = txt; };
@@ -775,6 +775,18 @@ document.addEventListener("click", (e) => {
 
 // A map loads the first time the Journey tab is shown, then again whenever a different one is
 // picked. Nothing downloads on page load.
+//
+// Switching worlds must never become a Back stop. Assigning an iframe's src adds an entry to the
+// joint session history, so the phone's Back button walked through previously viewed maps instead
+// of closing the card that was open on top of the current one. location.replace() swaps the entry
+// in place, so Back belongs to the page and to the map card, never to the world you left.
+function navigateFrame(f, url) {
+  try {
+    if (f.contentWindow && f.contentWindow.location) { f.contentWindow.location.replace(url); return; }
+  } catch (e) { /* cross-origin or not navigable yet — fall back to the attribute */ }
+  f.src = url;
+}
+
 let journeyLoaded = false;
 function loadJourney(id) {
   const map = JOURNEY_MAPS.find(m => m.id === (id || currentJourneyMap().id)) || JOURNEY_MAPS[0];
@@ -783,7 +795,7 @@ function loadJourney(id) {
   setMapLoading(true);
   f.dataset.loaded = map.id;
   f.dataset.retried = "";
-  f.src = `${map.file}?v=${JOURNEY_MAP_VERSION}`;
+  navigateFrame(f, `${map.file}?v=${JOURNEY_MAP_VERSION}`);
   f.title = `Journey map — ${map.platform} ${map.genre}`;
   // Never leave the spinner up forever if a load event never lands.
   clearTimeout(loadJourney.timer);
@@ -822,7 +834,7 @@ function journeyFrameLoaded() {
     if (f.dataset.retried !== want.id) {
       f.dataset.retried = want.id;
       setMapLoading(true);
-      f.src = `${want.file}?v=${JOURNEY_MAP_VERSION}&r=${Date.now()}`;
+      navigateFrame(f, `${want.file}?v=${JOURNEY_MAP_VERSION}&r=${Date.now()}`);
       return;
     }
   }

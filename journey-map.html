@@ -215,6 +215,33 @@ ${g.name==="Duck Tales"&&got>0?`<image class="sprite" x="${g.x-36.91487}" y="${g
   return out;
 }
 const pop=document.getElementById("pop"), card=document.getElementById("popcard");
+
+/* Mobile Back should cancel this card, not walk back through the worlds you have visited.
+   Opening pushes one history entry; Back pops it and closes the card. Closing by tap or
+   Escape consumes that same entry so the history stays balanced. */
+let popPushed = false, popSelfBack = false;
+function popOpen(){ return pop.classList.contains("open"); }
+function hidePop(fromHistory){
+  const was = popOpen();
+  if(was) pop.classList.remove("open");
+  if(popPushed){
+    popPushed = false;
+    // Tap or Escape: give the entry back. The traversal it starts is ours, not the user's Back,
+    // so it is flagged and ignored rather than treated as another cancel.
+    if(!fromHistory && was){ popSelfBack = true; try{ history.back(); }catch(e){ popSelfBack = false; } }
+  }
+  return was;
+}
+function showPop(){
+  if(popOpen()) return;
+  pop.classList.add("open");
+  if(!popPushed){ try{ history.pushState({rgjPop:1}, ""); popPushed = true; }catch(e){} }
+}
+window.addEventListener("popstate", ()=>{
+  if(popSelfBack){ popSelfBack = false; return; }
+  if(popPushed || popOpen()) hidePop(true);
+});
+
 let currentGame = null;
 function openCard(g){
   currentGame = g;
@@ -230,7 +257,7 @@ function openCard(g){
           return `<div class="tier ${on?'earned':'locked'}">${on?'&#9733;':'&#9734;'} <b>${TIERS[k]}</b> &mdash; ${p.t}<div class="tier-desc">${p.d}</div></div>`;}).join("")
         : `<div class="tier locked">&#9734; <b>No RetroAchievements set</b><div class="tier-desc">RetroAchievements has no set for this title, so there is nothing to unlock at this point.</div></div>`}
     <div class="hint">click anywhere to close</div></div></div>`;
-  pop.classList.add("open");
+  showPop();
 }
 /* ---- sprites rest until you look at them ----
    Every earned sprite is a looping walk-cycle GIF, so a fully played map is two
@@ -302,8 +329,8 @@ window.addEventListener("storage", e=>{
   if(e.key && e.key.indexOf("rgj-ach-earned-v1")===0 || e.key==="rgj-ach-v1"){ drawNodes();
     if(currentGame && pop.classList.contains("open")) openCard(currentGame); }
 });
-pop.addEventListener("click", ()=>{ pop.classList.remove("open"); restAll(); });
-document.addEventListener("keydown", e=>{ if(e.key==="Escape"){ pop.classList.remove("open"); restAll(); } });
+pop.addEventListener("click", ()=>{ if(hidePop(false)) restAll(); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape" && hidePop(false)) restAll(); });
 
 // ---------- zoom & pan ----------
 const vp = document.getElementById("viewport"), inner = document.getElementById("inner"), zl = document.getElementById("zl");
