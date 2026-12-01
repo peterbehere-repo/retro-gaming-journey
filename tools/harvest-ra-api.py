@@ -16,7 +16,7 @@ import json, os, re, subprocess, sys, pathlib, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".harvest" / "api"
-CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": [8, 76], "gba": 5, "nds": 18}  # genesis also matches Sega CD (9)
+CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": [8, 76], "sms": 11, "gba": 5, "nds": 18}  # genesis also matches Sega CD (9)
 KEY = os.environ.get("RA_KEY", "")
 UA = "Mozilla/5.0 (retro-gaming-journey bundle builder)"
 RELAX_UNLICENSED = False
@@ -31,6 +31,9 @@ DENY = {
     "tg16|gulliver boy",
     "tg16|startling odyssey",
     "tg16|xak",
+    # RA's Master System set has no Impossible Mission; the scorer's only neighbour was
+    # Rescue Mission (an unrelated light-gun game). Deny rather than show a stranger's picks.
+    "sms|impossible mission",
 }
 
 # Library titles whose RA name shares no useful token with ours, so scoring cannot
@@ -57,6 +60,8 @@ FORCE = {
     "tg16|marchen maze": "M\u00e4rchen Maze",
     "tg16|monster lair": "Monster Lair",
     "tg16|puyo puyo cd": "Puyo Puyo CD",
+    # Sega Master System: RA carries the full subtitle, the map uses the short name.
+    "sms|montezuma s revenge": "Montezuma's Revenge featuring Panama Joe",
 }
 JUNK = re.compile(r"^~|\[subset|~hack~|~prototype~|~unsolved~|~demo~|~bootleg~|translat|\(hack\)", re.I)
 

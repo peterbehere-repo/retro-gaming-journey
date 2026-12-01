@@ -17287,6 +17287,2749 @@
   "tg16|fushigi no umi no nadia": {
    "unmatched": true,
    "denied": true
+  },
+  "sms|sonic hedgehog": {
+   "raId": 9962,
+   "raTitle": "Sonic the Hedgehog",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47166,
+     "title": "Welcome to South Island",
+     "desc": "Complete Green Hill Zone.",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 47182,
+     "title": "Superb Specialty",
+     "desc": "Complete all eight special stages.",
+     "points": 10,
+     "ratio": 64,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 47186,
+     "title": "South Island Superstar",
+     "desc": "Complete the game with a 500,000-point special bonus and collect all 1-Ups, all Emeralds, all special stages, and no deaths.",
+     "points": 100,
+     "ratio": 1016,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|sonic hedgehog 2": {
+   "raId": 9997,
+   "raTitle": "Sonic the Hedgehog 2",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 90751,
+     "title": "Minecarts & Mandibles",
+     "desc": "Defeat the Pit Master and clear Under Ground Zone without using level select",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 90737,
+     "title": "Subterranean Riches of Act 1",
+     "desc": "Clear Under Ground Zone Act 1 with at least 220 rings without taking damage",
+     "points": 10,
+     "ratio": 34,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 90765,
+     "title": "The Greatest Bond Alive",
+     "desc": "Rescue Tails and finish the entire game without dying without using level select",
+     "points": 50,
+     "ratio": 248,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|sonic chaos": {
+   "raId": 10010,
+   "raTitle": "Sonic Chaos",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 314068,
+     "title": "Taking Off to the Skies",
+     "desc": "Acquire the Rocket Boots.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 322894,
+     "title": "Mecha Green Hill Explorer - Act 1",
+     "desc": "Earn an extra life in Mecha Green Hill Zone Act 1 by collecting 100 rings.",
+     "points": 5,
+     "ratio": 15,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 314021,
+     "title": "Immortal Hero",
+     "desc": "Complete the game without dying.",
+     "points": 50,
+     "ratio": 221,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|castle of illusion starring mickey mouse": {
+   "raId": 10554,
+   "raTitle": "Castle of Illusion starring Mickey Mouse",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 60230,
+     "title": "Mouse On A Hot Tin Roof",
+     "desc": "Pass through the shortcut in Strange Woods.",
+     "points": 3,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 60250,
+     "title": "This Is Not Really A Fair Battle, Is It?",
+     "desc": "Defeat the Evil Dragon in Witch Tower without taking damage.",
+     "points": 10,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 60264,
+     "title": "Army of Me",
+     "desc": "Finish the game without getting any max HP upgrade or dying.",
+     "points": 50,
+     "ratio": 277,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|land of illusion starring mickey mouse": {
+   "raId": 10013,
+   "raTitle": "Land of Illusion starring Mickey Mouse",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 49701,
+     "title": "Abso-Flute-Ly Amazing!",
+     "desc": "Obtain Magic Flute",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 49720,
+     "title": "Rock 'n' Roll",
+     "desc": "Defeat Palace Ruins Stage Boss without taking damage (starts after checkpoint)",
+     "points": 10,
+     "ratio": 19,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 49723,
+     "title": "Phantastic!",
+     "desc": "Defeat Phantom's Castle Stage Boss without taking damage",
+     "points": 25,
+     "ratio": 62,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|psychic world": {
+   "raId": 12417,
+   "raTitle": "Psychic World",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 59288,
+     "title": "Power Ascended I",
+     "desc": "Collect all ESP Power for upgrade available in Round 1 (don't use the teleportation ability)",
+     "points": 2,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 59295,
+     "title": "Going to Need More Traps",
+     "desc": "Escape from the spike trap corridor without taking damage or using the shield",
+     "points": 5,
+     "ratio": 42,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 59296,
+     "title": "Still Standing",
+     "desc": "Go an entire game without dying (don't use the teleportation ability)",
+     "points": 50,
+     "ratio": 439,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|psycho fox": {
+   "raId": 10046,
+   "raTitle": "Psycho Fox",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 72367,
+     "title": "Inari Nijuushin",
+     "desc": "Collect a 1up while in the overworld.",
+     "points": 5,
+     "ratio": 10,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 72351,
+     "title": "Trouble Making Tanuki",
+     "desc": "Start on 3-1, complete 3-2 and 3-3 without continues.",
+     "points": 10,
+     "ratio": 79,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 72365,
+     "title": "Shinu, Birdfly, Don't Bother Me",
+     "desc": "Beat the game without ever collecting Birdfly! (No Warp, Continues Allowed)",
+     "points": 50,
+     "ratio": 609,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|shinobi": {
+   "raId": 10034,
+   "raTitle": "Shinobi",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 48980,
+     "title": "Paralyzing Pressure",
+     "desc": "Obtain the Metal Binding Magic",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 48890,
+     "title": "Musashi's Mega Marks",
+     "desc": "Score 500,000 points",
+     "points": 5,
+     "ratio": 40,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 48833,
+     "title": "Shinobi Sharpshooter IX",
+     "desc": "Clear the ninth bonus stage",
+     "points": 25,
+     "ratio": 1207,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|r type": {
+   "raId": 10058,
+   "raTitle": "R-Type",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 52773,
+     "title": "Reflector",
+     "desc": "Max Laser",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 56713,
+     "title": "Jigsaw Battle",
+     "desc": "Destroy Monpaira without Reflect Laser",
+     "points": 5,
+     "ratio": 44,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 56586,
+     "title": "Bare Essentials",
+     "desc": "Beat R-Type without using the Force.",
+     "points": 50,
+     "ratio": 2519,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|power strike": {
+   "raId": 10000,
+   "raTitle": "Power Strike",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 295918,
+     "title": "Power Strike Takeoff",
+     "desc": "Clear Round 1",
+     "points": 5,
+     "ratio": 8,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 295925,
+     "title": "Round 2 Deathless",
+     "desc": "Clear Round 2 without dying",
+     "points": 10,
+     "ratio": 45,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 295929,
+     "title": "Round 6 Deathless",
+     "desc": "Clear Round 6 without dying",
+     "points": 25,
+     "ratio": 330,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|power strike ii": {
+   "raId": 10045,
+   "raTitle": "Power Strike II",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 336775,
+     "title": "Wanted: Stage 1 Cleared",
+     "desc": "Clear Stage 1 on Normal or Higher",
+     "points": 3,
+     "ratio": 4,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 336792,
+     "title": "Wanted: Stage 1 Dead",
+     "desc": "Clear Stage 1 on Wild",
+     "points": 5,
+     "ratio": 105,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 336799,
+     "title": "Wanted: Stage 8 Dead",
+     "desc": "Clear Stage 8 on Wild",
+     "points": 50,
+     "ratio": 2070,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|bomber raid": {
+   "raId": 10760,
+   "raTitle": "Bomber Raid",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 158620,
+     "title": "Items: Match 4",
+     "desc": "Get max (S)peed by raising it to level 4.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 158609,
+     "title": "Mission 5: Destroy The Ultimate Weapon",
+     "desc": "Complete Stage 5.",
+     "points": 5,
+     "ratio": 33,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 158623,
+     "title": "Challenge: Mr P-P-Perfect",
+     "desc": "Complete the entire game without dying and having max (P)ower.",
+     "points": 50,
+     "ratio": 519,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|space harrier": {
+   "raId": 10033,
+   "raTitle": "Space Harrier",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47831,
+     "title": "Dethroning Mr. Naka",
+     "desc": "Beat the default high score of 1,000,000 points",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 47905,
+     "title": "Ida Now or Later",
+     "desc": "Defeat Syura and clear Stage 8",
+     "points": 5,
+     "ratio": 74,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 48100,
+     "title": "Lakeside Memories",
+     "desc": "Beat the game on Hard difficulty",
+     "points": 50,
+     "ratio": 10282,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|after burner": {
+   "raId": 10051,
+   "raTitle": "After Burner",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 420017,
+     "title": "Stage 1 Clear",
+     "desc": "Clear stage 1 without sticking to the edges of the screen",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 420022,
+     "title": "Stage 6 Clear",
+     "desc": "Clear stage 6 without sticking to the edges of the screen",
+     "points": 5,
+     "ratio": 104,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 420044,
+     "title": "Top Gun",
+     "desc": "Beat the game without using any continues",
+     "points": 50,
+     "ratio": 9941,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|wonder boy": {
+   "raId": 10009,
+   "raTitle": "Wonder Boy",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 192499,
+     "title": "Hammer Time",
+     "desc": "Obtain a Hammer",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 192537,
+     "title": "Warp Socks",
+     "desc": "Reach the Bonus level in Area 10",
+     "points": 3,
+     "ratio": 48,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 192539,
+     "title": "Super Wonderboy",
+     "desc": "Finish the game with all dolls collected without a Game Over",
+     "points": 50,
+     "ratio": 2348,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|alex kidd in miracle world": {
+   "raId": 9998,
+   "raTitle": "Alex Kidd in Miracle World",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 308520,
+     "title": "Journey to the South",
+     "desc": "Reach the horizontally-scrolling area in the waters of Mt. Eternal",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 47726,
+     "title": "Down and Out",
+     "desc": "Clear the first area of Mt. Eternal without collecting any gold",
+     "points": 5,
+     "ratio": 18,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 47822,
+     "title": "Earning That Silver Spoon",
+     "desc": "Collect 6,000 gold",
+     "points": 25,
+     "ratio": 336,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|alex kidd in shinobi world": {
+   "raId": 10005,
+   "raTitle": "Alex Kidd in Shinobi World",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 48727,
+     "title": "Street Scavenger",
+     "desc": "Open all 3 of the treasure chests in Round 1-1",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 48725,
+     "title": "Katana Kidd of the Jungle",
+     "desc": "Clear Round 3 using only the non-upgraded sword",
+     "points": 10,
+     "ratio": 39,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 48238,
+     "title": "Miraculous Musashi of the Castle",
+     "desc": "Clear Round 4 without taking damage",
+     "points": 25,
+     "ratio": 324,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|fantasy zone": {
+   "raId": 10025,
+   "raTitle": "Fantasy Zone",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47462,
+     "title": "Plaleaf - Planet of Greenery",
+     "desc": "Clear Round 1",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 47718,
+     "title": "Hot Flashes",
+     "desc": "Stock up on Smart Bomb.",
+     "points": 5,
+     "ratio": 25,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 47714,
+     "title": "Konami Hard",
+     "desc": "Play first 7 rounds without turning left.",
+     "points": 25,
+     "ratio": 322,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|fantasy zone ii tears of opa opa": {
+   "raId": 10191,
+   "raTitle": "Fantasy Zone II: The Tears of Opa-Opa",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 207224,
+     "title": "Hiii!!!",
+     "desc": "Reach Top Hi-Score",
+     "points": 5,
+     "ratio": 7,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 232991,
+     "title": "Drink Me: Last Call",
+     "desc": "Find the Red Bottle in Round 7",
+     "points": 10,
+     "ratio": 92,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 242128,
+     "title": "Cyborg Egg",
+     "desc": "Beat the last boss without losing any health",
+     "points": 50,
+     "ratio": 1171,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|alien syndrome": {
+   "raId": 10747,
+   "raTitle": "Alien Syndrome",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 350398,
+     "title": "Calliope Clear",
+     "desc": "Defeat Squime and clear Round 1",
+     "points": 5,
+     "ratio": 11,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 73305,
+     "title": "Melpomene Hostage Rescuer",
+     "desc": "Save all 12 Hostages in Melpomene",
+     "points": 10,
+     "ratio": 108,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 73323,
+     "title": "No Station for Aliens",
+     "desc": "Clear the game without Dying",
+     "points": 50,
+     "ratio": 1284,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|zillion": {
+   "raId": 10969,
+   "raTitle": "Zillion",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 233790,
+     "title": "Beam Me Up",
+     "desc": "Use a computer code to warp back to the entrance elevator of the Norsa base.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 233808,
+     "title": "In the Norsa Base, Red Means Go",
+     "desc": "Find the red ID card.",
+     "points": 5,
+     "ratio": 24,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 233821,
+     "title": "No Time to Waste",
+     "desc": "Rescue Apple in less than 8 minutes and 45 seconds without using a continue.",
+     "points": 50,
+     "ratio": 589,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|zillion ii tri formation": {
+   "raId": 10716,
+   "raTitle": "Zillion II: The Tri Formation",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 614053,
+     "title": "Mission Commenced",
+     "desc": "Complete Stage 1 and begin your mission against the Nohza threat",
+     "points": 3,
+     "ratio": 9,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 616732,
+     "title": "Powered Up",
+     "desc": "Collect at least 7 A or Z Power-Ups in Stage 3 without dying",
+     "points": 10,
+     "ratio": 60,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 618543,
+     "title": "Mr. Gordo Would Be Proud",
+     "desc": "Complete the mission without using a continue",
+     "points": 50,
+     "ratio": 462,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|lord of sword": {
+   "raId": 10712,
+   "raTitle": "Lord of the Sword",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 491654,
+     "title": "Discover Amon",
+     "desc": "Visit Amon for the first time.",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 491655,
+     "title": "Aspiring Hero",
+     "desc": "Achieve a score of 100000.",
+     "points": 5,
+     "ratio": 58,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 491686,
+     "title": "Absolute Legend",
+     "desc": "Beat the game without dying.",
+     "points": 25,
+     "ratio": 1676,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|vampire master of darkness": {
+   "raId": 10015,
+   "raTitle": "Vampire: Master of Darkness",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 48058,
+     "title": "Much Water Has Flown",
+     "desc": "Clear Round 1. Mode Select is not allowed for any achievement in this set",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 48063,
+     "title": "Whitechapel Fiend",
+     "desc": "Clear Round 1 while using only the dagger and without picking up any sub-weapons",
+     "points": 10,
+     "ratio": 41,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 48067,
+     "title": "Come Freely, Go Safely",
+     "desc": "Clear Round 5 while using only the dagger and without picking up any sub-weapons",
+     "points": 25,
+     "ratio": 329,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|streets of rage": {
+   "raId": 14622,
+   "raTitle": "Streets of Rage",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 85252,
+     "title": "Ha Ha Ha! Stick 'em!",
+     "desc": "Pick up a knife",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 85257,
+     "title": "RVC Gots Muh Back",
+     "desc": "Have 5 Lives",
+     "points": 10,
+     "ratio": 26,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 85269,
+     "title": "DAN-TAS-TIC!",
+     "desc": "Beat the game from Level 1 on Hard Mode without using specials or continues.  Game overs not allowed",
+     "points": 50,
+     "ratio": 430,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|streets of rage 2": {
+   "raId": 11585,
+   "raTitle": "Streets of Rage 2",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 295379,
+     "title": "Fighters of the Streets",
+     "desc": "Complete Round 1 on Normal or Hard difficulty",
+     "points": 5,
+     "ratio": 9,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 295391,
+     "title": "More Searching for Loose Change",
+     "desc": "Reach a score of 100,000",
+     "points": 5,
+     "ratio": 47,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 295399,
+     "title": "Living Our Lives to the Fullest - Round 5",
+     "desc": "Beat Round 5 without dying more than two times on Normal or Hard difficulty, level select is allowed",
+     "points": 25,
+     "ratio": 539,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|golden axe": {
+   "raId": 10705,
+   "raTitle": "Golden Axe",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 62579,
+     "title": "You Can Close Yourself In Your Shell",
+     "desc": "Clear stage 1 and 2.",
+     "points": 10,
+     "ratio": 13,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 62589,
+     "title": "Let's Barbecue Tonight!",
+     "desc": "Clear stage 3 riding on Flame Dinosaur.",
+     "points": 10,
+     "ratio": 44,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 62601,
+     "title": "Burn Baby Burn - HA HA HA HA!",
+     "desc": "Use all variations of fire magic without dying.",
+     "points": 50,
+     "ratio": 295,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|ninja gaiden": {
+   "raId": 10014,
+   "raTitle": "Ninja Gaiden",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 48114,
+     "title": "Escape in a Forest ",
+     "desc": "Clear Chapter 1 (Mode Select not allowed)",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 48118,
+     "title": "Enemy Turf ",
+     "desc": "Clear Chapter 5 (Mode Select not allowed)",
+     "points": 10,
+     "ratio": 21,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 49256,
+     "title": "The Shogun of Darknesss",
+     "desc": "Defeat The Shogun of Darkness without being damaged",
+     "points": 25,
+     "ratio": 213,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|jurassic park": {
+   "raId": 11534,
+   "raTitle": "Jurassic Park",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 55869,
+     "title": "That's How it Always Starts",
+     "desc": "Watch the Gaming Intro",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 55918,
+     "title": "You'll Remember to Wash Your Hands Before you Eat Anything?",
+     "desc": "Defeat the Triceratops without being damaged",
+     "points": 5,
+     "ratio": 24,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 55888,
+     "title": "Life Finds a Way",
+     "desc": "Beat the game with 13 Lives and 9 first aid kits",
+     "points": 50,
+     "ratio": 588,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|star wars": {
+   "raId": 11497,
+   "raTitle": "Star Wars",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 624056,
+     "title": "Not so Clumsy and Random",
+     "desc": "Upgrade your blaster",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 624066,
+     "title": "No Longer Fully Operational",
+     "desc": "Disable the tractor beam in the Death Star core",
+     "points": 5,
+     "ratio": 61,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 624076,
+     "title": "A Jedi Like My Father",
+     "desc": "Beat the game on Jedi difficulty",
+     "points": 50,
+     "ratio": 904,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|michael jackson s moonwalker": {
+   "raId": 14363,
+   "raTitle": "Michael Jackson's Moonwalker",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 214712,
+     "title": "First Kid",
+     "desc": "Rescue your first children",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 214733,
+     "title": "Dominated Woods II",
+     "desc": "Finish Round 3-2 B without getting hit",
+     "points": 2,
+     "ratio": 7,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 214744,
+     "title": "Dominated The Enemy Hideout I",
+     "desc": "Finish Round 5-1 B without getting hit",
+     "points": 5,
+     "ratio": 53,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|batman returns": {
+   "raId": 11657,
+   "raTitle": "Batman Returns",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 463079,
+     "title": "Sinister Streets",
+     "desc": "Clear Stage 1 Route 1",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 463084,
+     "title": "Pandemonium Plaza",
+     "desc": "Clear Stage 2 Route 2",
+     "points": 3,
+     "ratio": 16,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 463093,
+     "title": "Crime Conqueror",
+     "desc": "Clear Stage 5 using any route with max speed and max batarang power",
+     "points": 25,
+     "ratio": 276,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|alien 3": {
+   "raId": 11660,
+   "raTitle": "Alien 3",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 60579,
+     "title": "Death Was Instantaneous II",
+     "desc": "Defeat the third Guardian with 2m16s left on the clock without taking damage",
+     "points": 5,
+     "ratio": 35,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 60571,
+     "title": "The Slaughterhouse",
+     "desc": "Complete level 4, 5, 6 and defeat the Guardian",
+     "points": 25,
+     "ratio": 134,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 60575,
+     "title": "Ripley, Signing Off",
+     "desc": "Go an entire game without dying",
+     "points": 50,
+     "ratio": 494,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|indiana jones and last crusade": {
+   "unmatched": true
+  },
+  "sms|spider man vs kingpin": {
+   "raId": 14849,
+   "raTitle": "Spider-Man vs. The Kingpin",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 153360,
+     "title": "A Gift, Not a Privilege",
+     "desc": "Defeat Doc Ock in the Warehouse",
+     "points": 5,
+     "ratio": 10,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 153372,
+     "title": "That Was a Blast",
+     "desc": "Defuse the bomb",
+     "points": 10,
+     "ratio": 105,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 153375,
+     "title": "With Great Power Comes Great Responsibility",
+     "desc": "Complete the game and defeat the Kingpin on Nightmare difficulty",
+     "points": 50,
+     "ratio": 1088,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|addams family": {
+   "raId": 14726,
+   "raTitle": "The Addams Family",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 89146,
+     "title": "0001 Cemetary Lane",
+     "desc": "Obtain the House Key",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 89164,
+     "title": "Blueblood Bastion",
+     "desc": "Be rich enough to enter your own room",
+     "points": 10,
+     "ratio": 55,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 89169,
+     "title": "Altogether Ooky",
+     "desc": "Save Morticia and beat the game without dying!",
+     "points": 50,
+     "ratio": 434,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|flintstones": {
+   "raId": 12897,
+   "raTitle": "The Flintstones",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 64857,
+     "title": "A Family That Dies Together",
+     "desc": "Lose a life after getting Pebbles in Stage 4",
+     "points": 1,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 64705,
+     "title": "How did you get up there, Pebbles?!",
+     "desc": "Complete Level 3 and reach Level 4",
+     "points": 10,
+     "ratio": 54,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 64861,
+     "title": "Father Of The Prehistoric Era",
+     "desc": "Complete Levels 1-4 and beat the game without dying",
+     "points": 50,
+     "ratio": 668,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|lion king": {
+   "raId": 20480,
+   "raTitle": "The Lion King",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 504203,
+     "title": "Light Kingdom",
+     "desc": "Complete the Pridelands on Lion Prince difficulty or above",
+     "points": 3,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 504220,
+     "title": "Nine Lives",
+     "desc": "Obtain the 1-up in Hyena Lair (Lives count must increase)",
+     "points": 3,
+     "ratio": 24,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 504222,
+     "title": "Hyena Den",
+     "desc": "Complete Hyena Lair on Lion King difficulty",
+     "points": 10,
+     "ratio": 96,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|vigilante": {
+   "raId": 10427,
+   "raTitle": "Vigilante",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 49677,
+     "title": "Throwin' Down in Town",
+     "desc": "Complete Stage 1",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 49685,
+     "title": "As Brawny, Brave and Brutal as Batman",
+     "desc": "Complete Stage 4 with 3 lives remaining",
+     "points": 5,
+     "ratio": 13,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 49831,
+     "title": "V for Vigilante",
+     "desc": "Complete a stage with a total of 70,000 points",
+     "points": 10,
+     "ratio": 27,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|rastan": {
+   "raId": 10898,
+   "raTitle": "Rastan",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 103787,
+     "title": "Kentorous",
+     "desc": "Defeat Kentorous",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 103792,
+     "title": "Read Dragon",
+     "desc": "Defeat Read Dragon",
+     "points": 10,
+     "ratio": 64,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 103801,
+     "title": "Rastanfari Man",
+     "desc": "Beat the game with no continues.",
+     "points": 50,
+     "ratio": 558,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|phantasy star": {
+   "raId": 9999,
+   "raTitle": "Phantasy Star",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 57025,
+     "title": "A Dome Haven",
+     "desc": "Visit Suelo for the first time",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 57375,
+     "title": "Spacecraft",
+     "desc": "Build a space ship",
+     "points": 5,
+     "ratio": 9,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 57465,
+     "title": "Phantasy Explorer XII (Baya Malay)",
+     "desc": "In Baya Malay, step on every point of interest and treasure chest tile without exiting Baya Malay, having any character knocked out, or using the Soothe Flute. Exit Baya Malay and re-enter to retry.",
+     "points": 25,
+     "ratio": 91,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|ys vanished omens": {
+   "raId": 10717,
+   "raTitle": "Ys: The Vanished Omens",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 243326,
+     "title": "The First Murder(s)",
+     "desc": "Aron achieves level 2.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 243346,
+     "title": "Aron's Elevated Assault",
+     "desc": "Slay 25 enemies on the mountainside above Zipek without restoring your health or leaving the area.",
+     "points": 10,
+     "ratio": 19,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 243352,
+     "title": "Bare-Fingered",
+     "desc": "Complete the game without picking up a single un-cursed equippable ring.",
+     "points": 50,
+     "ratio": 230,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|miracle warriors seal of dark lord": {
+   "raId": 12843,
+   "raTitle": "Miracle Warriors: Seal of the Dark Lord",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 74018,
+     "title": "Just Starting Off",
+     "desc": "Arrive at the village of Garia, south of your journey's outset.",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 74027,
+     "title": "You'll Need a Lot More than This",
+     "desc": "Carry 60,000 Guilders at once.",
+     "points": 10,
+     "ratio": 24,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 74053,
+     "title": "Sealing Her Fate",
+     "desc": "Defeat the Dark Lord Terarin and save the Five Lands!",
+     "points": 25,
+     "ratio": 72,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|ultima iv quest of avatar": {
+   "raId": 10032,
+   "raTitle": "Ultima IV: Quest of the Avatar",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 512012,
+     "title": "First Steps Into Battle",
+     "desc": "Defeat your first enemy",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 512030,
+     "title": "A Knight's Quest",
+     "desc": "Gain Honor three times in a single session by finding quest items",
+     "points": 3,
+     "ratio": 31,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 512010,
+     "title": "Ultimate Wisdom",
+     "desc": "Unlock the knowledge of the Codex to finish the game",
+     "points": 25,
+     "ratio": 508,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|spellcaster": {
+   "raId": 13233,
+   "raTitle": "SpellCaster",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 609831,
+     "title": "Al Dente and Proud",
+     "desc": "A rare moment of peace between battles. Enjoy a hearty bowl of pasta",
+     "points": 1,
+     "ratio": 7,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 610571,
+     "title": "Stormbreaker",
+     "desc": "Defeat the Thunder God and claim the Sword of Kusanagi within 10 seconds",
+     "points": 3,
+     "ratio": 61,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 609114,
+     "title": "Raider of the Lost Orbs",
+     "desc": "The deeper you go, the more the Pyramid gives... and takes. Recover STGH from each unique Big Blue Orb within the Pyramid",
+     "points": 25,
+     "ratio": 508,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|dragon crystal": {
+   "raId": 11586,
+   "raTitle": "Dragon Crystal",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 464794,
+     "title": "From the Ground Up",
+     "desc": "Reach Floor 5",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 464825,
+     "title": "Happy Medium",
+     "desc": "Find and equip the Cuirass, Chain Mail, and Scale Armor in a single run",
+     "points": 5,
+     "ratio": 24,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 464805,
+     "title": "With Flying Colors",
+     "desc": "Clear the game without using a continue",
+     "points": 25,
+     "ratio": 439,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|golvellius valley of doom": {
+   "raId": 10001,
+   "raTitle": "Golvellius: Valley of Doom",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 237946,
+     "title": "Time To Get Used To Snakes",
+     "desc": "Defeat the first giant snake.",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 237953,
+     "title": "Bested Rolick",
+     "desc": "Defeat Rolick without taking damage.",
+     "points": 10,
+     "ratio": 47,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 237979,
+     "title": "Bested Haidee",
+     "desc": "Defeat Haidee without taking damage.",
+     "points": 50,
+     "ratio": 895,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|golden axe warrior": {
+   "raId": 10004,
+   "raTitle": "Golden Axe Warrior",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 62604,
+     "title": "This Is Ideal for Me Because I'm a Viking",
+     "desc": "Obtain the Battle Axe.",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 62633,
+     "title": "The Souls of My Loved Ones Still Burn in My Heart",
+     "desc": "Defeat the boss of Labyrinth VII without taking damage.",
+     "points": 10,
+     "ratio": 55,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 62658,
+     "title": "Fireproof Warrior Prince",
+     "desc": "Beat the game without obtaining any weapon, shield, or armor upgrades and without learning the Water Magic.",
+     "points": 50,
+     "ratio": 463,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|wonder boy in monster land": {
+   "raId": 10777,
+   "raTitle": "Wonder Boy in Monster Land",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 58693,
+     "title": "Here I Go! Welcome to Monsterland !!!",
+     "desc": "Complete stage 1.",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 58704,
+     "title": "Follow The Voice Within Your Soul! ... The Dragon's Castle",
+     "desc": "Complete stage 12.",
+     "points": 10,
+     "ratio": 79,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 58730,
+     "title": "Double Dose Hazard",
+     "desc": "Defeat Dragon and Mecha Dragon on stage 12 without use ruby equipped with Leather Armor",
+     "points": 50,
+     "ratio": 1270,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|wonder boy in monster world": {
+   "raId": 10776,
+   "raTitle": "Wonder Boy in Monster World",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 503600,
+     "title": "Village Is Under the Attack",
+     "desc": "Travel to Alsedo, the Fairy Village.",
+     "points": 3,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 503592,
+     "title": "Forging the Legendary Weapon",
+     "desc": "Defeat the Ice Bomber in the ice castle and obtain the axe of ancients.",
+     "points": 5,
+     "ratio": 30,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 503584,
+     "title": "All I Need Is a Weapon in Hand",
+     "desc": "Beat the game without using magic, equipping armor, equipping a shield, or buying an elixir. No passwords allowed.",
+     "points": 25,
+     "ratio": 302,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|wonder boy iii dragon s trap": {
+   "raId": 10007,
+   "raTitle": "Wonder Boy III: The Dragon's Trap",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47288,
+     "title": "A Dragon's Power",
+     "desc": "Collect your first fire ball item.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 47261,
+     "title": "Mithril Sword",
+     "desc": "Buy the Mithril Sword from the main town shop.",
+     "points": 5,
+     "ratio": 8,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 47297,
+     "title": "Good Night, Monster-Land",
+     "desc": "Excluding Mecha Dragon, defeat any dragon without taking damage.",
+     "points": 25,
+     "ratio": 69,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|kenseiden": {
+   "raId": 10011,
+   "raTitle": "Kenseiden",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47457,
+     "title": "Kokeshi Hidden in the Mountains",
+     "desc": "Find a hidden-away area in Iyo.",
+     "points": 2,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 47438,
+     "title": "Shinku Kiri - Two Heads Were Better Than None",
+     "desc": "Defeat the boss of Iga to get Cutting the Air technique.",
+     "points": 10,
+     "ratio": 37,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 47454,
+     "title": "Believe in the Heart of Sword",
+     "desc": "Defeat the final boss without training at any dojo.",
+     "points": 50,
+     "ratio": 331,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|danan jungle fighter": {
+   "raId": 10556,
+   "raTitle": "Danan: The Jungle Fighter",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 563430,
+     "title": "Knife of the Panther",
+     "desc": "Discover the Knife of the Panther",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 563440,
+     "title": "The Third Test",
+     "desc": "Defeat Schtrouheim.",
+     "points": 5,
+     "ratio": 24,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 563446,
+     "title": "The Light is All You Need!",
+     "desc": "Complete the game without collecting any of the non-light weapons and amulet.",
+     "points": 25,
+     "ratio": 281,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|gain ground": {
+   "raId": 11659,
+   "raTitle": "Gain Ground",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 277372,
+     "title": "Baby Steps",
+     "desc": "Conquer 1-1 without dying (must kill all enemies)",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 277734,
+     "title": "Inconclusive",
+     "desc": "* Clear Round 4 The Near Future. No Special Mode Allowed.",
+     "points": 5,
+     "ratio": 24,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 277828,
+     "title": "5 Enter...Less Than That Leave",
+     "desc": "* Finish Gain Ground with 5 or less Fighters; will pause the moment 6 are collected. No Special Mode. No Continues Allowed.",
+     "points": 50,
+     "ratio": 701,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|heroes of lance": {
+   "unmatched": true
+  },
+  "sms|populous": {
+   "unmatched": true
+  },
+  "sms|rampart": {
+   "unmatched": true
+  },
+  "sms|haja no fuuin": {
+   "unmatched": true
+  },
+  "sms|makai retsuden": {
+   "unmatched": true
+  },
+  "sms|kujaku ou": {
+   "unmatched": true
+  },
+  "sms|dr robotnik s mean bean machine": {
+   "raId": 14364,
+   "raTitle": "Dr. Robotnik's Mean Bean Machine",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 514273,
+     "title": "Come to Arms",
+     "desc": "Beat Arms in Scenario Mode",
+     "points": 2,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 514289,
+     "title": "Easy Lessons",
+     "desc": "Complete levels 1-10 in Puzzle Mode in one session",
+     "points": 5,
+     "ratio": 14,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 514288,
+     "title": "Mean Beans Machine",
+     "desc": "Complete the Scenario Mode without using more than 2 continues",
+     "points": 25,
+     "ratio": 83,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|lemmings": {
+   "raId": 10711,
+   "raTitle": "Lemmings",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 188481,
+     "title": "Rock Bottom!",
+     "desc": "I hope you nuked that level",
+     "points": 2,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 188464,
+     "title": "Lemmingology 101",
+     "desc": "Complete levels 6 to 10 on Tricky difficulty",
+     "points": 5,
+     "ratio": 56,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 188503,
+     "title": "Sega Four",
+     "desc": "Complete level 18 on Mayhem difficulty and save 100% of Lemmings",
+     "points": 25,
+     "ratio": 924,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|maze hunter 3 d": {
+   "raId": 10770,
+   "raTitle": "Maze Hunter 3-D",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 57420,
+     "title": "Jump Shoes",
+     "desc": "Put on the red shoes of Magic Box",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 57393,
+     "title": "Mario's Way I (Metal Area-2)",
+     "desc": "Smash 7 creatures jumping on them with power shoes don't press button 1 or die",
+     "points": 5,
+     "ratio": 68,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 57427,
+     "title": "Legend of the Maze",
+     "desc": "Go an entire game without dying (cheat not allowed)",
+     "points": 50,
+     "ratio": 3067,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|monopoly": {
+   "raId": 10212,
+   "raTitle": "Monopoly",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 363043,
+     "title": "Let the Good Times Roll",
+     "desc": "Roll a double",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 363025,
+     "title": "The Mean Streets Outside Jail",
+     "desc": "Own St. Charles Place, States Avenue, and Virginia Avenue with a Hotel on each at the same time",
+     "points": 4,
+     "ratio": 13,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 363046,
+     "title": "Small Fish in a Big Pond",
+     "desc": "Win a game against at least 5 Expert CPU players",
+     "points": 25,
+     "ratio": 89,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|putt and putter": {
+   "raId": 26904,
+   "raTitle": "Putt & Putter",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 618343,
+     "title": "Just Tap It In",
+     "desc": "Score par or better on any hole. All achievements must be done in single player, with level select only allowed for level specific achievements.",
+     "points": 1,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 618344,
+     "title": "Practice Makes Perfect",
+     "desc": "Finish the 6 hole practice mode with a total score under par.",
+     "points": 5,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 618350,
+     "title": "Stage 3 Under Par",
+     "desc": "Finish stage 3 of 1Player mode with a total score under par.",
+     "points": 10,
+     "ratio": 402,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|solomon no kagi oujo rihita no namida": {
+   "raId": 11629,
+   "raTitle": "Solomon no Kagi: Oujo Rihita no Namida",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 63956,
+     "title": "Two Is Better than One",
+     "desc": "Unveil the hidden bell and complete Room 1 by rescuing two fairies without dying",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 63958,
+     "title": "Knowledge is Power",
+     "desc": "Increase to maximum capacity the amount of Fireball spells that you can store",
+     "points": 2,
+     "ratio": 59,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 63972,
+     "title": "Pisces Shrine",
+     "desc": "Beat rooms 45 through 48 without using continue (password allowed only for Room 45 access)",
+     "points": 25,
+     "ratio": 930,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|sega chess": {
+   "unmatched": true
+  },
+  "sms|mahjong sengoku jidai": {
+   "unmatched": true
+  },
+  "sms|trivial pursuit": {
+   "raId": 11584,
+   "raTitle": "Trivial Pursuit",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 607704,
+     "title": "Are You Not Entertained?",
+     "desc": "Obtain a wedge for the Ent'ment category",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 607705,
+     "title": "Got That One Right, Naturally!",
+     "desc": "Obtain a wedge for the Science & Nature category",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 607711,
+     "title": "Trivia Pursued",
+     "desc": "Obtain all six wedges, return to the center, and get the answer correct to win!",
+     "points": 3,
+     "ratio": 3,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|baku baku animal": {
+   "raId": 10755,
+   "raTitle": "Baku Baku Animal",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 70946,
+     "title": "Gallopy (Normal)",
+     "desc": "Defeat Gallopy on Normal",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 70961,
+     "title": "Queen (Hard)",
+     "desc": "Defeat Queen on Hard",
+     "points": 25,
+     "ratio": 69,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 71073,
+     "title": "Block Combo IV",
+     "desc": "Drop at least 40 blocks on your opponent at one time (Normal or Hard)",
+     "points": 50,
+     "ratio": 438,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|fantasy zone maze": {
+   "raId": 10879,
+   "raTitle": "Fantasy Zone: The Maze",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 535340,
+     "title": "Opa Opa, a Spaceship or a Man?",
+     "desc": "Complete Round 1",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 535377,
+     "title": "After This Training he Fled in Disgrace",
+     "desc": "Complete Round 38",
+     "points": 1,
+     "ratio": 64,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 535390,
+     "title": "The End",
+     "desc": "Complete Round 51 - Congrats!",
+     "points": 50,
+     "ratio": 4816,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|final bubble bobble": {
+   "raId": 10758,
+   "raTitle": "Final Bubble Bobble",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 621081,
+     "title": "Marathon Runner",
+     "desc": "Collect a shoe while not in a secret room",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 621031,
+     "title": "Taking Them Again",
+     "desc": "Defeat Super Maita again and complete Round 148",
+     "points": 10,
+     "ratio": 223,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 622083,
+     "title": "Bubble Overflow",
+     "desc": "Complete the game with a good ending, without using continues or passwords, and with a cumulative score of at least 10,000,000",
+     "points": 100,
+     "ratio": 15305,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|montezuma s revenge": {
+   "raId": 10817,
+   "raTitle": "Montezuma's Revenge featuring Panama Joe",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 356517,
+     "title": "More Hats for Joe - Stages 1-3",
+     "desc": "Gain an extra life in stage 1, 2, or 3.",
+     "points": 5,
+     "ratio": 13,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 356407,
+     "title": "Cleaning Out Kukulcan's Tomb",
+     "desc": "Complete stage 3.",
+     "points": 10,
+     "ratio": 123,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 356648,
+     "title": "From Xolotl to Montezuma in One Go",
+     "desc": "Starting from stage 1, complete all 11 stages without a game over.  Start over again from stage 1 to retry.",
+     "points": 50,
+     "ratio": 877,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|sonic spinball": {
+   "raId": 10735,
+   "raTitle": "Sonic Spinball",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 499753,
+     "title": "Hazardous Emerald",
+     "desc": "Collect a Chaos Emerald in Toxic Pools on Normal difficulty.",
+     "points": 2,
+     "ratio": 4,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 536983,
+     "title": "Daredevil",
+     "desc": "Clear a Bonus Stage after opening all 9 mystery boxes.",
+     "points": 5,
+     "ratio": 26,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 536982,
+     "title": "Way Past Cool",
+     "desc": "Complete the game on Normal difficulty without using a continue.",
+     "points": 25,
+     "ratio": 150,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|penguin land": {
+   "raId": 10323,
+   "raTitle": "Penguin Land",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 569019,
+     "title": "My Music Box",
+     "desc": "Access the sound test screen",
+     "points": 2,
+     "ratio": 37,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 570437,
+     "title": "Fast as the Wind",
+     "desc": "Complete round 10 with more than 77 seconds remaining",
+     "points": 10,
+     "ratio": 426,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 583899,
+     "title": "I'm Crazy and Have Too Much Time",
+     "desc": "Complete round 14 as a Ghost with 80 seconds or more remaining",
+     "points": 50,
+     "ratio": 6333,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|columns": {
+   "unmatched": true
+  },
+  "sms|klax": {
+   "unmatched": true
+  },
+  "sms|marble madness": {
+   "unmatched": true
+  },
+  "sms|woody pop": {
+   "unmatched": true
+  },
+  "sms|shanghai": {
+   "unmatched": true
+  },
+  "sms|king s quest quest for crown": {
+   "raId": 9996,
+   "raTitle": "King's Quest: Quest for the Crown",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 353393,
+     "title": "Getting Boulder",
+     "desc": "Get crushed by the rock.",
+     "points": 1,
+     "ratio": 3,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 353420,
+     "title": "The Bigger They Are...",
+     "desc": "Take the initiative, and defeat the giant directly.",
+     "points": 5,
+     "ratio": 19,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 353422,
+     "title": "Daventry Is Prosperous",
+     "desc": "Beat the game with 125 score.",
+     "points": 25,
+     "ratio": 118,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|fantastic dizzy": {
+   "raId": 11578,
+   "raTitle": "Fantastic Dizzy",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 627173,
+     "title": "Tossed Salad and Scrambled Eggs",
+     "desc": "Toss Pogie",
+     "points": 1,
+     "ratio": 16,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 627177,
+     "title": "Waiting to Eggs-hale",
+     "desc": "Complete the walk-the-plank minigame after collecting all 10 stars in one attempt",
+     "points": 5,
+     "ratio": 110,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 627172,
+     "title": "Deviled Egg",
+     "desc": "Defeat the evil wizard Zaks and save Daisy",
+     "points": 25,
+     "ratio": 665,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|mickey s ultimate challenge": {
+   "raId": 20601,
+   "raTitle": "Mickey's Ultimate Challenge",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 327211,
+     "title": "3 Potions, 3 Tries",
+     "desc": "Complete Any of Donald's 3 Potion Puzzles",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 326672,
+     "title": "Villiager Level Trades",
+     "desc": "Trade all 5 Items for Golden Beans",
+     "points": 3,
+     "ratio": 4,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 326665,
+     "title": "Now, That's Mickey's Ultimate Challenge!",
+     "desc": "Complete the Game on Hard Difficulty",
+     "points": 10,
+     "ratio": 17,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|where in world is carmen sandiego": {
+   "raId": 10122,
+   "raTitle": "Where in the World is Carmen Sandiego?",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 466127,
+     "title": "License to Sleuth",
+     "desc": "Get promoted to a Sleuth.",
+     "points": 5,
+     "ratio": 11,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 466134,
+     "title": "Weekend Break",
+     "desc": "Catch the suspect as an Ace Detective before the end of Friday.",
+     "points": 10,
+     "ratio": 33,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 466135,
+     "title": "Sherlocked In",
+     "desc": "In a single session, start as a Rookie and get promoted to an Ace Detective.",
+     "points": 25,
+     "ratio": 81,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|aztec adventure golden road to paradise": {
+   "raId": 11559,
+   "raTitle": "Aztec Adventure: The Golden Road to Paradise",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 319927,
+     "title": "A Helping Hand",
+     "desc": "Bribe an animal to assist you.",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 321165,
+     "title": "Marshy Wells",
+     "desc": "Find and use both wishing wells in stage 4.",
+     "points": 5,
+     "ratio": 55,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 324696,
+     "title": "A Swift Journey",
+     "desc": "Staring from the first stage, complete all stages in under 45 minutes and without a game over.",
+     "points": 25,
+     "ratio": 964,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|castelo ra tim bum": {
+   "raId": 13481,
+   "raTitle": "Castelo R\u00e1-Tim-Bum",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 238011,
+     "title": "Gato",
+     "desc": "Find Gato",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 238004,
+     "title": "Mau",
+     "desc": "Receive the third ingredient from Mau after beating the third stage",
+     "points": 5,
+     "ratio": 16,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 238012,
+     "title": "Nino",
+     "desc": "Beat the game without continue",
+     "points": 25,
+     "ratio": 89,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|sitio do picapau amarelo": {
+   "raId": 11589,
+   "raTitle": "S\u00edtio do Picapau Amarelo",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 607288,
+     "title": "Obrigado Amigo, Voc\u00ea \u00e9 um Amigo",
+     "desc": "Free the caged bird hidden behind Saci while playing as Pedrinho",
+     "points": 1,
+     "ratio": 32,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 607296,
+     "title": "...Que Eu Quero Voar",
+     "desc": "Free all the caged birds in Curupira's woods",
+     "points": 5,
+     "ratio": 629,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 607314,
+     "title": "N\u00e3o Pega Daqui, Nem Pega de L\u00e1!",
+     "desc": "Finish the game without losing a life",
+     "points": 50,
+     "ratio": 6295,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|chapolim x dracula um duelo assustador": {
+   "raId": 11638,
+   "raTitle": "Chapolim x Dracula: Um Duelo Assustador",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 606298,
+     "title": "Mais vale a m\u00e3o que 5 voando",
+     "desc": "Reach 10,000 points",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 606292,
+     "title": "O Tesouro do Pirata Alma Negra",
+     "desc": "Plunder all 12 treasures hidden across Stage 1",
+     "points": 5,
+     "ratio": 57,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 606291,
+     "title": "N\u00e3o Contavam Com Minha Ast\u00facia!",
+     "desc": "Complete Stage 6",
+     "points": 25,
+     "ratio": 725,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|hoshi wo sagashite": {
+   "unmatched": true
+  },
+  "sms|sukeban deka ii shoujo tekkamen densetsu": {
+   "unmatched": true
+  },
+  "sms|high school kimengumi": {
+   "unmatched": true
+  },
+  "sms|tensai bakabon": {
+   "unmatched": true
+  },
+  "sms|loretta no shouzou sherlock holmes": {
+   "unmatched": true
+  },
+  "sms|back to future part ii": {
+   "unmatched": true
+  },
+  "sms|anmitsu hime": {
+   "unmatched": true
+  },
+  "sms|dick tracy": {
+   "unmatched": true
+  },
+  "sms|spy vs spy": {
+   "unmatched": true
+  },
+  "sms|impossible mission": {
+   "unmatched": true,
+   "denied": true
+  },
+  "sms|prince of persia": {
+   "unmatched": true
+  },
+  "sms|satellite 7": {
+   "unmatched": true
   }
  }
 }

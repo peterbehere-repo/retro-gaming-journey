@@ -690,6 +690,69 @@ const JOURNEY_MAPS = [
     blurb: "The TurboGrafx-16 point-and-click route — Beyond Shadowgate to Nadia down a neon " +
            "night island of detective offices, portcullis gates, a circus and a sunken submarine.",
   },
+
+  // Sega Master System: no cartridge scan set exists for the Mark III anywhere we can verify,
+  // so each card has two sides — the retail box and the game's own title screen.
+  {
+    id: "sms-action",
+    label: "Master System · Action",
+    platform: "Sega Master System",
+    genre: "Action",
+    file: "journey-map-sms-action.html",
+    marker: "Sega Master System Action",
+    sea: "#0d7ba8",
+    blurb: "The Master System action route — Psychic World to R-Type across a green island of " +
+           "jungle shrines, a rocket pad, a castle keep, a carnival, a haunted graveyard, an oil " +
+           "works and a live volcano, twenty points in one unbroken trail.",
+  },
+  {
+    id: "sms-adventure",
+    label: "Master System · Adventure",
+    platform: "Sega Master System",
+    genre: "Adventure",
+    file: "journey-map-sms-adventure.html",
+    marker: "Sega Master System Adventure",
+    sea: "#17788a",
+    blurb: "The Master System adventure route — The Addams Family to Rastan over a forest island " +
+           "of a crypt gate, a dragon's skull, waterfalls, a hedge maze, a snowbound pass and a " +
+           "rope bridge.",
+  },
+  {
+    id: "sms-rpg",
+    label: "Master System · RPG",
+    platform: "Sega Master System",
+    genre: "RPG",
+    file: "journey-map-sms-rpg.html",
+    marker: "Sega Master System RPG",
+    sea: "#2a6a86",
+    blurb: "The Master System role-playing route — Heroes of the Lance to Gain Ground across a " +
+           "violet desert of standing stones, a crashed ship, a pyramid, a floating castle, a " +
+           "wizard's tower, an ice palace and a colosseum.",
+  },
+  {
+    id: "sms-puzzle",
+    label: "Master System · Puzzle",
+    platform: "Sega Master System",
+    genre: "Puzzle",
+    file: "journey-map-sms-puzzle.html",
+    marker: "Sega Master System Puzzle",
+    sea: "#137a86",
+    blurb: "The Master System puzzle route — Putt & Putter to Fantasy Zone: The Maze through a " +
+           "turquoise archipelago of chessboard plains, a stacked gem column, a bean tower, a " +
+           "pinball ramp, a hedge maze and a mahjong quarry.",
+  },
+  {
+    id: "sms-vn",
+    label: "Master System · Adventure Games",
+    platform: "Sega Master System",
+    genre: "Visual Novels / Point & Click",
+    file: "journey-map-sms-vn.html",
+    marker: "Sega Master System Visual Novels",
+    sea: "#141a3c",
+    blurb: "The Master System point-and-click route — Back to the Future Part II to Chapolim x " +
+           "Dracula down a moonlit island of a detective office, a clock tower, a haunted mansion, " +
+           "a theatre, a windmill and a stone circle.",
+  },
 ];
 const JOURNEY_MAP_VERSION = "iter28";
 const JOURNEY_MAP_KEY = "rgj.journeyMap";
