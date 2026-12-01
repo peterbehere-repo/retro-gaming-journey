@@ -64,7 +64,7 @@ const GAME_LIBRARY = {
       "Neutopia", "Neutopia II", "The Legendary Axe II", "Dungeon Explorer", "Dungeon Explorer II",
       "Cadash", "Ys Book I & II", "Ys III: Wanderers from Ys", "Dragon's Curse", "Military Madness",
       "Beyond Shadowgate", "Cratermaze", "TaleSpin", "Falcon", "Chiki Chiki Boys",
-      "Tiger Road", "New Adventure Island", "Gargoyle's Quest II", "Somer Assault", "Bravoman"
+      "Tiger Road", "New Adventure Island", "Monster Lair", "Somer Assault", "Bravoman"
     ],
     "genesis": [
       "Pirates! Gold", "Beyond Oasis", "Monster World IV", "Wonder Boy in Monster World", "Landstalker",
@@ -139,8 +139,8 @@ const GAME_LIBRARY = {
     "tg16": [
       "Alien Crush", "Devil's Crush", "Bomberman '93", "Bomberman '94", "Chew Man Fu",
       "Cratermaze", "Drop Off", "Klax", "Be Ball", "Boxy Boy",
-      "Pac-Land", "Time Cruise", "Tricky Kick", "Break In", "Block Out",
-      "Columns", "Puzznic", "Zipang", "Yo' Bro", "Pushover"
+      "Pac-Land", "Time Cruise", "Tricky Kick", "Break In", "Hatris",
+      "Columns", "Puzznic", "Zipang", "Yo' Bro", "Puyo Puyo CD"
     ],
     "genesis": [
       "Columns III", "Dr. Robotnik's Mean Bean Machine", "Puyo Puyo 2", "The Lost Vikings", "Lemmings",

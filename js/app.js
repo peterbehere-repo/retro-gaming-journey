@@ -676,7 +676,7 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-puzzle.html",
     marker: "TurboGrafx-16 Puzzle",
     sea: "#15707c",
-    blurb: "The TurboGrafx-16 puzzle route — Alien Crush to Pushover past two pinball caverns, " +
+    blurb: "The TurboGrafx-16 puzzle route — Alien Crush to Tricky Kick past two pinball caverns, " +
            "bomb yards, a bean tower and a field of rotating rods.",
   },
   {

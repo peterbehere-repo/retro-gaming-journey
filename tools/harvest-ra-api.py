@@ -20,35 +20,43 @@ CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": [8, 76], "gba": 5, "
 KEY = os.environ.get("RA_KEY", "")
 UA = "Mozilla/5.0 (retro-gaming-journey bundle builder)"
 RELAX_UNLICENSED = False
+# Titles where the scorer finds a plausible-looking but WRONG set, and the right one
+# does not exist on RA at all. Keyed "<platform>|<norm_title()>". Without this, the
+# fuzzy score hands Dungeon Explorer II the Dungeon Explorer achievements, Xak the
+# Xak III ones, and Gulliver Boy the Puzzle Boy ones. "No set" is the honest answer.
+DENY = {
+    "tg16|dungeon explorer ii",
+    "tg16|dragon knight iii",
+    "tg16|fushigi no umi no nadia",
+    "tg16|gulliver boy",
+    "tg16|startling odyssey",
+    "tg16|xak",
+}
+
 # Library titles whose RA name shares no useful token with ours, so scoring cannot
-# find them. Keyed by norm_title(). "Puyo Puyo 2" shipped on Genesis as "Puyo Puyo
-# Tsuu"; without this it lands on plain "Puyo Puyo", a different game.
+# find them. Keyed "<platform>|<norm_title()>". The platform prefix is load-bearing:
+# an unscoped key silently rewrote the same title on every console (a global
+# "maniac mansion" entry pointed NES and Genesis Maniac Mansion at a TG16 CD visual
+# novel). Never key this map by bare title.
 FORCE = {
-    "puyo puyo 2": "Puyo Puyo Tsuu",
+    "genesis|puyo puyo 2": "Puyo Puyo Tsuu",
     # TurboGrafx-16: RA's titles use colons and diacritics the scorer will not bridge,
     # and the library's older invented names for a few CD titles never existed on RA.
-    "ys book i and ii": "Ys: Book I & II",
-    "ys iii wanderers from ys": "Ys III: Wanderers from Ys",
-    "beyond shadowgate": "Beyond Shadowgate",
-    "cosmic fantasy 2": "Cosmic Fantasy 2",
-    "vasteel": "Vasteel",
-    "loom": "Loom",
-    "dragon knight ii": "Dragon Knight II",
-    "valis ii": "Valis II",
-    "xak iii the eternal recurrence": "Xak III: The Eternal Recurrence",
-    "legend of hero tonma": "Legend of Hero Tonma",
-    "dragon slayer the legend of heroes": "Dragon Slayer: The Legend of Heroes",
-    "double dungeons": "Double Dungeons",
-    "marchen maze": "M\u00e4rchen Maze",
-    "gargoyle s quest ii": "Monster Lair",
-    "yserbius": "Dragon Knight II",
-    "wonder boy visual": "Dragon Knight III",
-    "valis visuals": "Valis II",
-    "digital comic monsters": "Digital Comic Patlabor: Chapter of Griffon",
-    "gradius story": "Cosmic Fantasy: Bouken Shounen Yuu",
-    "maniac mansion": "Xak III: The Eternal Recurrence",
-    "pushover": "Puyo Puyo CD",
-    "shiryu fushigi no ryu": "Dragon Slayer: The Legend of Heroes",
+    "tg16|ys book i and ii": "Ys: Book I & II",
+    "tg16|ys iii wanderers from ys": "Ys III: Wanderers from Ys",
+    "tg16|beyond shadowgate": "Beyond Shadowgate",
+    "tg16|cosmic fantasy 2": "Cosmic Fantasy 2",
+    "tg16|vasteel": "Vasteel",
+    "tg16|loom": "Loom",
+    "tg16|dragon knight ii": "Dragon Knight II",
+    "tg16|valis ii": "Valis II",
+    "tg16|xak iii the eternal recurrence": "Xak III: The Eternal Recurrence",
+    "tg16|legend of hero tonma": "Legend of Hero Tonma",
+    "tg16|dragon slayer the legend of heroes": "Dragon Slayer: The Legend of Heroes",
+    "tg16|double dungeons": "Double Dungeons",
+    "tg16|marchen maze": "M\u00e4rchen Maze",
+    "tg16|monster lair": "Monster Lair",
+    "tg16|puyo puyo cd": "Puyo Puyo CD",
 }
 JUNK = re.compile(r"^~|\[subset|~hack~|~prototype~|~unsolved~|~demo~|~bootleg~|translat|\(hack\)", re.I)
 
@@ -212,7 +220,11 @@ def main(argv):
 
         done = miss = 0
         for title in titles:
-            forced = FORCE.get(norm_title(title))
+            if f"{platform}|{norm_title(title)}" in DENY:
+                out["games"][f"{platform}|{norm_title(title)}"] = {"unmatched": True, "denied": True}
+                miss += 1
+                continue
+            forced = FORCE.get(f"{platform}|{norm_title(title)}")
             if forced:
                 hits = [g for g in games if g.get("Title") == forced]
                 if hits:
