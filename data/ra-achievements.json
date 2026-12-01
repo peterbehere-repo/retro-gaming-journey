@@ -17288,114 +17288,6 @@
    "unmatched": true,
    "denied": true
   },
-  "sms|sonic hedgehog": {
-   "raId": 9962,
-   "raTitle": "Sonic the Hedgehog",
-   "raConsole": "Master System",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 47166,
-     "title": "Welcome to South Island",
-     "desc": "Complete Green Hill Zone.",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 47182,
-     "title": "Superb Specialty",
-     "desc": "Complete all eight special stages.",
-     "points": 10,
-     "ratio": 64,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 47186,
-     "title": "South Island Superstar",
-     "desc": "Complete the game with a 500,000-point special bonus and collect all 1-Ups, all Emeralds, all special stages, and no deaths.",
-     "points": 100,
-     "ratio": 1016,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "sms|sonic hedgehog 2": {
-   "raId": 9997,
-   "raTitle": "Sonic the Hedgehog 2",
-   "raConsole": "Master System",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 90751,
-     "title": "Minecarts & Mandibles",
-     "desc": "Defeat the Pit Master and clear Under Ground Zone without using level select",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 90737,
-     "title": "Subterranean Riches of Act 1",
-     "desc": "Clear Under Ground Zone Act 1 with at least 220 rings without taking damage",
-     "points": 10,
-     "ratio": 34,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 90765,
-     "title": "The Greatest Bond Alive",
-     "desc": "Rescue Tails and finish the entire game without dying without using level select",
-     "points": 50,
-     "ratio": 248,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "sms|sonic chaos": {
-   "raId": 10010,
-   "raTitle": "Sonic Chaos",
-   "raConsole": "Master System",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 314068,
-     "title": "Taking Off to the Skies",
-     "desc": "Acquire the Rocket Boots.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 322894,
-     "title": "Mecha Green Hill Explorer - Act 1",
-     "desc": "Earn an extra life in Mecha Green Hill Zone Act 1 by collecting 100 rings.",
-     "points": 5,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 314021,
-     "title": "Immortal Hero",
-     "desc": "Complete the game without dying.",
-     "points": 50,
-     "ratio": 221,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
   "sms|castle of illusion starring mickey mouse": {
    "raId": 10554,
    "raTitle": "Castle of Illusion starring Mickey Mouse",
@@ -17792,36 +17684,112 @@
    ],
    "unmatched": false
   },
-  "sms|wonder boy": {
-   "raId": 10009,
-   "raTitle": "Wonder Boy",
+  "sms|altered beast": {
+   "raId": 10748,
+   "raTitle": "Altered Beast",
    "raConsole": "Master System",
    "matchScore": 100,
    "picks": [
     {
-     "id": 192499,
-     "title": "Hammer Time",
-     "desc": "Obtain a Hammer",
+     "id": 400728,
+     "title": "Easy Mode",
+     "desc": "Starts the game with 2 extra life bars.",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 400722,
+     "title": "Aggar",
+     "desc": "Defeat Aggar without taking damage.",
+     "points": 10,
+     "ratio": 34,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 400726,
+     "title": "Athena",
+     "desc": "Score 400,000 points.",
+     "points": 50,
+     "ratio": 538,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|cloud master": {
+   "unmatched": true,
+   "denied": true
+  },
+  "sms|ninja": {
+   "raId": 10773,
+   "raTitle": "The Ninja",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 180744,
+     "title": "It's a start",
+     "desc": "Find the first green scroll",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 180747,
+     "title": "What are the chances?",
+     "desc": "Find the fourth green scroll",
+     "points": 4,
+     "ratio": 17,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 180749,
+     "title": "It was worth it.....right?",
+     "desc": "Kill the final boss, get the girl, complete the game",
+     "points": 25,
+     "ratio": 143,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "sms|wonder boy iii dragon s trap": {
+   "raId": 10007,
+   "raTitle": "Wonder Boy III: The Dragon's Trap",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47288,
+     "title": "A Dragon's Power",
+     "desc": "Collect your first fire ball item.",
      "points": 1,
      "ratio": 1,
      "type": "",
      "tier": "easy"
     },
     {
-     "id": 192537,
-     "title": "Warp Socks",
-     "desc": "Reach the Bonus level in Area 10",
-     "points": 3,
-     "ratio": 48,
+     "id": 47261,
+     "title": "Mithril Sword",
+     "desc": "Buy the Mithril Sword from the main town shop.",
+     "points": 5,
+     "ratio": 8,
      "type": "",
      "tier": "intermediate"
     },
     {
-     "id": 192539,
-     "title": "Super Wonderboy",
-     "desc": "Finish the game with all dolls collected without a Game Over",
-     "points": 50,
-     "ratio": 2348,
+     "id": 47297,
+     "title": "Good Night, Monster-Land",
+     "desc": "Excluding Mecha Dragon, defeat any dragon without taking damage.",
+     "points": 25,
+     "ratio": 69,
      "type": "",
      "tier": "advanced"
     }
@@ -19055,42 +19023,6 @@
    ],
    "unmatched": false
   },
-  "sms|wonder boy iii dragon s trap": {
-   "raId": 10007,
-   "raTitle": "Wonder Boy III: The Dragon's Trap",
-   "raConsole": "Master System",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 47288,
-     "title": "A Dragon's Power",
-     "desc": "Collect your first fire ball item.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 47261,
-     "title": "Mithril Sword",
-     "desc": "Buy the Mithril Sword from the main town shop.",
-     "points": 5,
-     "ratio": 8,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 47297,
-     "title": "Good Night, Monster-Land",
-     "desc": "Excluding Mecha Dragon, defeat any dragon without taking damage.",
-     "points": 25,
-     "ratio": 69,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
   "sms|kenseiden": {
    "raId": 10011,
    "raTitle": "Kenseiden",
@@ -19217,41 +19149,9 @@
   "sms|kujaku ou": {
    "unmatched": true
   },
-  "sms|dr robotnik s mean bean machine": {
-   "raId": 14364,
-   "raTitle": "Dr. Robotnik's Mean Bean Machine",
-   "raConsole": "Master System",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 514273,
-     "title": "Come to Arms",
-     "desc": "Beat Arms in Scenario Mode",
-     "points": 2,
-     "ratio": 3,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 514289,
-     "title": "Easy Lessons",
-     "desc": "Complete levels 1-10 in Puzzle Mode in one session",
-     "points": 5,
-     "ratio": 14,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 514288,
-     "title": "Mean Beans Machine",
-     "desc": "Complete the Scenario Mode without using more than 2 continues",
-     "points": 25,
-     "ratio": 83,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
+  "sms|gauntlet": {
+   "unmatched": true,
+   "denied": true
   },
   "sms|lemmings": {
    "raId": 10711,
@@ -19619,41 +19519,13 @@
    ],
    "unmatched": false
   },
-  "sms|sonic spinball": {
-   "raId": 10735,
-   "raTitle": "Sonic Spinball",
-   "raConsole": "Master System",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 499753,
-     "title": "Hazardous Emerald",
-     "desc": "Collect a Chaos Emerald in Toxic Pools on Normal difficulty.",
-     "points": 2,
-     "ratio": 4,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 536983,
-     "title": "Daredevil",
-     "desc": "Clear a Bonus Stage after opening all 9 mystery boxes.",
-     "points": 5,
-     "ratio": 26,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 536982,
-     "title": "Way Past Cool",
-     "desc": "Complete the game on Normal difficulty without using a continue.",
-     "points": 25,
-     "ratio": 150,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
+  "sms|krusty s fun house": {
+   "unmatched": true,
+   "denied": true
+  },
+  "sms|teddy boy": {
+   "unmatched": true,
+   "denied": true
   },
   "sms|penguin land": {
    "raId": 10323,

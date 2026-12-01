@@ -35,17 +35,12 @@ const GAME_LIBRARY = {
       "Vectorman", "Earthworm Jim", "Strider", "Aladdin", "Mercs",
       "Ghouls 'n Ghosts", "Thunder Force IV", "Splatterhouse 3", "Musha", "Dynamite Headdy"
     ],
-    "sms": [
-      "Sonic the Hedgehog", "Sonic the Hedgehog 2",
-      "Sonic Chaos", "Castle of Illusion starring Mickey Mouse",
-      "Land of Illusion starring Mickey Mouse", "Psychic World",
-      "Psycho Fox", "Shinobi",
-      "R-Type", "Power Strike",
-      "Power Strike II", "Bomber Raid",
-      "Space Harrier", "After Burner",
-      "Wonder Boy", "Alex Kidd in Miracle World",
-      "Alex Kidd in Shinobi World", "Fantasy Zone",
-      "Fantasy Zone II: The Tears of Opa-Opa", "Alien Syndrome",
+        "sms": [
+      "Castle of Illusion starring Mickey Mouse", "Land of Illusion starring Mickey Mouse", "Psychic World", "Psycho Fox",
+      "Shinobi", "R-Type", "Power Strike", "Power Strike II",
+      "Bomber Raid", "Space Harrier", "After Burner", "Altered Beast",
+      "Cloud Master", "The Ninja", "Wonder Boy III: The Dragon's Trap", "Alex Kidd in Miracle World",
+      "Alex Kidd in Shinobi World", "Fantasy Zone", "Fantasy Zone II: The Tears of Opa-Opa", "Alien Syndrome"
     ],
     "snes": [
       "Super Metroid", "Super Mario World", "Mega Man X", "Castlevania IV", "Contra III",
@@ -85,17 +80,12 @@ const GAME_LIBRARY = {
       "Light Crusader", "Ecco the Dolphin", "Ecco: The Tides of Time", "Chakan: The Forever Man", "Jurassic Park",
       "X-Men 2: Clone Wars", "The Lost World: Jurassic Park", "Cadash", "Starflight", "Crusader of Centy"
     ],
-    "sms": [
-      "Zillion", "Zillion II: The Tri Formation",
-      "Lord of the Sword", "Vampire: Master of Darkness",
-      "Streets of Rage", "Streets of Rage 2",
-      "Golden Axe", "Ninja Gaiden",
-      "Jurassic Park", "Star Wars",
-      "Michael Jackson's Moonwalker", "Batman Returns",
-      "Alien 3", "Indiana Jones and the Last Crusade",
-      "Spider-Man vs. The Kingpin", "The Addams Family",
-      "The Flintstones", "The Lion King",
-      "Vigilante", "Rastan",
+        "sms": [
+      "Zillion", "Zillion II: The Tri Formation", "Lord of the Sword", "Vampire: Master of Darkness",
+      "Streets of Rage", "Streets of Rage 2", "Golden Axe", "Ninja Gaiden",
+      "Jurassic Park", "Star Wars", "Michael Jackson's Moonwalker", "Batman Returns",
+      "Alien 3", "Indiana Jones and the Last Crusade", "Spider-Man vs. The Kingpin", "The Addams Family",
+      "The Flintstones", "The Lion King", "Vigilante", "Rastan"
     ],
     "snes": [
       "The Legend of Zelda: A Link to the Past", "Super Metroid", "Super Mario RPG", "Secret of Mana", "Terranigma",
@@ -135,17 +125,12 @@ const GAME_LIBRARY = {
       "Crusader of Centy", "Beyond Oasis", "Landstalker", "Light Crusader", "Buck Rogers: Countdown to Doomsday",
       "Faery Tale Adventure", "Shining in the Darkness", "Sorcerer's Kingdom", "Might and Magic II", "Rings of Power"
     ],
-    "sms": [
-      "Phantasy Star", "Ys: The Vanished Omens",
-      "Miracle Warriors: Seal of the Dark Lord", "Ultima IV: Quest of the Avatar",
-      "SpellCaster", "Dragon Crystal",
-      "Golvellius: Valley of Doom", "Golden Axe Warrior",
-      "Wonder Boy in Monster Land", "Wonder Boy in Monster World",
-      "Wonder Boy III: The Dragon's Trap", "Kenseiden",
-      "Danan: The Jungle Fighter", "Gain Ground",
-      "Heroes of the Lance", "Populous",
-      "Rampart", "Haja no Fuuin",
-      "Makai Retsuden", "Kujaku Ou",
+        "sms": [
+      "Phantasy Star", "Ys: The Vanished Omens", "Miracle Warriors: Seal of the Dark Lord", "Ultima IV: Quest of the Avatar",
+      "SpellCaster", "Dragon Crystal", "Golvellius: Valley of Doom", "Golden Axe Warrior",
+      "Wonder Boy in Monster Land", "Wonder Boy in Monster World", "Kenseiden", "Danan: The Jungle Fighter",
+      "Gain Ground", "Heroes of the Lance", "Populous", "Rampart",
+      "Haja no Fuuin", "Makai Retsuden", "Kujaku Ou", "Gauntlet"
     ],
     "snes": [
       "Chrono Trigger", "Final Fantasy VI", "EarthBound", "Super Mario RPG", "Final Fantasy IV",
@@ -185,17 +170,12 @@ const GAME_LIBRARY = {
       "Flicky", "Columns", "Trampoline Terror!", "Bonanza Bros.", "Zoom!",
       "Mega Bomberman", "Dune II: Battle for Arrakis", "Paperboy", "Mickey's Ultimate Challenge", "Gear Works"
     ],
-    "sms": [
-      "Dr. Robotnik's Mean Bean Machine", "Lemmings",
-      "Maze Hunter 3-D", "Monopoly",
-      "Putt & Putter", "Solomon no Kagi: Oujo Rihita no Namida",
-      "Sega Chess", "Mahjong Sengoku Jidai",
-      "Trivial Pursuit", "Baku Baku Animal",
-      "Fantasy Zone: The Maze", "Final Bubble Bobble",
-      "Montezuma's Revenge", "Sonic Spinball",
-      "Penguin Land", "Columns",
-      "Klax", "Marble Madness",
-      "Woody Pop", "Shanghai",
+        "sms": [
+      "Lemmings", "Maze Hunter 3-D", "Monopoly", "Putt & Putter",
+      "Solomon no Kagi: Oujo Rihita no Namida", "Sega Chess", "Mahjong Sengoku Jidai", "Trivial Pursuit",
+      "Baku Baku Animal", "Fantasy Zone: The Maze", "Final Bubble Bobble", "Montezuma's Revenge",
+      "Krusty's Fun House", "Teddy Boy", "Penguin Land", "Columns",
+      "Klax", "Marble Madness", "Woody Pop", "Shanghai"
     ],
     "snes": [
       "Tetris Attack", "Super Puyo Puyo 2", "Tetris & Dr. Mario", "Kirby's Avalanche", "Wario's Woods",
@@ -235,17 +215,12 @@ const GAME_LIBRARY = {
       "Willy Beamish", "Rise of the Dragon", "Monkey Island", "The Terminator CD", "Dune",
       "Dracula Unleashed", "Night Trap", "Sewer Shark", "Ground Zero Texas", "Double Switch"
     ],
-    "sms": [
-      "King's Quest: Quest for the Crown", "Fantastic Dizzy",
-      "Mickey's Ultimate Challenge", "Where in the World is Carmen Sandiego?",
-      "Aztec Adventure: The Golden Road to Paradise", "Castelo Ra-Tim-Bum",
-      "Sitio do Picapau Amarelo", "Chapolim x Dracula: Um Duelo Assustador",
-      "Hoshi wo Sagashite", "Sukeban Deka II: Shoujo Tekkamen Densetsu",
-      "High School! Kimengumi", "Tensai Bakabon",
-      "Loretta no Shouzou: Sherlock Holmes", "Back to the Future Part II",
-      "Anmitsu Hime", "Dick Tracy",
-      "Spy vs. Spy", "Impossible Mission",
-      "Prince of Persia", "Satellite 7",
+        "sms": [
+      "King's Quest: Quest for the Crown", "Fantastic Dizzy", "Mickey's Ultimate Challenge", "Where in the World is Carmen Sandiego?",
+      "Aztec Adventure: The Golden Road to Paradise", "Castelo Ra-Tim-Bum", "Sitio do Picapau Amarelo", "Chapolim x Dracula: Um Duelo Assustador",
+      "Hoshi wo Sagashite", "Sukeban Deka II: Shoujo Tekkamen Densetsu", "High School! Kimengumi", "Tensai Bakabon",
+      "Loretta no Shouzou: Sherlock Holmes", "Back to the Future Part II", "Anmitsu Hime", "Dick Tracy",
+      "Spy vs. Spy", "Impossible Mission", "Prince of Persia", "Satellite 7"
     ],
     "snes": [
       "Clock Tower", "Famicom Detective Club Part II", "The Firemen", "Shadowrun", "Maniac Mansion",

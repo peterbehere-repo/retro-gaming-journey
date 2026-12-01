@@ -34,6 +34,12 @@ DENY = {
     # RA's Master System set has no Impossible Mission; the scorer's only neighbour was
     # Rescue Mission (an unrelated light-gun game). Deny rather than show a stranger's picks.
     "sms|impossible mission",
+    # RA has no set for these four; "Teddy Boy" would otherwise be handed Wonder Boy's
+    # picks on the shared token "boy", so it belongs in DENY, not just unmatched.
+    "sms|teddy boy",
+    "sms|cloud master",
+    "sms|gauntlet",
+    "sms|krusty s fun house",
 }
 
 # Library titles whose RA name shares no useful token with ours, so scoring cannot
@@ -62,6 +68,8 @@ FORCE = {
     "tg16|puyo puyo cd": "Puyo Puyo CD",
     # Sega Master System: RA carries the full subtitle, the map uses the short name.
     "sms|montezuma s revenge": "Montezuma's Revenge featuring Panama Joe",
+    # SMS additions (2026-12-01). "Teddy Boy" shares only the token "boy" with Wonder Boy,
+    # so the scorer was handing it Wonder Boy's achievements; pin all four explicitly.
 }
 JUNK = re.compile(r"^~|\[subset|~hack~|~prototype~|~unsolved~|~demo~|~bootleg~|translat|\(hack\)", re.I)
 
