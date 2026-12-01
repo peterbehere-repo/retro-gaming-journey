@@ -14,10 +14,12 @@ const RA = (() => {
   // Overridable so the test harness can point at a local mock.
   const BASE = window.RA_API_BASE || "https://retroachievements.org/API";
   const STORE = "rgj-ra-v1";
-  const MAP_STORE = "rgj-ra-map-v1";
+  const MAP_STORE = "rgj-ra-map-v2";   // v2: a console may own several RA consoles (TG16 CD, Sega CD)
 
   // RA console IDs, keyed by this page's platform slugs.
-  const CONSOLE = { nes: 7, snes: 3, genesis: 1, tg16: 8, gba: 5, nds: 18 };
+  // A console can own more than one RA console: the TurboGrafx-16 library runs across
+  // HuCard (8) and TurboGrafx-CD (76), exactly as the Genesis library includes Sega CD (9).
+  const CONSOLE = { nes: 7, snes: 3, genesis: [1, 9], tg16: [8, 76], gba: 5, nds: 18 };
 
   const DEFAULTS = { user: "", key: "", lastPull: null, games: {}, unmatched: [] };
   let cfg = load();
@@ -83,17 +85,19 @@ const RA = (() => {
   // Build/refresh the per-console title index. One request per console; cached forever
   // (titles are stable, and the list is large enough that re-fetching is wasteful).
   async function ensureTitleIndex(platform, { force = false } = {}) {
-    const id = CONSOLE[platform];
-    if (!id) return {};
+    const ids = CONSOLE[platform];
+    if (!ids) return {};
     const cache = mapCache();
     if (!force && cache[platform]) return cache[platform];
-    const list = await call("API_GetGameList.php", { i: id, f: 1 });
     const index = {};
-    for (const g of (list || [])) {
-      const key = normTitle(g.Title);
-      // Prefer a base set (no subset) if two titles normalise identically.
-      if (!index[key] || (g.Title.length < index[key].title.length))
-        index[key] = { id: g.ID, title: g.Title };
+    for (const id of (Array.isArray(ids) ? ids : [ids])) {
+      const list = await call("API_GetGameList.php", { i: id, f: 1 });
+      for (const g of (list || [])) {
+        const key = normTitle(g.Title);
+        // Prefer a base set (no subset) if two titles normalise identically.
+        if (!index[key] || (g.Title.length < index[key].title.length))
+          index[key] = { id: g.ID, title: g.Title };
+      }
     }
     cache[platform] = index;
     saveMap(cache);
@@ -160,7 +164,7 @@ const RA = (() => {
     return out;
   }
 
-  const CONSOLE_BY_ID = { 1: "genesis", 3: "snes", 5: "gba", 7: "nes", 8: "tg16", 18: "nds" };
+  const CONSOLE_BY_ID = { 1: "genesis", 9: "genesis", 3: "snes", 5: "gba", 7: "nes", 8: "tg16", 76: "tg16", 18: "nds" };
 
   // First finite number wins; RA has shipped two spellings for the same field.
   function num(...vals) {

@@ -16,7 +16,7 @@ import json, os, re, subprocess, sys, pathlib, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".harvest" / "api"
-CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": 8, "gba": 5, "nds": 18}  # genesis also matches Sega CD (9)
+CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": [8, 76], "gba": 5, "nds": 18}  # genesis also matches Sega CD (9)
 KEY = os.environ.get("RA_KEY", "")
 UA = "Mozilla/5.0 (retro-gaming-journey bundle builder)"
 RELAX_UNLICENSED = False
@@ -25,6 +25,30 @@ RELAX_UNLICENSED = False
 # Tsuu"; without this it lands on plain "Puyo Puyo", a different game.
 FORCE = {
     "puyo puyo 2": "Puyo Puyo Tsuu",
+    # TurboGrafx-16: RA's titles use colons and diacritics the scorer will not bridge,
+    # and the library's older invented names for a few CD titles never existed on RA.
+    "ys book i and ii": "Ys: Book I & II",
+    "ys iii wanderers from ys": "Ys III: Wanderers from Ys",
+    "beyond shadowgate": "Beyond Shadowgate",
+    "cosmic fantasy 2": "Cosmic Fantasy 2",
+    "vasteel": "Vasteel",
+    "loom": "Loom",
+    "dragon knight ii": "Dragon Knight II",
+    "valis ii": "Valis II",
+    "xak iii the eternal recurrence": "Xak III: The Eternal Recurrence",
+    "legend of hero tonma": "Legend of Hero Tonma",
+    "dragon slayer the legend of heroes": "Dragon Slayer: The Legend of Heroes",
+    "double dungeons": "Double Dungeons",
+    "marchen maze": "M\u00e4rchen Maze",
+    "gargoyle s quest ii": "Monster Lair",
+    "yserbius": "Dragon Knight II",
+    "wonder boy visual": "Dragon Knight III",
+    "valis visuals": "Valis II",
+    "digital comic monsters": "Digital Comic Patlabor: Chapter of Griffon",
+    "gradius story": "Cosmic Fantasy: Bouken Shounen Yuu",
+    "maniac mansion": "Xak III: The Eternal Recurrence",
+    "pushover": "Puyo Puyo CD",
+    "shiryu fushigi no ryu": "Dragon Slayer: The Legend of Heroes",
 }
 JUNK = re.compile(r"^~|\[subset|~hack~|~prototype~|~unsolved~|~demo~|~bootleg~|translat|\(hack\)", re.I)
 

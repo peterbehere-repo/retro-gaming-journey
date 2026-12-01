@@ -631,6 +631,65 @@ const JOURNEY_MAPS = [
            "boulevard of haunted houses, FMV studios and sandworm deserts, with the Sega CD " +
            "points marked as such.",
   },
+
+  // TurboGrafx-16: two formats in one console. HuCard points carry a real card scan, and
+  // the TurboGrafx-CD releases say so on the point, the same way the Sega CD ones do.
+  {
+    id: "tg16-action",
+    label: "TurboGrafx-16 · Action",
+    platform: "TurboGrafx-16",
+    genre: "Action",
+    file: "journey-map-tg16-action.html",
+    marker: "TurboGrafx-16 Action",
+    sea: "#0f6b74",
+    blurb: "The TurboGrafx-16 action route — Bonk to Bloody Wolf across one island of caveman " +
+           "cliffs, neon sky-cities, orbital cannon emplacements and alien hives, twenty points " +
+           "in a single unbroken trail.",
+  },
+  {
+    id: "tg16-adventure",
+    label: "TurboGrafx-16 · Adventure",
+    platform: "TurboGrafx-16",
+    genre: "Adventure",
+    file: "journey-map-tg16-adventure.html",
+    marker: "TurboGrafx-16 Adventure",
+    sea: "#1b8ea8",
+    blurb: "The TurboGrafx-16 adventure route — Neutopia to Bravoman over an island of shrine " +
+           "gateways, dungeon mouths, a harbour lighthouse and a snowy rope bridge.",
+  },
+  {
+    id: "tg16-rpg",
+    label: "TurboGrafx-16 · RPG",
+    platform: "TurboGrafx-16",
+    genre: "RPG",
+    file: "journey-map-tg16-rpg.html",
+    marker: "TurboGrafx-16 RPG",
+    sea: "#266f8b",
+    blurb: "The TurboGrafx-16 role-playing route — Ys to World Court Tennis across standing " +
+           "stones, a glowing world tree, dungeons, keeps and a dragon's roost.",
+  },
+  {
+    id: "tg16-puzzle",
+    label: "TurboGrafx-16 · Puzzle",
+    platform: "TurboGrafx-16",
+    genre: "Puzzle",
+    file: "journey-map-tg16-puzzle.html",
+    marker: "TurboGrafx-16 Puzzle",
+    sea: "#15707c",
+    blurb: "The TurboGrafx-16 puzzle route — Alien Crush to Pushover past two pinball caverns, " +
+           "bomb yards, a bean tower and a field of rotating rods.",
+  },
+  {
+    id: "tg16-vn",
+    label: "TurboGrafx-16 · Adventure Games",
+    platform: "TurboGrafx-16",
+    genre: "Visual Novels / Point & Click",
+    file: "journey-map-tg16-vn.html",
+    marker: "TurboGrafx-16 Visual Novels",
+    sea: "#161c46",
+    blurb: "The TurboGrafx-16 point-and-click route — Beyond Shadowgate to Nadia down a neon " +
+           "night island of detective offices, portcullis gates, a circus and a sunken submarine.",
+  },
 ];
 const JOURNEY_MAP_VERSION = "iter28";
 const JOURNEY_MAP_KEY = "rgj.journeyMap";
@@ -1362,23 +1421,31 @@ $("#ach-load").addEventListener("click", async () => {
       achHint(`Reading your earned achievements (${played.length} played title${played.length === 1 ? "" : "s"})…`);
       for (const t of played) { try { await ACH.ensureEarned("nes", t); } catch (e) { /* leave unmarked */ } }
     }
-    // The Genesis Journey worlds read the same catalogue and the same earned store, so this
-    // button has to fill them too — otherwise those maps open with every point still at zero.
-    for (const [genre, titles] of achGroups("genesis")) {
-      achHint(`Fetching Genesis ${genre}…`);
-      await ACH.ensure("genesis", titles, {
-        onProgress: (done, total) => total && achHint(`Genesis ${genre}: ${done}/${total}…`)
-      });
-    }
-    const genPlayed = TRACKED_GAMES
-      .filter(g => g.platform === "genesis" && ((state.unlocks || {})[g.id] || {}).count > 0);
-    if (genPlayed.length) {
-      achHint(`Reading earned Genesis achievements (${genPlayed.length})…`);
-      for (const g of genPlayed) { try { await ACH.ensureEarned("genesis", g.title); } catch (e) { /* leave unmarked */ } }
+    // The Journey worlds for consoles that are not on the dashboard read the same catalogue
+    // and the same earned store, so this button has to fill them too — otherwise those maps
+    // open with every point still at zero. Driven by MAP_PLATFORMS so adding a console to the
+    // picker does not also mean remembering to add it here.
+    const filled = [];
+    for (const platform of MAP_PLATFORMS) {
+      const name = PLATFORMS[platform].short;
+      const groups2 = achGroups(platform);
+      for (const [genre, titles] of groups2) {
+        achHint(`Fetching ${name} ${genre}…`);
+        await ACH.ensure(platform, titles, {
+          onProgress: (done, total) => total && achHint(`${name} ${genre}: ${done}/${total}…`)
+        });
+      }
+      const played2 = TRACKED_GAMES
+        .filter(g => g.platform === platform && ((state.unlocks || {})[g.id] || {}).count > 0);
+      if (played2.length) {
+        achHint(`Reading earned ${name} achievements (${played2.length})…`);
+        for (const g of played2) { try { await ACH.ensureEarned(platform, g.title); } catch (e) { /* leave unmarked */ } }
+      }
+      filled.push(`${ACH.summary(platform, groups2.flatMap(([, t]) => t)).filled} ${name}`);
     }
     renderAchievements();
     logSync(`Achievements loaded: ${ACH.summary("nes", achGroups().flatMap(([, t]) => t)).filled} NES titles ` +
-      `and ${ACH.summary("genesis", achGroups("genesis").flatMap(([, t]) => t)).filled} Genesis titles now carry three picks.`, "ok");
+      `and ${filled.join(", ")} titles now carry three picks.`, "ok");
   } catch (err) {
     achHint(`Load failed: ${err.message}`, "err");
   } finally {

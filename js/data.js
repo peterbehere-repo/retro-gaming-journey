@@ -102,7 +102,7 @@ const GAME_LIBRARY = {
       "Ys Book I & II", "Ys III: Wanderers from Ys", "Neutopia", "Neutopia II", "Dungeon Explorer",
       "Dungeon Explorer II", "Cadash", "Double Dungeons", "Cosmic Fantasy 2", "Dragon's Curse",
       "Bravoman", "Legend of Hero Tonma", "Magical Chase", "Military Madness", "Order of the Griffon",
-      "Shiryu Fushigi no Ryu", "Sorcerian", "Vasteel", "World Court Tennis", "Digital Comic Monsters"
+      "Dragon Slayer: The Legend of Heroes", "Sorcerian", "Vasteel", "World Court Tennis", "Startling Odyssey"
     ],
     "genesis": [
       "Phantasy Star II", "Phantasy Star IV", "Phantasy Star III", "Shining Force", "Shining Force II",
@@ -175,10 +175,10 @@ const GAME_LIBRARY = {
       "Gargoyle's Quest II", "Hudson Hawk", "North and South", "Where in Time is Carmen Sandiego?", "Home Alone"
     ],
     "tg16": [
-      "Beyond Shadowgate", "Snatcher", "J.B. Harold Murder Club", "Sherlock Holmes Consulting Detective", "Sherlock Holmes Vol II",
-      "Loom", "Maniac Mansion", "Gulliver Boy", "Graduation", "Marchen Maze",
-      "Mirai Shounen Conan", "Ryuuko no Ken", "Tenchi Muyo!", "Urusei Yatsura", "Digital Comic Monsters",
-      "Gradius Story", "Valis Visuals", "Yserbius", "Wonder Boy Visual", "Nadia: Secret of Blue Water"
+      "Beyond Shadowgate", "Snatcher", "J.B. Harold Murder Club", "Sherlock Holmes: Consulting Detective", "Sherlock Holmes: Consulting Detective Vol. II",
+      "Loom", "Xak III: The Eternal Recurrence", "Gulliver Boy", "Graduation", "Marchen Maze",
+      "Mirai Shounen Conan", "Xak", "Tenchi Muyo! Ryououki", "Urusei Yatsura", "Digital Comic Patlabor: Chapter of Griffon",
+      "Cosmic Fantasy: Bouken Shounen Yuu", "Valis II", "Dragon Knight II", "Dragon Knight III", "Fushigi no Umi no Nadia"
     ],
     "genesis": [
       "Snatcher", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Phantasy Star II: Text Adventures",
@@ -230,13 +230,13 @@ const ALL_GAMES = flattenLibrary();
 
 // Iteration gate (Peter, 2026-10-25): the site reveals one console per iteration.
 // The full 600-title grid stays intact above — this only gates visibility and stats.
-// Iteration 2: add "tg16" here; later iterations add genesis, snes, gba, nds.
+// Later iterations add snes, gba, nds.
 const ACTIVE_PLATFORMS = ["nes"];
 const ACTIVE_GAMES = ALL_GAMES.filter(g => ACTIVE_PLATFORMS.includes(g.platform));
 
 // Platforms that have Journey worlds but are not on the dashboard yet. Their RetroAchievements
 // progress is still read on every pull so the map's stars can light up; only the dashboard,
 // library and achievements tab stay gated to ACTIVE_PLATFORMS.
-const MAP_PLATFORMS = ["genesis"];
+const MAP_PLATFORMS = ["genesis", "tg16"];
 const TRACKED_PLATFORMS = ACTIVE_PLATFORMS.concat(MAP_PLATFORMS);
 const TRACKED_GAMES = ALL_GAMES.filter(g => TRACKED_PLATFORMS.includes(g.platform));
