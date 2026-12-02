@@ -651,15 +651,15 @@
    ]
   },
   {
-   "game": "Aladdin",
+   "game": "Kid Chameleon",
    "genre": "Action",
    "system": "genesis",
-   "slug": "aladdin",
-   "asset_base": "assets/Action/genesis/aladdin",
+   "slug": "kid-chameleon",
+   "asset_base": "assets/Action/genesis/kid-chameleon",
    "assets": [
-    "assets/Action/genesis/aladdin_beginner.png",
-    "assets/Action/genesis/aladdin_intermediate.png",
-    "assets/Action/genesis/aladdin_advanced.png"
+    "assets/Action/genesis/kid-chameleon_beginner.png",
+    "assets/Action/genesis/kid-chameleon_intermediate.png",
+    "assets/Action/genesis/kid-chameleon_advanced.png"
    ]
   },
   {

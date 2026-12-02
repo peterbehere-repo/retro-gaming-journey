@@ -32,7 +32,7 @@ const GAME_LIBRARY = {
     "genesis": [
       "Gunstar Heroes", "Sonic the Hedgehog 2", "Streets of Rage 2", "Shinobi III", "Contra: Hard Corps",
       "Castlevania: Bloodlines", "Golden Axe II", "Rocket Knight Adventures", "Alien Soldier", "Comix Zone",
-      "Vectorman", "Earthworm Jim", "Strider", "Aladdin", "Mercs",
+      "Vectorman", "Earthworm Jim", "Strider", "Kid Chameleon", "Mercs",
       "Ghouls 'n Ghosts", "Thunder Force IV", "Splatterhouse 3", "Musha", "Dynamite Headdy"
     ],
         "sms": [

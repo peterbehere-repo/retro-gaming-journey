@@ -12593,37 +12593,37 @@
    ],
    "unmatched": false
   },
-  "genesis|aladdin": {
-   "raId": 2,
-   "raTitle": "Aladdin",
+  "genesis|kid chameleon": {
+   "raId": 68,
+   "raTitle": "Kid Chameleon",
    "raConsole": "Genesis/Mega Drive",
    "matchScore": 100,
    "picks": [
     {
-     "id": 11,
-     "title": "Fruity Street Rat",
-     "desc": "Collect 90 apples!",
-     "points": 5,
-     "ratio": 5,
+     "id": 603,
+     "title": "Iron Knight",
+     "desc": "Collect the Iron Knight Helmet",
+     "points": 1,
+     "ratio": 1,
      "type": "",
      "tier": "easy"
     },
     {
-     "id": 27229,
-     "title": "Robber's Loot",
-     "desc": "Get 50000 Points",
+     "id": 4925,
+     "title": "Wall of Death I",
+     "desc": "Beat the level Hills of the Warrior I",
      "points": 10,
-     "ratio": 25,
+     "ratio": 24,
      "type": "",
      "tier": "intermediate"
     },
     {
-     "id": 10931,
-     "title": "The King of Thieves",
-     "desc": "Complete the Game on Difficult Mode.",
+     "id": 7288,
+     "title": "Plethora",
+     "desc": "Defeat Heady Metal without using the shortcut at Blue Lake Woods II",
      "points": 50,
-     "ratio": 174,
-     "type": "",
+     "ratio": 574,
+     "type": "win_condition",
      "tier": "advanced"
     }
    ],
