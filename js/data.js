@@ -210,10 +210,10 @@ const GAME_LIBRARY = {
       "Cosmic Fantasy: Bouken Shounen Yuu", "Valis II", "Dragon Knight II", "Dragon Knight III", "Fushigi no Umi no Nadia"
     ],
     "genesis": [
-      "Snatcher", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Phantasy Star II: Text Adventures",
+      "The Terminator", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Gauntlet IV",
       "The Addams Family", "Jurassic Park", "Flashback", "Out of this World", "Valis III",
-      "Willy Beamish", "Rise of the Dragon", "Monkey Island", "The Terminator CD", "Dune",
-      "Dracula Unleashed", "Night Trap", "Sewer Shark", "Ground Zero Texas", "Double Switch"
+      "Tiny Toon Adventures: Buster's Hidden Treasure", "Splatterhouse 2", "Zombies Ate My Neighbors", "ToeJam & Earl", "Dick Tracy",
+      "The Lawnmower Man", "Pitfall: The Mayan Adventure", "Gargoyles", "Alien Storm", "Earthworm Jim 2"
     ],
         "sms": [
       "King's Quest: Quest for the Crown", "Fantastic Dizzy", "Mickey's Ultimate Challenge", "Where in the World is Carmen Sandiego?",

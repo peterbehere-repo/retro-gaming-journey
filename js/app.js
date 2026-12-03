@@ -572,8 +572,8 @@ const JOURNEY_MAPS = [
   },
 
   // SEGA Genesis: the same five-genre structure, twenty points each, built from the same
-  // template as the NES worlds. Sega CD titles ride along on the points where the disc was
-  // the only way to play it, and the point says so.
+  // template as the NES worlds. Every point is a Genesis *cartridge*: Mega CD discs are a
+  // different console (RA 9, not 1) and no longer appear on these maps.
   {
     id: "genesis-action",
     label: "Genesis · Action",
@@ -627,9 +627,9 @@ const JOURNEY_MAPS = [
     file: "journey-map-genesis-vn.html",
     marker: "SEGA Genesis Visual Novels",
     sea: "#1b2a5e",
-    blurb: "The Genesis point-and-click route — Night Trap to Sewer Shark down a rainy neon " +
-           "boulevard of haunted houses, FMV studios and sandworm deserts, with the Sega CD " +
-           "points marked as such.",
+    blurb: "The Genesis point-and-click route — ToeJam & Earl to Gargoyles down a rainy neon " +
+           "boulevard of haunted houses, arcades and sandworm deserts, twenty cartridge " +
+           "releases in a single unbroken trail.",
   },
 
   // TurboGrafx-16: two formats in one console. HuCard points carry a real card scan, and

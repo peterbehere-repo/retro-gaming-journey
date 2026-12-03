@@ -16,7 +16,11 @@ import json, os, re, subprocess, sys, pathlib, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".harvest" / "api"
-CONSOLES = {"nes": 7, "snes": 3, "genesis": [1, 9], "tg16": [8, 76], "sms": 11, "gba": 5, "nds": 18}  # genesis also matches Sega CD (9)
+CONSOLES = {"nes": 7, "snes": 3, "genesis": 1, "tg16": [8, 76], "sms": 11, "gba": 5, "nds": 18}
+# Genesis is console 1 ONLY. It used to include 9 (Sega CD), which quietly pulled
+# Sega CD discs onto the cartridge maps: Night Trap, Snatcher, Sewer Shark and eight
+# more were listed as Genesis games. A Mega CD release is not a Genesis cartridge,
+# so the harness must not treat their achievement sets as matches.
 KEY = os.environ.get("RA_KEY", "")
 UA = "Mozilla/5.0 (retro-gaming-journey bundle builder)"
 RELAX_UNLICENSED = False

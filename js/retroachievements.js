@@ -14,12 +14,14 @@ const RA = (() => {
   // Overridable so the test harness can point at a local mock.
   const BASE = window.RA_API_BASE || "https://retroachievements.org/API";
   const STORE = "rgj-ra-v1";
-  const MAP_STORE = "rgj-ra-map-v2";   // v2: a console may own several RA consoles (TG16 CD, Sega CD)
+  const MAP_STORE = "rgj-ra-map-v3";   // v3: genesis no longer claims Sega CD (9)
 
   // RA console IDs, keyed by this page's platform slugs.
   // A console can own more than one RA console: the TurboGrafx-16 library runs across
-  // HuCard (8) and TurboGrafx-CD (76), exactly as the Genesis library includes Sega CD (9).
-  const CONSOLE = { nes: 7, snes: 3, genesis: [1, 9], tg16: [8, 76], sms: 11, gba: 5, nds: 18 };
+  // HuCard (8) and TurboGrafx-CD (76) are both TurboGrafx; the Mega CD (9) is NOT a
+  // Genesis cartridge, so genesis is console 1 only. Ragging 9 in here put Night Trap,
+  // Snatcher and ten more Sega CD discs on the Genesis cartridge maps.
+  const CONSOLE = { nes: 7, snes: 3, genesis: 1, tg16: [8, 76], sms: 11, gba: 5, nds: 18 };
 
   const DEFAULTS = { user: "", key: "", lastPull: null, games: {}, unmatched: [] };
   let cfg = load();
@@ -164,7 +166,7 @@ const RA = (() => {
     return out;
   }
 
-  const CONSOLE_BY_ID = { 1: "genesis", 9: "genesis", 3: "snes", 5: "gba", 7: "nes", 8: "tg16", 76: "tg16", 11: "sms", 18: "nds" };
+  const CONSOLE_BY_ID = { 1: "genesis", 3: "snes", 5: "gba", 7: "nes", 8: "tg16", 76: "tg16", 11: "sms", 18: "nds" };
 
   // First finite number wins; RA has shipped two spellings for the same field.
   function num(...vals) {
