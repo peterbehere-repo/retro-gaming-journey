@@ -23,6 +23,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # GitHub Pages caches HTML for 10 minutes. Stamp every journey map with a hash
+      # of its own bytes so an edited world reliably gets a URL the browser has not
+      # already got. Runs on the deployed tree, so hashes match what ships.
+      - name: Stamp journey map cache-busters
+        run: python3 tools/stamp-maps.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

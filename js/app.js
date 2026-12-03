@@ -755,6 +755,14 @@ const JOURNEY_MAPS = [
   },
 ];
 const JOURNEY_MAP_VERSION = "iter28";
+/* Per-map cache buster. tools/stamp-maps.py writes a hash of each map's own bytes
+   to js/map-versions.js, so editing a world changes its URL and the browser cannot
+   keep serving the old one from GitHub Pages' 10-minute HTML cache. Falls back to
+   the constant when that file is absent (e.g. opened locally over file://). */
+function mapVersion(file) {
+  const stamped = window.MAP_VERSIONS && window.MAP_VERSIONS[file];
+  return stamped || JOURNEY_MAP_VERSION;
+}
 const JOURNEY_MAP_KEY = "rgj.journeyMap";
 
 function currentJourneyMap() {
@@ -917,7 +925,7 @@ function loadJourney(id) {
   setMapLoading(true);
   f.dataset.loaded = map.id;
   f.dataset.retried = "";
-  navigateFrame(f, `${map.file}?v=${JOURNEY_MAP_VERSION}`);
+  navigateFrame(f, `${map.file}?v=${mapVersion(map.file)}`);
   f.title = `Journey map — ${map.platform} ${map.genre}`;
   // Never leave the spinner up forever if a load event never lands.
   clearTimeout(loadJourney.timer);
@@ -956,7 +964,7 @@ function journeyFrameLoaded() {
     if (f.dataset.retried !== want.id) {
       f.dataset.retried = want.id;
       setMapLoading(true);
-      navigateFrame(f, `${want.file}?v=${JOURNEY_MAP_VERSION}&r=${Date.now()}`);
+      navigateFrame(f, `${want.file}?v=${mapVersion(want.file)}&r=${Date.now()}`);
       return;
     }
   }
@@ -977,7 +985,7 @@ function prefetchOtherMaps(activeId) {
   const next = () => {
     const file = queue.shift();
     if (!file) return;
-    fetch(`${file}?v=${JOURNEY_MAP_VERSION}`, { cache: "force-cache", priority: "low" })
+    fetch(`${file}?v=${mapVersion(file)}`, { cache: "force-cache", priority: "low" })
       .catch(() => {})
       .finally(() => setTimeout(next, 1500));
   };
