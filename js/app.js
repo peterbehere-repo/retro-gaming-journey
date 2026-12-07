@@ -563,7 +563,7 @@ const JOURNEY_MAPS = [
     id: "nes-vn",
     label: "NES · Adventure Games",
     platform: "NES",
-    genre: "Visual Novels / Point & Click",
+    genre: "Adventure Games",
     file: "journey-map-vn.html",
     marker: "Journey Map 7",
     sea: "#179baa",
@@ -623,9 +623,9 @@ const JOURNEY_MAPS = [
     id: "genesis-vn",
     label: "Genesis · Adventure Games",
     platform: "Genesis",
-    genre: "Visual Novels / Point & Click",
+    genre: "Adventure Games",
     file: "journey-map-genesis-vn.html",
-    marker: "SEGA Genesis Visual Novels",
+    marker: "SEGA Genesis Adventure Games",
     sea: "#1b2a5e",
     blurb: "The Genesis point-and-click route — ToeJam & Earl to Gargoyles down a rainy neon " +
            "boulevard of haunted houses, arcades and sandworm deserts, twenty cartridge " +
@@ -683,9 +683,9 @@ const JOURNEY_MAPS = [
     id: "tg16-vn",
     label: "TurboGrafx-16 · Adventure Games",
     platform: "TurboGrafx-16",
-    genre: "Visual Novels / Point & Click",
+    genre: "Adventure Games",
     file: "journey-map-tg16-vn.html",
-    marker: "TurboGrafx-16 Visual Novels",
+    marker: "TurboGrafx-16 Adventure Games",
     sea: "#161c46",
     blurb: "The TurboGrafx-16 point-and-click route — Beyond Shadowgate to Nadia down a neon " +
            "night island of detective offices, portcullis gates, a circus and a sunken submarine.",
@@ -745,13 +745,28 @@ const JOURNEY_MAPS = [
     id: "sms-vn",
     label: "Master System · Adventure Games",
     platform: "Sega Master System",
-    genre: "Visual Novels / Point & Click",
+    genre: "Adventure Games",
     file: "journey-map-sms-vn.html",
-    marker: "Sega Master System Visual Novels",
+    marker: "Sega Master System Adventure Games",
     sea: "#141a3c",
     blurb: "The Master System point-and-click route — Back to the Future Part II to Chapolim x " +
            "Dracula down a moonlit island of a detective office, a clock tower, a haunted mansion, " +
            "a theatre, a windmill and a stone circle.",
+  },
+
+  // Super Nintendo: the platform is being built genre by genre. Each world is one continuous
+  // SNES-flavoured landmass; every point is a genuine SNES cartridge release (RA console 3).
+  {
+    id: "snes-action",
+    label: "SNES · Action",
+    platform: "SNES",
+    genre: "Action",
+    file: "journey-map-snes-action.html",
+    marker: "SNES Action",
+    sea: "#0f2340",
+    blurb: "The SNES action route — Hagane to Wild Guns across one island that runs from a Wild " +
+           "West railhead and a Japanese temple, through snowy sawmill country and a boxing " +
+           "arena, out to a starfield spaceport, then back through lava, neon and ironworks.",
   },
 ];
 const JOURNEY_MAP_VERSION = "iter28";
