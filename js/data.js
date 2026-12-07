@@ -14,6 +14,12 @@ const PLATFORMS = {
 };
 
 const GENRES = ["Action", "Adventure", "RPG", "Puzzle", "Visual Novels/Point & Click"];
+/* The fifth genre's storage key is "Visual Novels/Point & Click" — it is baked into every
+   saved gameId, so renaming it would orphan a player's progress. It is shown as
+   "Adventure Games" everywhere instead (Peter, 2026-12-07: one Adventure genre name
+   across all platforms). Display only; never use this as a key. */
+const GENRE_LABELS = { "Visual Novels/Point & Click": "Adventure Games" };
+function genreLabel(g) { return GENRE_LABELS[g] || g; }
 
 const GAME_LIBRARY = {
   "Action": {
@@ -43,10 +49,11 @@ const GAME_LIBRARY = {
       "Alex Kidd in Shinobi World", "Fantasy Zone", "Fantasy Zone II: The Tears of Opa-Opa", "Alien Syndrome"
     ],
     "snes": [
-      "Super Metroid", "Super Mario World", "Mega Man X", "Castlevania IV", "Contra III",
-      "Donkey Kong Country 2", "Wild Guns", "Hagane", "Sunset Riders", "Super Punch-Out!!",
-      "Teenage Mutant Ninja Turtles IV", "Star Fox", "ActRaiser", "Demon's Crest", "Cybernator",
-      "The Combatribes", "Super Ghouls 'n Ghosts", "Space Megaforce", "Axelay", "R-Type III"
+      "Super Mario World", "Super Metroid", "Mega Man X", "Mega Man X2",
+      "Super Castlevania IV", "Contra III: The Alien Wars", "Donkey Kong Country", "Donkey Kong Country 2: Diddy's Kong Quest",
+      "Donkey Kong Country 3: Dixie Kong's Double Trouble", "Wild Guns", "Hagane: The Final Conflict", "Sunset Riders",
+      "Super Punch-Out!!", "Teenage Mutant Ninja Turtles IV: Turtles in Time", "Star Fox", "ActRaiser",
+      "Demon's Crest", "Super Ghouls 'n Ghosts", "Sparkster", "Zombies Ate My Neighbors"
     ],
     "gba": [
       "Mega Man Zero 3", "Metroid Fusion", "Castlevania: Aria of Sorrow", "Metroid: Zero Mission", "Gunstar Super Heroes",
@@ -88,10 +95,11 @@ const GAME_LIBRARY = {
       "The Flintstones", "The Lion King", "Vigilante", "Rastan"
     ],
     "snes": [
-      "The Legend of Zelda: A Link to the Past", "Super Metroid", "Super Mario RPG", "Secret of Mana", "Terranigma",
-      "Illusion of Gaia", "Soul Blazer", "Secret of Evermore", "Another World", "Flashback",
-      "Prince of Persia", "Blackthorne", "The Lost Vikings", "The Lost Vikings 2", "Goof Troop",
-      "Hook", "Indiana Jones' Greatest Adventures", "Aladdin", "The Lion King", "Jurassic Park"
+      "The Legend of Zelda: A Link to the Past", "Terranigma", "Illusion of Gaia", "Soul Blazer",
+      "Secret of Evermore", "The Lost Vikings", "The Lost Vikings II", "Flashback: The Quest for Identity",
+      "Out of This World", "Prince of Persia", "Blackthorne", "Goof Troop",
+      "Equinox", "Brain Lord", "Young Merlin", "Nosferatu",
+      "The Legend of the Mystical Ninja", "Super Adventure Island II", "Alcahest", "Jurassic Park"
     ],
     "gba": [
       "The Legend of Zelda: The Minish Cap", "Metroid Fusion", "Metroid: Zero Mission", "Castlevania: Aria of Sorrow", "Castlevania: Harmony of Dissonance",
@@ -133,10 +141,11 @@ const GAME_LIBRARY = {
       "Haja no Fuuin", "Makai Retsuden", "Kujaku Ou", "Gauntlet"
     ],
     "snes": [
-      "Chrono Trigger", "Final Fantasy VI", "EarthBound", "Super Mario RPG", "Final Fantasy IV",
-      "Secret of Mana", "Lufia II: Rise of the Sinistrals", "Dragon Quest V", "Dragon Quest VI", "Tactics Ogre",
-      "Terranigma", "Illusion of Gaia", "Soul Blazer", "Secret of Evermore", "Shadowrun",
-      "Breath of Fire", "Breath of Fire II", "Ogre Battle", "7th Saga", "Robotrek"
+      "Chrono Trigger", "Final Fantasy IV", "Final Fantasy V", "Final Fantasy VI",
+      "EarthBound", "Super Mario RPG: Legend of the Seven Stars", "Secret of Mana", "Trials of Mana",
+      "Lufia II: Rise of the Sinistrals", "Dragon Quest V", "Dragon Quest VI", "Ogre Battle: The March of the Black Queen",
+      "Fire Emblem: Monsho No Nazo", "Fire Emblem: Thracia 776", "Bahamut Lagoon", "Breath of Fire",
+      "Breath of Fire II", "Shadowrun", "Robotrek", "Live-A-Live"
     ],
     "gba": [
       "Golden Sun", "Golden Sun: The Lost Age", "Pokemon Emerald", "Pokemon FireRed/LeafGreen", "Final Fantasy Tactics Advance",
@@ -178,10 +187,11 @@ const GAME_LIBRARY = {
       "Klax", "Marble Madness", "Woody Pop", "Shanghai"
     ],
     "snes": [
-      "Tetris Attack", "Super Puyo Puyo 2", "Tetris & Dr. Mario", "Kirby's Avalanche", "Wario's Woods",
-      "The Lost Vikings", "The Lost Vikings 2", "Bust-A-Move", "Lemmings", "Lemmings 2: The Tribes",
-      "Troddlers", "Wild Snakes", "Pieces", "Super Bomberman 3", "Super Bomberman 5",
-      "Pac-Attack", "Krasty's Super Fun House", "BreakThru!", "On The Ball", "Sparkster Puzzle"
+      "Tetris Attack", "Super Puyo Puyo Tsuu Remix", "Tetris & Dr. Mario", "Kirby's Avalanche",
+      "Wario's Woods", "The Lost Vikings", "The Lost Vikings 2", "Bust-A-Move",
+      "Lemmings", "Lemmings 2: The Tribes", "Arkanoid: Doh It Again", "Super Bomberman 3",
+      "Super Bomberman 4", "Pac-Attack", "Krusty's Super Fun House", "On the Ball",
+      "Yoshi's Cookie", "Zoop", "Super Solitaire", "Pieces"
     ],
     "gba": [
       "Super Puzzle Fighter II Turbo", "WarioWare, Inc.: Mega Microgame$!", "WarioWare: Twisted!", "Dr. Mario & Puzzle League", "Puyo Pop Fever",
@@ -223,10 +233,10 @@ const GAME_LIBRARY = {
       "Spy vs. Spy", "Impossible Mission", "Prince of Persia", "Satellite 7"
     ],
     "snes": [
-      "Clock Tower", "Famicom Detective Club Part II", "The Firemen", "Shadowrun", "Maniac Mansion",
-      "Scooby-Doo Mystery", "Super Famicom Wars", "Bishoujo Senshi Sailor Moon Another Story", "Kamaitachi no Yoru", "Otogirisou",
-      "School Horror Story", "Tsukikomori", "Tactics Ogre", "Front Mission", "Live A Live",
-      "Radical Dreamers", "Bahamut Lagoon", "Metal Max 2", "Gunman's Proof", "Yoshi's Safari Adventure"
+      "Clock Tower", "Scooby-Doo Mystery", "Kamaitachi no Yoru", "Otogirisou",
+      "Tsukikomori", "Alice no Paint Adventure", "Gakkou de Atta Kowai Hanashi", "The Firemen",
+      "Shadowrun", "Dark Half", "Ganpuru: Gunman's Proof", "Zakuro no Aji",
+      "Metal Max 2"
     ],
     "gba": [
       "Phoenix Wright: Ace Attorney", "Ace Attorney 2: Justice for All", "Ace Attorney 3: Trials and Tribulations", "Another Code", "Silent Hill Play Novel",

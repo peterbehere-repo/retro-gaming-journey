@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Wario's Woods",
+  "x": 790,
+  "y": 110
+ },
+ {
+  "name": "Kirby's Avalanche",
+  "x": 625,
+  "y": 110
+ },
+ {
+  "name": "Tetris & Dr. Mario",
+  "x": 475,
+  "y": 125
+ },
+ {
+  "name": "Super Puyo Puyo Tsuu Remix",
+  "x": 320,
+  "y": 120
+ },
+ {
+  "name": "Tetris Attack",
+  "x": 150,
+  "y": 110
+ },
+ {
+  "name": "Lemmings",
+  "x": 140,
+  "y": 330
+ },
+ {
+  "name": "Lemmings 2: The Tribes",
+  "x": 250,
+  "y": 470
+ },
+ {
+  "name": "Arkanoid: Doh It Again",
+  "x": 405,
+  "y": 360
+ },
+ {
+  "name": "Super Bomberman 3",
+  "x": 600,
+  "y": 355
+ },
+ {
+  "name": "Super Bomberman 4",
+  "x": 790,
+  "y": 330
+ },
+ {
+  "name": "Pac-Attack",
+  "x": 880,
+  "y": 340
+ },
+ {
+  "name": "The Lost Vikings",
+  "x": 985,
+  "y": 215
+ },
+ {
+  "name": "The Lost Vikings 2",
+  "x": 1155,
+  "y": 110
+ },
+ {
+  "name": "Bust-A-Move",
+  "x": 1100,
+  "y": 310
+ },
+ {
+  "name": "Krusty's Super Fun House",
+  "x": 1130,
+  "y": 455
+ },
+ {
+  "name": "Pieces",
+  "x": 1090,
+  "y": 570
+ },
+ {
+  "name": "Super Solitaire",
+  "x": 935,
+  "y": 525
+ },
+ {
+  "name": "Zoop",
+  "x": 770,
+  "y": 555
+ },
+ {
+  "name": "Yoshi's Cookie",
+  "x": 625,
+  "y": 520
+ },
+ {
+  "name": "On the Ball",
+  "x": 490,
+  "y": 540
+ }
+]

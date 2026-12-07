@@ -171,7 +171,7 @@ function renderDashboard() {
   $("#stat-unlocks").textContent = totalUnlocks();
 
   $("#genre-bars").innerHTML = GENRES.map(g => {
-    const p = genreProgress(g); return barRow(g, p.done, p.total);
+    const p = genreProgress(g); return barRow(genreLabel(g), p.done, p.total);
   }).join("");
   $("#platform-bars").innerHTML = ACTIVE_PLATFORMS.map(key => {
     const p = PLATFORMS[key]; const prog = platformProgress(key); return barRow(p.name, prog.done, prog.total);
@@ -193,7 +193,7 @@ function renderLibrary() {
   $("#search").placeholder = `Search ${TOTAL_GAMES} active titles...`;
   const gt = $("#genre-tabs");
   gt.innerHTML = GENRES.map(g =>
-    `<button class="genre-tab ${g === genreFilter ? "active" : ""}" data-genre="${esc(g)}">${esc(g)}</button>`).join("");
+    `<button class="genre-tab ${g === genreFilter ? "active" : ""}" data-genre="${esc(g)}">${esc(genreLabel(g))}</button>`).join("");
   gt.querySelectorAll(".genre-tab").forEach(b =>
     b.addEventListener("click", () => { genreFilter = b.dataset.genre; renderLibrary(); }));
 
@@ -215,7 +215,7 @@ function renderLibrary() {
     (!q || g.title.toLowerCase().includes(q)));
 
   $("#library-count").textContent =
-    `${games.length} title${games.length === 1 ? "" : "s"} · ${genreFilter}${platformFilter === "all" ? "" : " · " + PLATFORMS[platformFilter].name}`;
+    `${games.length} title${games.length === 1 ? "" : "s"} · ${genreLabel(genreFilter)}${platformFilter === "all" ? "" : " · " + PLATFORMS[platformFilter].name}`;
   $("#game-grid").innerHTML = games.map(g => {
     const st = state.statuses[g.id] || "locked";
     const unl = state.unlocks[g.id];
@@ -261,7 +261,7 @@ function renderAchievements() {
 
   host.innerHTML = achGroups().map(([genre, titles]) => `
     <section class="ach-genre">
-      <h3>${esc(genre)} · ${titles.length} NES titles</h3>
+      <h3>${esc(genreLabel(genre))} · ${titles.length} NES titles</h3>
       <div class="ach-grid">
         ${titles.map(title => {
           const g = ACH.get("nes", title);
@@ -767,6 +767,58 @@ const JOURNEY_MAPS = [
     blurb: "The SNES action route — Hagane to Wild Guns across one island that runs from a Wild " +
            "West railhead and a Japanese temple, through snowy sawmill country and a boxing " +
            "arena, out to a starfield spaceport, then back through lava, neon and ironworks.",
+  },
+  {
+    id: "snes-adventure",
+    label: "SNES · Adventure",
+    platform: "SNES",
+    genre: "Adventure",
+    file: "journey-map-snes-adventure.html",
+    marker: "SNES Adventure",
+    sea: "#101f3a",
+    blurb: "The SNES adventure route — ActRaiser to Zombies Ate My Neighbors across a single " +
+           "land where a sky citadel gives way to a jungle temple, a sunken ship and a frozen " +
+           "peak, then down through ghost towns and caverns to a haunted suburb at dusk.",
+  },
+  {
+    id: "snes-rpg",
+    label: "SNES · RPG",
+    platform: "SNES",
+    genre: "RPG",
+    file: "journey-map-snes-rpg.html",
+    marker: "SNES RPG",
+    sea: "#101a3c",
+    blurb: "The SNES RPG route — Bahamut Lagoon to Chrono Trigger across one continent: " +
+           "floating islands and a siege, a neon city and an inventor's yard, a black queen's " +
+           "camp, a cloud-borne castle, a village that doubles itself, a tree of mana and a " +
+           "clock hanging inside a gate of time.",
+  },
+  {
+    id: "snes-puzzle",
+    label: "SNES · Puzzle",
+    platform: "SNES",
+    genre: "Puzzle",
+    file: "journey-map-snes-puzzle.html",
+    marker: "SNES Puzzle",
+    sea: "#0d2b46",
+    blurb: "The SNES puzzle route — Tetris Attack to Pieces across a single bright island: " +
+           "a tower of rainbow blocks, a well of jelly blobs and a capsule clinic, then frozen " +
+           "ghosts and a Viking coast, a lemming meadow and a bomb arena, a dot maze, a cookie " +
+           "shrine and a jigsaw shore.",
+  },
+  {
+    id: "snes-adventure-games",
+    label: "SNES · Adventure Games",
+    platform: "SNES",
+    genre: "Adventure Games",
+    file: "journey-map-snes-adventure-games.html",
+    marker: "SNES Adventure Games",
+    sea: "#0b1226",
+    blurb: "The SNES point-and-click route — Clock Tower to Metal Max 2 across one moonlit " +
+           "island: a raven-topped clock tower, a pumpkin-lit street, a windmill and a rose " +
+           "garden, a ruined school, a painted wonderland, a burning office block, a troll's " +
+           "bridge and a desert of wrecked tanks. Thirteen points, because that is how many " +
+           "authentic SNES adventures exist.",
   },
 ];
 const JOURNEY_MAP_VERSION = "iter28";

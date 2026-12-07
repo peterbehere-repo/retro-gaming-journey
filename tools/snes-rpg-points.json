@@ -1,0 +1,102 @@
+[
+ {
+  "name": "Bahamut Lagoon",
+  "x": 105,
+  "y": 530
+ },
+ {
+  "name": "Fire Emblem: Thracia 776",
+  "x": 390,
+  "y": 600
+ },
+ {
+  "name": "Fire Emblem: Monsho No Nazo",
+  "x": 465,
+  "y": 490
+ },
+ {
+  "name": "Breath of Fire",
+  "x": 620,
+  "y": 530
+ },
+ {
+  "name": "Breath of Fire II",
+  "x": 770,
+  "y": 455
+ },
+ {
+  "name": "Shadowrun",
+  "x": 760,
+  "y": 556
+ },
+ {
+  "name": "Robotrek",
+  "x": 960,
+  "y": 560
+ },
+ {
+  "name": "Live-A-Live",
+  "x": 1120,
+  "y": 600
+ },
+ {
+  "name": "Ogre Battle: The March of the Black Queen",
+  "x": 1100,
+  "y": 430
+ },
+ {
+  "name": "Dragon Quest VI",
+  "x": 1090,
+  "y": 316
+ },
+ {
+  "name": "Dragon Quest V",
+  "x": 925,
+  "y": 290
+ },
+ {
+  "name": "EarthBound",
+  "x": 1055,
+  "y": 140
+ },
+ {
+  "name": "Final Fantasy VI",
+  "x": 800,
+  "y": 126
+ },
+ {
+  "name": "Lufia II: Rise of the Sinistrals",
+  "x": 777,
+  "y": 266
+ },
+ {
+  "name": "Secret of Mana",
+  "x": 650,
+  "y": 320
+ },
+ {
+  "name": "Final Fantasy V",
+  "x": 577,
+  "y": 104
+ },
+ {
+  "name": "Final Fantasy IV",
+  "x": 420,
+  "y": 108
+ },
+ {
+  "name": "Trials of Mana",
+  "x": 390,
+  "y": 286
+ },
+ {
+  "name": "Super Mario RPG: Legend of the Seven Stars",
+  "x": 156,
+  "y": 276
+ },
+ {
+  "name": "Chrono Trigger",
+  "x": 188,
+  "y": 84
+ }
+]

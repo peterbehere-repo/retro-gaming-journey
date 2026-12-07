@@ -1,0 +1,67 @@
+[
+ {
+  "name": "Clock Tower",
+  "x": 205,
+  "y": 150
+ },
+ {
+  "name": "Dark Half",
+  "x": 225,
+  "y": 500
+ },
+ {
+  "name": "Ganpuru: Gunman's Proof",
+  "x": 500,
+  "y": 530
+ },
+ {
+  "name": "Zakuro no Aji",
+  "x": 785,
+  "y": 520
+ },
+ {
+  "name": "Metal Max 2",
+  "x": 1060,
+  "y": 520
+ },
+ {
+  "name": "Shadowrun",
+  "x": 930,
+  "y": 340
+ },
+ {
+  "name": "The Firemen",
+  "x": 770,
+  "y": 320
+ },
+ {
+  "name": "Tsukikomori",
+  "x": 640,
+  "y": 330
+ },
+ {
+  "name": "Alice no Paint Adventure",
+  "x": 450,
+  "y": 320
+ },
+ {
+  "name": "Scooby-Doo Mystery",
+  "x": 480,
+  "y": 108
+ },
+ {
+  "name": "Kamaitachi no Yoru",
+  "x": 690,
+  "y": 112
+ },
+ {
+  "name": "Otogirisou",
+  "x": 900,
+  "y": 140
+ },
+ {
+  "name": "Gakkou de Atta Kowai Hanashi",
+  "x": 1090,
+  "y": 110
+ }
+]

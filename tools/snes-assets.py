@@ -97,13 +97,19 @@ def ra_index():
 
 
 def resolve(title, ra, boxes):
+    """Exact, then prefix, then a near-spelling match (No-Intro writes
+    'Monshou no Nazo' where RetroAchievements writes 'Monsho')."""
+    import difflib
     k = norm(title)
     hits = ra.get(k)
     if not hits:
         near = [g for kk, v in ra.items() if kk.startswith(k) or k.startswith(kk) for g in v]
         hits = near if len(near) == 1 else None
-    box = pick_file(boxes.get(k) or [f for kk, v in boxes.items() if kk.startswith(k) or k.startswith(kk) for f in v] or [])
-    return (hits[0] if hits else None), box
+    cand = boxes.get(k) or [f for kk, v in boxes.items() if kk.startswith(k) or k.startswith(kk) for f in v]
+    if not cand:
+        close = difflib.get_close_matches(k, list(boxes), n=1, cutoff=0.88)
+        cand = boxes[close[0]] if close else []
+    return (hits[0] if hits else None), pick_file(cand)
 
 
 # --- tier selection, identical in spirit to harvest-ra-api.py -------------------------
@@ -126,8 +132,20 @@ def build(title, ra, boxes, snaps, key):
     if meta_f.exists():
         return json.loads(meta_f.read_text())
     g, box = resolve(title, ra, boxes)
+    # A handful of authentic SNES adventures have no achievement set. They still earn a
+    # point on the map — box art and a real title, honestly blank picks — rather than being
+    # dropped or replaced by something from another genre.
+    if not g and not box:
+        return {"title": title, "error": "no achievement set and no box art"}
     if not g:
-        return {"title": title, "error": "not on RetroAchievements console 3"}
+        meta = {"title": title, "raId": None, "raTitle": None, "achievements": 0, "picks": []}
+        base = "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master"
+        raw = OUT / f"{s}-box.raw"
+        if download(f"{base}/Named_Boxarts/{box.replace(' ', '%20')}", raw):
+            Image.open(raw).convert("RGB").save(OUT / f"{s}-box.webp", "WEBP", quality=86, method=5)
+            raw.unlink(); meta["box"] = box
+        meta_f.write_text(json.dumps(meta, indent=1))
+        return meta
     snap = pick_file(snaps.get(norm(g["Title"])) or [])
     ext = api(f"API_GetGameExtended.php?i={g['ID']}", key) or {}
     ach = [{"id": a["ID"], "title": a["Title"], "desc": a.get("Description", ""),
@@ -159,7 +177,13 @@ def main(argv):
     for genre in genres:
         for title in casts[genre]:
             m = build(title, ra, boxes, snaps, key)
-            flag = "ok  " if "error" not in m and m.get("picks") else "FAIL"
+            if "error" in m:
+                flag = "FAIL"
+            elif m.get("picks"):
+                flag = "ok  "
+            else:
+                # Real game, real box art, no achievement set: a legitimate point.
+                flag = "art "
             print(f"{flag} {genre:16} {title[:44]:44} {(m.get('raTitle') or '')[:32]:32} "
                   f"box={'Y' if m.get('box') else '-'} snap={'Y' if m.get('snap') else '-'} "
                   f"picks={len(m.get('picks', []))} {m.get('error', '')}")
