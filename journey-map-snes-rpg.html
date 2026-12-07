@@ -199,7 +199,7 @@ document.querySelectorAll(".pnode").forEach(el=>{
     const g = DATA.games[+el.dataset.i];
     card.innerHTML = `<div class="pc-body"><div class="pc-art"><img id="pcImg" data-gi="${DATA.games.indexOf(g)}" class="${artClass(g)}" src="${artSrc(g)}"/>${artTog(g)}</div><div class="pc-info">
       <div class="pname">${esc(g.name)}</div>
-      <div class="pnum">Path point ${+el.dataset.i+1} of 20 &middot; ${esc(g.sys)} &middot; RPG</div>
+      <div class="pnum">Path point ${+el.dataset.i+1} of ${DATA.games.length} &middot; ${esc(g.sys)} &middot; RPG</div>
       <div class="bigstars">${TIERS.map((t,k)=>k<g.stars?"&#9733;":"&#9734;").join("")}</div>
       ${(PICK_TEXT[RA_KEY(g.name)]||[]).length
       ? TIERS.map((t,k)=>{const p=PICK_TEXT[RA_KEY(g.name)][k],on=k<g.stars;
@@ -215,8 +215,8 @@ drawNodes();
 window.addEventListener("message", e=>{ if(e.data && e.data.type==="rgj-ach"){ drawNodes(); if(popOpen()) hidePop(false); } });
 const ART_KEY = "rgj-art-mode";
 let artMem = null;
-// The Master System has no cartridge scan set we can verify, so the two sides are the
-// retail box (default) and the game's own title screen. No invented cartridge art.
+// The Super Nintendo points use the retail box (default) and the game's own title
+// screen. No invented cartridge art.
 function artMode(){
   if(artMem) return artMem;
   try{ artMem = localStorage.getItem(ART_KEY) === "snap" ? "snap" : "box"; }

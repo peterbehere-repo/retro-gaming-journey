@@ -188,7 +188,7 @@ const GAME_LIBRARY = {
     ],
     "snes": [
       "Tetris Attack", "Super Puyo Puyo Tsuu Remix", "Tetris & Dr. Mario", "Kirby's Avalanche",
-      "Wario's Woods", "The Lost Vikings", "The Lost Vikings 2", "Bust-A-Move",
+      "Wario's Woods", "The Lost Vikings", "The Lost Vikings II", "Bust-A-Move",
       "Lemmings", "Lemmings 2: The Tribes", "Arkanoid: Doh It Again", "Super Bomberman 3",
       "Super Bomberman 4", "Pac-Attack", "Krusty's Super Fun House", "On the Ball",
       "Yoshi's Cookie", "Zoop", "Super Solitaire", "Pieces"
@@ -283,6 +283,6 @@ const ACTIVE_GAMES = ALL_GAMES.filter(g => ACTIVE_PLATFORMS.includes(g.platform)
 // Platforms that have Journey worlds but are not on the dashboard yet. Their RetroAchievements
 // progress is still read on every pull so the map's stars can light up; only the dashboard,
 // library and achievements tab stay gated to ACTIVE_PLATFORMS.
-const MAP_PLATFORMS = ["genesis", "tg16", "sms"];
+const MAP_PLATFORMS = ["genesis", "tg16", "sms", "snes"];
 const TRACKED_PLATFORMS = ACTIVE_PLATFORMS.concat(MAP_PLATFORMS);
 const TRACKED_GAMES = ALL_GAMES.filter(g => TRACKED_PLATFORMS.includes(g.platform));

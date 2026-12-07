@@ -96,6 +96,22 @@ def ra_index():
     return out
 
 
+NUMERAL = re.compile(r"^(\d+|[ivx]+)(\b|$)")
+
+
+def prefix_ok(k, kk):
+    """May kk stand in for k? Only when the extra wording is not a sequel number.
+
+    Prefix matching alone let 'lost vikings' answer for 'lost vikings 2', so the
+    sequel silently inherited the original's achievements and box art. A suffix
+    that begins with a digit or a roman numeral is a different game.
+    """
+    if not (kk.startswith(k) or k.startswith(kk)):
+        return False
+    longer, shorter = (k, kk) if len(k) > len(kk) else (kk, k)
+    return not NUMERAL.match(longer[len(shorter):].strip())
+
+
 def resolve(title, ra, boxes):
     """Exact, then prefix, then a near-spelling match (No-Intro writes
     'Monshou no Nazo' where RetroAchievements writes 'Monsho')."""
@@ -103,9 +119,9 @@ def resolve(title, ra, boxes):
     k = norm(title)
     hits = ra.get(k)
     if not hits:
-        near = [g for kk, v in ra.items() if kk.startswith(k) or k.startswith(kk) for g in v]
+        near = [g for kk, v in ra.items() if prefix_ok(k, kk) for g in v]
         hits = near if len(near) == 1 else None
-    cand = boxes.get(k) or [f for kk, v in boxes.items() if kk.startswith(k) or k.startswith(kk) for f in v]
+    cand = boxes.get(k) or [f for kk, v in boxes.items() if prefix_ok(k, kk) for f in v]
     if not cand:
         close = difflib.get_close_matches(k, list(boxes), n=1, cutoff=0.88)
         cand = boxes[close[0]] if close else []
@@ -147,6 +163,10 @@ def build(title, ra, boxes, snaps, key):
         meta_f.write_text(json.dumps(meta, indent=1))
         return meta
     snap = pick_file(snaps.get(norm(g["Title"])) or [])
+    if not snap and box:
+        # Fall back to the artwork set the box came from, so a game whose RA title
+        # differs from the No-Intro name still gets its own snapshot, not a parent's.
+        snap = pick_file(snaps.get(norm(box[:-4])) or [])
     ext = api(f"API_GetGameExtended.php?i={g['ID']}", key) or {}
     ach = [{"id": a["ID"], "title": a["Title"], "desc": a.get("Description", ""),
             "points": a.get("Points", 0), "ratio": a.get("TrueRatio", 0)}
