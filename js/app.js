@@ -841,14 +841,39 @@ function currentJourneyMap() {
 // console they were last in rather than always NES.
 const WORLD_OPEN_KEY = "rgj.worldOpen";
 
+// The picker's top level is the hardware era, because that is how these consoles are talked
+// about: an 8-bit world and a 16-bit world are different things to sit down with. The
+// TurboGrafx-16 has an 8-bit CPU under a 16-bit video chip and was sold against the Genesis and
+// SNES, so it sits with its competition rather than with the NES.
+const PLATFORM_ERAS = [
+  { id: "8bit", label: "8-bit", platforms: ["NES", "Sega Master System"] },
+  { id: "16bit", label: "16-bit", platforms: ["Genesis", "TurboGrafx-16", "SNES"] },
+];
+function platformEra(platform) {
+  return PLATFORM_ERAS.find(e => e.platforms.includes(platform)) ||
+         { id: "other", label: "Other", platforms: [] };
+}
+
+// Eras, then the platforms inside them, then the genres inside those. A platform with no era
+// listed still appears, under "Other", rather than quietly vanishing from the picker.
 function mapGroups() {
-  const groups = [];
+  const order = PLATFORM_ERAS.flatMap(e => e.platforms);
+  const rank = p => { const i = order.indexOf(p); return i < 0 ? order.length : i; };
+  const platforms = [];
   for (const m of JOURNEY_MAPS) {
-    let g = groups.find(x => x.platform === m.platform);
-    if (!g) groups.push(g = { platform: m.platform, maps: [] });
+    let g = platforms.find(x => x.platform === m.platform);
+    if (!g) platforms.push(g = { platform: m.platform, maps: [] });
     g.maps.push(m);
   }
-  return groups;
+  platforms.sort((a, b) => rank(a.platform) - rank(b.platform));
+  const eras = [];
+  for (const g of platforms) {
+    const e = platformEra(g.platform);
+    let bucket = eras.find(x => x.id === e.id);
+    if (!bucket) eras.push(bucket = { id: e.id, label: e.label, groups: [] });
+    bucket.groups.push(g);
+  }
+  return eras;
 }
 
 function renderMapPicker() {
@@ -859,32 +884,43 @@ function renderMapPicker() {
   if (cur) cur.textContent = active.label;
   setBlurb(active);
 
-  const groups = mapGroups();
+  const eras = mapGroups();
+  const everyPlatform = eras.flatMap(e => e.groups);
   const savedOpen = localStorage.getItem(WORLD_OPEN_KEY);
-  const open = groups.some(g => g.platform === savedOpen) ? savedOpen : active.platform;
+  const open = everyPlatform.some(g => g.platform === savedOpen) ? savedOpen : active.platform;
 
-  // Two levels: the console is the row you open, the worlds inside it are the genres. One genre
-  // list per console keeps a second console from turning the menu into a long flat wall.
-  bodyEl.innerHTML = groups.map(g => {
-    const isOpen = g.platform === open;
-    const id = `wm-genres-${g.platform.replace(/\W+/g, "-")}`;
-    return `<div class="wm-group" data-platform="${esc(g.platform)}">
-      <button type="button" class="wm-platform" aria-expanded="${isOpen}" aria-controls="${id}">
-        <span class="wm-platform-name">${esc(g.platform)}</span>
-        <span class="wm-platform-meta">${g.maps.length} world${g.maps.length === 1 ? "" : "s"}</span>
-        <span class="wm-platform-caret" aria-hidden="true"></span>
-      </button>
-      <div class="wm-genres" id="${id}"${isOpen ? "" : " hidden"}>
-        ${g.maps.map(m => {
-          const short = m.label.split("·").pop().trim();
-          const on = m.id === active.id;
-          return `<button type="button" class="wm-genre${on ? " active" : ""}" data-map="${esc(m.id)}"
-                    ${on ? 'aria-current="true"' : ""}>
-                    <span class="wm-genre-name">${esc(short)}</span>
-                    <span class="wm-tick" aria-hidden="true">${on ? "✓" : ""}</span>
-                  </button>`;
-        }).join("")}
+  // Three levels: the era is the heading, the console under it is the row you open, and the
+  // worlds inside that are the genres. One genre list per console keeps a second console from
+  // turning the menu into a long flat wall.
+  bodyEl.innerHTML = eras.map(e => {
+    const eid = `wm-era-${e.id}`;
+    return `<div class="wm-era" role="group" aria-labelledby="${eid}">
+      <div class="wm-era-head" id="${eid}">
+        <span class="wm-era-name">${esc(e.label)}</span>
+        <span class="wm-era-meta">${e.groups.length} console${e.groups.length === 1 ? "" : "s"}</span>
       </div>
+      ${e.groups.map(g => {
+        const isOpen = g.platform === open;
+        const id = `wm-genres-${g.platform.replace(/\W+/g, "-")}`;
+        return `<div class="wm-group" data-platform="${esc(g.platform)}">
+          <button type="button" class="wm-platform" aria-expanded="${isOpen}" aria-controls="${id}">
+            <span class="wm-platform-name">${esc(g.platform)}</span>
+            <span class="wm-platform-meta">${g.maps.length} world${g.maps.length === 1 ? "" : "s"}</span>
+            <span class="wm-platform-caret" aria-hidden="true"></span>
+          </button>
+          <div class="wm-genres" id="${id}"${isOpen ? "" : " hidden"}>
+            ${g.maps.map(m => {
+              const short = m.label.split("·").pop().trim();
+              const on = m.id === active.id;
+              return `<button type="button" class="wm-genre${on ? " active" : ""}" data-map="${esc(m.id)}"
+                        ${on ? 'aria-current="true"' : ""}>
+                        <span class="wm-genre-name">${esc(short)}</span>
+                        <span class="wm-tick" aria-hidden="true">${on ? "✓" : ""}</span>
+                      </button>`;
+            }).join("")}
+          </div>
+        </div>`;
+      }).join("")}
     </div>`;
   }).join("");
 
