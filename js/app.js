@@ -301,18 +301,16 @@ function renderLibrary() {
         shownTitles += titles.length; eraShown += titles.length;
 
         const key = `${c.key}|${w.genre}`;
-        const stored = key in worldState ? !!worldState[key] : null;
         entries.push({
           w, s, titles, key, id: `lib-${c.key}-${wi++}`,
-          // A search is a question about what is inside, so it opens what it finds. Otherwise:
-          // what you last folded, then any world you have progress in.
-          open: q ? true : (stored !== null ? stored : (s.done > 0 || s.playing > 0 || s.unlocks > 0)),
+          // A search is a question about what is inside, so it opens what it finds. Otherwise
+          // every genre starts folded: the library is a shelf of five rows per console and you
+          // open the one you want. Only a fold you made yourself is remembered.
+          open: q ? true : !!worldState[key],
         });
       }
 
       if (!entries.length) continue;             // this console has nothing matching
-      // An open console always shows one world, or the console reads as empty.
-      if (consoleOpen && !entries.some(e => e.open)) entries[0].open = true;
 
       eraWorlds += cWorlds; eraTitles += cTitles; eraDone += cDone;
 
@@ -393,15 +391,8 @@ function renderLibrary() {
       btn.setAttribute("aria-expanded", String(open));
       box.dataset.open = open ? "1" : "0";
       if (!open) return;
-      // A console just opened should not be a list of shut drawers, so give it one open world —
-      // the one you have progress in if there is one, otherwise the first.
-      const worlds = [...box.querySelectorAll(".lib-world")];
-      if (worlds.length && !worlds.some(w => w.dataset.open === "1")) {
-        const pick = worlds.find(w => /[1-9]\d* of/.test(w.querySelector(".lib-world-meta")?.textContent || "")) || worlds[0];
-        const g = pick.querySelector(".game-grid"); if (g) g.hidden = false;
-        const b = pick.querySelector(".lib-world-toggle"); if (b) b.setAttribute("aria-expanded", "true");
-        pick.dataset.open = "1";
-      }
+      // No genre opens with the console: a console's five rows are the point, and you tap the
+      // one you came for. (A genre you left open last time is already open, from the stored fold.)
       localStorage.setItem(WORLD_OPEN_KEY, box.dataset.platform);
       host.querySelectorAll(".lib-console").forEach(other => {
         if (other === box) return;
@@ -1067,8 +1058,8 @@ const WORLD_OPEN_KEY = "rgj.worldOpen";
 
 // Which worlds (genres) sit open inside the library, keyed "<platform>|<genre>" so a folding is
 // remembered only where it was made. Only worlds the reader actually opened or shut are stored;
-// anything absent is decided by renderLibrary (progress first, then the top of the list), so a
-// world you make progress in opens itself the next time you look.
+// everything absent is shut, so the library always arrives as collapsed genres — progress does
+// not fling a drawer open at you, and what you opened last time is where you resume.
 const LIB_WORLD_KEY = "rgj.libWorlds";
 function libWorldState() {
   try {

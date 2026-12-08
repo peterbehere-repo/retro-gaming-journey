@@ -89,9 +89,10 @@ The dashboard uses the grid as the progression canvas: cycle any card between
 consoles and worlds the picker offers (five consoles, 25 worlds, 493 titles, the SNES
 Adventure Games world's thirteen included), in the picker's own order — because a world you
 can walk is a world whose titles you should be able to see. Worlds fold: tap a world to open it
-(one open per console, the way consoles themselves work), and a fold you make is remembered per
-world in `localStorage` under `rgj.libWorlds`. A world you have not folded yourself opens when it
-has progress in it, and a search opens every world it finds. The dashboard, its bars and the
+(one open per console, the way consoles themselves work), and every genre starts folded — progress
+does not fling a drawer open — so a console is five rows. A fold you make is remembered per world
+in `localStorage` under `rgj.libWorlds`, and that is the only thing that reopens a genre; a search
+opens every world it finds. The dashboard, its bars and the
 achievement cards stay gated by `ACTIVE_PLATFORMS`. Progress itself comes from
 RetroAchievements: every NES title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
