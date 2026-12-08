@@ -272,6 +272,12 @@ function renderLibrary() {
     .map(el => el.dataset.platform));
   const fallback = wasOpen.size ? null : (localStorage.getItem(WORLD_OPEN_KEY) || currentJourneyMap().platform);
 
+  // Worlds fold shut, and a status tap re-renders the library, so read what is open on screen
+  // before the rebuild replaces it — otherwise every tap would pop a drawer back open.
+  const worldState = libWorldState();
+  for (const el of host.querySelectorAll(".lib-world[data-key]"))
+    worldState[el.dataset.key] = el.dataset.open === "1" ? 1 : 0;
+
   let allTitles = 0, allDone = 0, allWorlds = 0, shownTitles = 0;
   const sections = [];
 
@@ -280,8 +286,10 @@ function renderLibrary() {
     let eraWorlds = 0, eraTitles = 0, eraDone = 0, eraShown = 0;
 
     for (const c of era.consoles) {
-      const worlds = [];
-      let cWorlds = 0, cTitles = 0, cDone = 0;
+      // Open on a search (you are looking at what is inside) or the console you were last in.
+      const consoleOpen = q ? true : (fallback ? c.name === fallback : wasOpen.has(c.name));
+      const entries = [];
+      let cWorlds = 0, cTitles = 0, cDone = 0, wi = 0;
 
       for (const w of c.worlds) {
         const s = libWorldStats(w.genre, c.key);
@@ -292,33 +300,54 @@ function renderLibrary() {
         if (!titles.length) continue;          // searching: a world with no match is not a wall
         shownTitles += titles.length; eraShown += titles.length;
 
-        const pct = s.total ? Math.round(s.done / s.total * 100) : 0;
-        worlds.push(`<section class="lib-world" data-world="${esc(w.genre)}">
-          <div class="lib-world-head">
-            <h3 class="lib-world-name">${esc(w.label)}</h3>
-            <span class="lib-world-meta">${s.done} of ${s.total} completed` +
-            `${s.playing ? ` · ${s.playing} playing` : ""}` +
-            `${s.unlocks ? ` · ${s.unlocks} unlock${s.unlocks === 1 ? "" : "s"}` : ""}` +
-            `</span>
-            <button type="button" class="lib-world-go" data-map="${esc(w.map.id)}"
-              title="Open the ${esc(c.name)} ${esc(w.label)} map">Journey world &rsaquo;</button>
-          </div>
-          <div class="bar-track lib-world-bar" role="img" aria-label="${pct}% of this world completed">
-            <div class="bar-fill" style="width:${pct}%"></div>
-          </div>
-          <div class="game-grid">${titles.map(t => libCard(w.genre, c.key, t)).join("")}</div>
-        </section>`);
+        const key = `${c.key}|${w.genre}`;
+        const stored = key in worldState ? !!worldState[key] : null;
+        entries.push({
+          w, s, titles, key, id: `lib-${c.key}-${wi++}`,
+          // A search is a question about what is inside, so it opens what it finds. Otherwise:
+          // what you last folded, then any world you have progress in.
+          open: q ? true : (stored !== null ? stored : (s.done > 0 || s.playing > 0 || s.unlocks > 0)),
+        });
       }
 
-      if (!worlds.length) continue;             // this console has nothing matching
+      if (!entries.length) continue;             // this console has nothing matching
+      // An open console always shows one world, or the console reads as empty.
+      if (consoleOpen && !entries.some(e => e.open)) entries[0].open = true;
+
       eraWorlds += cWorlds; eraTitles += cTitles; eraDone += cDone;
 
-      // Open on a search (you are looking at what is inside) or the console you were last in.
-      const open = q ? true : (fallback ? c.name === fallback : wasOpen.has(c.name));
+      const worlds = entries.map(e => {
+        const s = e.s;
+        const pct = s.total ? Math.round(s.done / s.total * 100) : 0;
+        return `<section class="lib-world" data-world="${esc(e.w.genre)}" data-key="${esc(e.key)}"
+            data-open="${e.open ? 1 : 0}">
+          <div class="lib-world-head">
+            <button type="button" class="lib-world-toggle" aria-expanded="${e.open}"
+              aria-controls="${esc(e.id)}" title="Show or hide the ${esc(e.w.label)} titles">
+              <span class="lib-world-name">${esc(e.w.label)}</span>
+              <span class="lib-world-meta">${s.done} of ${s.total} completed` +
+              `${s.playing ? ` · ${s.playing} playing` : ""}` +
+              `${s.unlocks ? ` · ${s.unlocks} unlock${s.unlocks === 1 ? "" : "s"}` : ""}` +
+              `</span>
+              <span class="lib-world-caret" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="lib-world-go" data-map="${esc(e.w.map.id)}"
+              title="Open the ${esc(c.name)} ${esc(e.w.label)} map">Journey world &rsaquo;</button>
+          </div>
+          <div class="bar-track lib-world-bar" role="img"
+            aria-label="${pct}% of ${esc(e.w.label)} on ${esc(c.name)} completed">
+            <div class="bar-fill" style="width:${pct}%"></div>
+          </div>
+          <div class="game-grid" id="${esc(e.id)}"${e.open ? "" : " hidden"}>
+            ${e.titles.map(t => libCard(e.w.genre, c.key, t)).join("")}
+          </div>
+        </section>`;
+      }).join("");
+
       const pct = cTitles ? Math.round(cDone / cTitles * 100) : 0;
       consoles.push(`<div class="lib-console" data-platform="${esc(c.name)}"
-          data-open="${open ? 1 : 0}">
-        <button type="button" class="lib-console-head" aria-expanded="${open}"
+          data-open="${consoleOpen ? 1 : 0}">
+        <button type="button" class="lib-console-head" aria-expanded="${consoleOpen}"
           aria-controls="lib-worlds-${esc(c.key)}">
           <span class="lib-console-name">${esc(c.name)}</span>
           <span class="lib-console-meta">
@@ -328,8 +357,8 @@ function renderLibrary() {
           <span class="lib-console-pct">${pct}%</span>
           <span class="lib-console-caret" aria-hidden="true"></span>
         </button>
-        <div class="lib-worlds" id="lib-worlds-${esc(c.key)}"${open ? "" : " hidden"}>
-          ${worlds.join("")}
+        <div class="lib-worlds" id="lib-worlds-${esc(c.key)}"${consoleOpen ? "" : " hidden"}>
+          ${worlds}
         </div>
       </div>`);
     }
@@ -364,6 +393,15 @@ function renderLibrary() {
       btn.setAttribute("aria-expanded", String(open));
       box.dataset.open = open ? "1" : "0";
       if (!open) return;
+      // A console just opened should not be a list of shut drawers, so give it one open world —
+      // the one you have progress in if there is one, otherwise the first.
+      const worlds = [...box.querySelectorAll(".lib-world")];
+      if (worlds.length && !worlds.some(w => w.dataset.open === "1")) {
+        const pick = worlds.find(w => /[1-9]\d* of/.test(w.querySelector(".lib-world-meta")?.textContent || "")) || worlds[0];
+        const g = pick.querySelector(".game-grid"); if (g) g.hidden = false;
+        const b = pick.querySelector(".lib-world-toggle"); if (b) b.setAttribute("aria-expanded", "true");
+        pick.dataset.open = "1";
+      }
       localStorage.setItem(WORLD_OPEN_KEY, box.dataset.platform);
       host.querySelectorAll(".lib-console").forEach(other => {
         if (other === box) return;
@@ -372,6 +410,29 @@ function renderLibrary() {
         const h = other.querySelector(".lib-console-head"); if (h) h.setAttribute("aria-expanded", "false");
       });
       renderMapPicker();                    // the two tabs must never disagree about the console
+    }));
+
+  // Worlds fold shut inside their console, one at a time — the console row already works that
+  // way, so the whole library reads as one menu instead of a page you scroll past.
+  host.querySelectorAll(".lib-world-toggle").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const sec = btn.closest(".lib-world");
+      const box = btn.closest(".lib-console");
+      const grid = sec.querySelector(".game-grid");
+      const open = grid.hidden;
+      const state = libWorldState();
+      if (open) box.querySelectorAll(".lib-world").forEach(other => {
+        if (other === sec) return;
+        other.dataset.open = "0";
+        const g = other.querySelector(".game-grid"); if (g) g.hidden = true;
+        const b = other.querySelector(".lib-world-toggle"); if (b) b.setAttribute("aria-expanded", "false");
+        state[other.dataset.key] = 0;
+      });
+      grid.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      sec.dataset.open = open ? "1" : "0";
+      state[sec.dataset.key] = open ? 1 : 0;
+      localStorage.setItem(LIB_WORLD_KEY, JSON.stringify(state));
     }));
 
   host.querySelectorAll(".game-card").forEach(card =>
@@ -1003,6 +1064,18 @@ function currentJourneyMap() {
 // Which platform group sits open in the picker. Kept per browser so a returning player sees the
 // console they were last in rather than always NES.
 const WORLD_OPEN_KEY = "rgj.worldOpen";
+
+// Which worlds (genres) sit open inside the library, keyed "<platform>|<genre>" so a folding is
+// remembered only where it was made. Only worlds the reader actually opened or shut are stored;
+// anything absent is decided by renderLibrary (progress first, then the top of the list), so a
+// world you make progress in opens itself the next time you look.
+const LIB_WORLD_KEY = "rgj.libWorlds";
+function libWorldState() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(LIB_WORLD_KEY) || "{}");
+    return raw && typeof raw === "object" ? raw : {};
+  } catch { return {}; }
+}
 
 // The picker's top level is the hardware era, because that is how these consoles are talked
 // about: an 8-bit world and a 16-bit world are different things to sit down with. The

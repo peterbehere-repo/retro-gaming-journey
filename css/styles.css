@@ -198,7 +198,26 @@ main.wide { max-width: 2400px; padding: .9rem 1rem 1.2rem; }
 
 .lib-world { display: grid; gap: .5rem; padding-top: .8rem; }
 .lib-world + .lib-world { border-top: 1px dashed var(--border); }
-.lib-world-head { display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
+.lib-world-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+/* The world's own name is the handle: genre rows fold so a console is five short lines rather
+   than a hundred cards. It keeps the picker's shape — name, counts, caret. */
+.lib-world-toggle {
+  flex: 1 1 12rem; display: flex; align-items: baseline; gap: .55rem; min-width: 0;
+  padding: .2rem .1rem; margin: 0; cursor: pointer;
+  font: inherit; text-align: left; color: var(--fg);
+  border: 0; background: none;
+}
+.lib-world-toggle:hover, .lib-world-toggle:focus-visible { outline: none; color: var(--accent); }
+.lib-world-toggle:hover .lib-world-name, .lib-world-toggle:focus-visible .lib-world-name { color: var(--accent); }
+.lib-world-caret {
+  flex: 0 0 auto; align-self: center; width: 0; height: 0; margin-left: auto;
+  border-left: 4px solid transparent; border-right: 4px solid transparent;
+  border-top: 5px solid var(--muted); transition: transform .15s ease;
+}
+.lib-world-toggle[aria-expanded="true"] .lib-world-caret { transform: rotate(180deg); }
+.lib-world[data-open="1"] { padding-bottom: .3rem; }
+.lib-world[data-open="0"] + .lib-world { padding-top: .55rem; }
+.lib-world .game-grid[hidden] { display: none; }
 .lib-world-name {
   margin: 0; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
 }
@@ -649,6 +668,15 @@ pre { overflow-x: auto; }
   .lib-console-pct { display: none; }      /* "1 of 100 completed" is the figure that matters */
   .lib-era-done { display: none; }         /* the console rows carry their own counts */
   .lib-world-go { margin-left: 0; }
+  /* Phones: a folded world is one line — name, counts, caret. The map link only appears once
+     the world is open, where it has room, so five shut worlds are five rows and nothing more. */
+  .lib-world-head { flex-wrap: nowrap; gap: .35rem; }
+  .lib-world-toggle { flex: 1 1 auto; gap: .4rem; padding: .2rem 0; }
+  .lib-world-name { font-size: .68rem; letter-spacing: .09em; }
+  .lib-world-meta { font-size: .6rem; white-space: nowrap; }
+  .lib-world[data-open="0"] .lib-world-go { display: none; }
+  .lib-world[data-open="1"] .lib-world-head { flex-wrap: wrap; }
+  .lib-world[data-open="1"] .lib-world-go { margin-left: auto; }
   /* Twenty titles per world one-per-row would be a scroll to nowhere: two to a row. */
   .lib-world .game-grid { grid-template-columns: 1fr 1fr; }
 
@@ -659,7 +687,7 @@ pre { overflow-x: auto; }
 
 /* Touch screens: never ask a thumb to hit a 20px control. */
 @media (pointer: coarse) {
-  .tab, .btn, .chip, .wm-platform, .wm-genre, .lib-console-head, .lib-world-go { min-height: 40px; }
+  .tab, .btn, .chip, .wm-platform, .wm-genre, .lib-console-head, .lib-world-go, .lib-world-toggle { min-height: 40px; }
   .auth-toggle { width: 40px; height: 40px; }
   .auth-menu-item { min-height: 44px; }
   input, select, textarea { font-size: 16px; } /* below 16px iOS zooms the page on focus */
