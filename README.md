@@ -84,8 +84,13 @@ const ACTIVE_PLATFORMS = ["nes"];   // iteration 1 — add "tg16", "genesis", "s
 | Visual Novels / Point & Click | 20 | 20 | 20 | 20 | 20 | 20 |
 
 The dashboard uses the grid as the progression canvas: cycle any card between
-*not started → playing → completed* and watch genre/platform completion fill in. Progress
-itself comes from RetroAchievements: every NES title carries three picks — easy,
+*not started → playing → completed* and watch genre/platform completion fill in. The
+**Library tab** follows the Journey tab rather than the iteration switch — the same eras,
+consoles and worlds the picker offers (five consoles, 25 worlds, 493 titles, the SNES
+Adventure Games world's thirteen included), in the picker's own order — because a world you
+can walk is a world whose titles you should be able to see. The dashboard, its bars and the
+achievement cards stay gated by `ACTIVE_PLATFORMS`. Progress itself comes from
+RetroAchievements: every NES title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
 on each Journey map path point (see [`js/achievements.js`](js/achievements.js)).
 The character sprites beside a path point stay hidden until you earn them: the first star

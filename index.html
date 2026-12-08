@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Retro Gaming Journey</title>
   <meta name="description" content="Offline-first retro emulation progress dashboard. Sync your handheld achievements on demand." />
-  <link rel="stylesheet" href="css/styles.css?v=iter40" />
+  <link rel="stylesheet" href="css/styles.css?v=iter41" />
   <link rel="stylesheet" href="css/dioramas.css?v=iter32" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>" />
 </head>
@@ -144,15 +144,17 @@
     </section>
 
     <!-- LIBRARY -->
+    <!-- Laid out as the Journey tab is: hardware era, then console, then world. The consoles
+         are the same consoles and the worlds are the same worlds, in the same order, so the two
+         tabs read as one map from two angles. One console is open at a time — the one the world
+         picker has open — and a world can hand you straight to its map. -->
     <section id="panel-library" class="panel">
       <div class="library-controls">
-        <div class="genre-tabs" id="genre-tabs"></div>
-        <div class="platform-chips" id="platform-chips"></div>
-        <input type="search" id="search" placeholder="Search titles..." />
+        <input type="search" id="search" placeholder="Search every Journey title..." />
       </div>
       <p class="library-count" id="library-count"></p>
-      <p class="scope-note">Library and dashboard scope: five platforms — NES and Sega Master System in the 8-bit worlds, SEGA Genesis, TurboGrafx-16 and Super Nintendo in the 16-bit ones. The Journey tab carries five worlds per platform, twenty path points each, except the SNES adventure-games world at thirteen; 493 path points in all, and every map reads its own RetroAchievements progress. TurboGrafx-CD and Sega CD releases are counted on their console, not mixed in with the cartridge libraries.</p>
-      <div id="game-grid" class="game-grid"></div>
+      <p class="scope-note">The same worlds the Journey tab draws, in the same order: NES and Sega Master System in 8-bit, Genesis, TurboGrafx-16 and SNES in 16-bit. Tap a title to cycle not started → playing → completed; the unlock counts are yours, from RetroAchievements. TurboGrafx-CD and Sega CD releases count on their console, not mixed in with the cartridge libraries.</p>
+      <div id="library-worlds" class="library-worlds"></div>
     </section>
 
     <!-- ACHIEVEMENTS -->
@@ -477,7 +479,7 @@
   <script src="js/dioramas.js?v=iter31"></script>
   <script src="js/identity.js?v=4"></script>
   <script src="js/map-versions.js"></script>
-  <script src="js/app.js?v=iter60"></script>
+  <script src="js/app.js?v=iter61"></script>
   <script src="js/sdcard.js?v=4"></script>
   <script src="js/httpsync.js?v=6"></script>
   <script src="js/savesync.js?v=9"></script>

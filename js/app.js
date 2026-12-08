@@ -21,8 +21,6 @@ let state = loadState();
 let user = null;                 // supabase user or null (offline demo profile)
 let profile = null;              // verified RetroAchievements profile of the signed-in user
 let sb = null;                   // supabase client or null
-let genreFilter = GENRES[0];
-let platformFilter = "all";
 let searchQuery = "";
 
 
@@ -188,46 +186,211 @@ function renderDashboard() {
     : '<li class="empty">No unlocks synced yet. Play something on the RGB10X and run a sync.</li>';
 }
 
+/* ------------------------------------------------------------------ */
+/* Library — the Journey tab's map, title by title                      */
+/* ------------------------------------------------------------------ */
+
+// The Journey tab is the shape of this collection: era, console, world. The library copies it
+// exactly — the same consoles from JOURNEY_MAPS (not a hand-kept list that can drift), the same
+// worlds under them, in the picker's own order — so a title cannot sit in one tab and be missing
+// from the other. One console is open at a time and it is the one the picker has open
+// (WORLD_OPEN_KEY), so moving between the tabs never loses your place.
+
+// The picker speaks in display names ("Sega Master System", "Genesis"); the library's data is
+// keyed ("sms", "genesis"). Bridge once here rather than comparing strings at every use — and
+// compare loosely, because SEGA's own prefix appears in one list and not the other.
+const normPlatform = s => String(s).toLowerCase().replace(/^sega\s+/, "").replace(/[^a-z0-9]/g, "");
+function libPlatformKey(name) {
+  const n = normPlatform(name);
+  for (const [key, p] of Object.entries(PLATFORMS))
+    if (normPlatform(p.name) === n || normPlatform(p.short) === n) return key;
+  return null;
+}
+
+// JOURNEY_MAPS say "Adventure Games"; GAME_LIBRARY stores "Visual Novels/Point & Click".
+function libGenreKey(label) { return GENRES.find(g => genreLabel(g) === label) || label; }
+
+function libScopes() {
+  const consoles = [];
+  for (const m of JOURNEY_MAPS) {
+    const key = libPlatformKey(m.platform);
+    if (!key) continue;                        // a world with no library behind it
+    let c = consoles.find(x => x.key === key);
+    if (!c) consoles.push(c = { key, name: m.platform, worlds: [] });
+    const genre = libGenreKey(m.genre);
+    if (!c.worlds.some(w => w.genre === genre))
+      c.worlds.push({ genre, label: genreLabel(genre), map: m });
+  }
+  const order = PLATFORM_ERAS.flatMap(e => e.platforms);
+  const rank = c => { const i = order.indexOf(c.name); return i < 0 ? order.length : i; };
+  consoles.sort((a, b) => rank(a) - rank(b));
+  const eras = [];
+  for (const c of consoles) {
+    const e = platformEra(c.name);
+    let bucket = eras.find(x => x.id === e.id);
+    if (!bucket) eras.push(bucket = { id: e.id, label: e.label, consoles: [] });
+    bucket.consoles.push(c);
+  }
+  return eras;
+}
+
+function libWorldStats(genre, platform) {
+  const titles = (GAME_LIBRARY[genre] && GAME_LIBRARY[genre][platform]) || [];
+  let done = 0, playing = 0, unlocks = 0;
+  for (const t of titles) {
+    const id = gameId(genre, platform, t);
+    const st = state.statuses[id];
+    if (st === "completed") done++; else if (st === "playing") playing++;
+    unlocks += ((state.unlocks[id] || {}).count || 0);
+  }
+  return { titles, done, playing, unlocks, total: titles.length };
+}
+
+function libCard(genre, platform, title) {
+  const id = gameId(genre, platform, title);
+  const st = state.statuses[id] || "locked";
+  const unl = state.unlocks[id];
+  return `<button type="button" class="game-card" data-id="${esc(id)}"
+    title="Tap to cycle: not started, playing, completed">
+    <span class="title">${esc(title)}</span>
+    <span class="status ${st}">${st === "locked" ? "not started" : st}` +
+    `${unl ? ` · ${unl.count} unlock${unl.count === 1 ? "" : "s"}` : ""}</span>
+  </button>`;
+}
+
 function renderLibrary() {
   if (locked()) return;          // signed out: the gate is the whole page
-  $("#search").placeholder = `Search ${TOTAL_GAMES} active titles...`;
-  const gt = $("#genre-tabs");
-  gt.innerHTML = GENRES.map(g =>
-    `<button class="genre-tab ${g === genreFilter ? "active" : ""}" data-genre="${esc(g)}">${esc(genreLabel(g))}</button>`).join("");
-  gt.querySelectorAll(".genre-tab").forEach(b =>
-    b.addEventListener("click", () => { genreFilter = b.dataset.genre; renderLibrary(); }));
-
-  const pc = $("#platform-chips");
-  pc.innerHTML = [`<button class="chip ${platformFilter === "all" ? "active" : ""}" data-p="all">All platforms</button>`]
-    .concat(ACTIVE_PLATFORMS.map(key => {
-      const p = PLATFORMS[key];
-      return `<button class="chip ${platformFilter === key ? "active" : ""}" data-p="${key}">${esc(p.short)}</button>`;
-    }))
-    .join("");
-  pc.querySelectorAll(".chip").forEach(c =>
-    c.addEventListener("click", () => { platformFilter = c.dataset.p; renderLibrary(); }));
+  const host = $("#library-worlds");
+  if (!host) return;
 
   const q = searchQuery.trim().toLowerCase();
-  const games = ALL_GAMES.filter(g =>
-    g.genre === genreFilter &&
-    ACTIVE_PLATFORMS.includes(g.platform) &&
-    (platformFilter === "all" || g.platform === platformFilter) &&
-    (!q || g.title.toLowerCase().includes(q)));
+  $("#search").placeholder = "Search every Journey title...";
 
-  $("#library-count").textContent =
-    `${games.length} title${games.length === 1 ? "" : "s"} · ${genreLabel(genreFilter)}${platformFilter === "all" ? "" : " · " + PLATFORMS[platformFilter].name}`;
-  $("#game-grid").innerHTML = games.map(g => {
-    const st = state.statuses[g.id] || "locked";
-    const unl = state.unlocks[g.id];
-    return `<div class="game-card" data-id="${g.id}" title="Click to cycle status">
-      <span class="meta">${esc(PLATFORMS[g.platform].short)}</span>
-      <span class="title">${esc(g.title)}</span>
-      <span class="status ${st}">${st === "locked" ? "not started" : st}${unl ? ` · ${unl.count} unlocks` : ""}</span>
-    </div>`;
-  }).join("") || '<p class="library-count">No titles match that search.</p>';
+  // A status tap re-renders the library, so remember which consoles were open before the
+  // rebuild — otherwise every tap would fold the page back up under the reader.
+  const wasOpen = new Set([...host.querySelectorAll('.lib-console[data-open="1"]')]
+    .map(el => el.dataset.platform));
+  const fallback = wasOpen.size ? null : (localStorage.getItem(WORLD_OPEN_KEY) || currentJourneyMap().platform);
 
-  $("#game-grid").querySelectorAll(".game-card").forEach(card =>
+  let allTitles = 0, allDone = 0, allWorlds = 0, shownTitles = 0;
+  const sections = [];
+
+  for (const era of libScopes()) {
+    const consoles = [];
+    let eraWorlds = 0, eraTitles = 0, eraDone = 0, eraShown = 0;
+
+    for (const c of era.consoles) {
+      const worlds = [];
+      let cWorlds = 0, cTitles = 0, cDone = 0;
+
+      for (const w of c.worlds) {
+        const s = libWorldStats(w.genre, c.key);
+        cWorlds++; cTitles += s.total; cDone += s.done;
+        allWorlds++; allTitles += s.total; allDone += s.done;
+
+        const titles = q ? s.titles.filter(t => t.toLowerCase().includes(q)) : s.titles;
+        if (!titles.length) continue;          // searching: a world with no match is not a wall
+        shownTitles += titles.length; eraShown += titles.length;
+
+        const pct = s.total ? Math.round(s.done / s.total * 100) : 0;
+        worlds.push(`<section class="lib-world" data-world="${esc(w.genre)}">
+          <div class="lib-world-head">
+            <h3 class="lib-world-name">${esc(w.label)}</h3>
+            <span class="lib-world-meta">${s.done} of ${s.total} completed` +
+            `${s.playing ? ` · ${s.playing} playing` : ""}` +
+            `${s.unlocks ? ` · ${s.unlocks} unlock${s.unlocks === 1 ? "" : "s"}` : ""}` +
+            `</span>
+            <button type="button" class="lib-world-go" data-map="${esc(w.map.id)}"
+              title="Open the ${esc(c.name)} ${esc(w.label)} map">Journey world &rsaquo;</button>
+          </div>
+          <div class="bar-track lib-world-bar" role="img" aria-label="${pct}% of this world completed">
+            <div class="bar-fill" style="width:${pct}%"></div>
+          </div>
+          <div class="game-grid">${titles.map(t => libCard(w.genre, c.key, t)).join("")}</div>
+        </section>`);
+      }
+
+      if (!worlds.length) continue;             // this console has nothing matching
+      eraWorlds += cWorlds; eraTitles += cTitles; eraDone += cDone;
+
+      // Open on a search (you are looking at what is inside) or the console you were last in.
+      const open = q ? true : (fallback ? c.name === fallback : wasOpen.has(c.name));
+      const pct = cTitles ? Math.round(cDone / cTitles * 100) : 0;
+      consoles.push(`<div class="lib-console" data-platform="${esc(c.name)}"
+          data-open="${open ? 1 : 0}">
+        <button type="button" class="lib-console-head" aria-expanded="${open}"
+          aria-controls="lib-worlds-${esc(c.key)}">
+          <span class="lib-console-name">${esc(c.name)}</span>
+          <span class="lib-console-meta">
+            <span class="lib-console-worlds">${cWorlds} world${cWorlds === 1 ? "" : "s"} · </span>` +
+          `<span>${cDone} of ${cTitles} completed</span>
+          </span>
+          <span class="lib-console-pct">${pct}%</span>
+          <span class="lib-console-caret" aria-hidden="true"></span>
+        </button>
+        <div class="lib-worlds" id="lib-worlds-${esc(c.key)}"${open ? "" : " hidden"}>
+          ${worlds.join("")}
+        </div>
+      </div>`);
+    }
+
+    if (!consoles.length) continue;
+    sections.push(`<section class="lib-era" aria-labelledby="lib-era-${era.id}">
+      <div class="lib-era-head" id="lib-era-${era.id}">
+        <span class="lib-era-name">${esc(era.label)}</span>
+        <span class="lib-era-meta">${consoles.length} console${consoles.length === 1 ? "" : "s"} · ` +
+        `${eraWorlds} worlds · ${eraShown} title${eraShown === 1 ? "" : "s"}` +
+        `${q ? " matching" : ` <span class="lib-era-done">· ${eraDone} completed</span>`}</span>
+      </div>
+      ${consoles.join("")}
+    </section>`);
+  }
+
+  host.innerHTML = sections.join("") ||
+    `<p class="library-count">No titles match “${esc(searchQuery.trim())}”.</p>`;
+
+  $("#library-count").textContent = q
+    ? `${shownTitles} title${shownTitles === 1 ? "" : "s"} matching “${searchQuery.trim()}” of ${allTitles}`
+    : `${allTitles} titles across ${allWorlds} worlds · ${allDone} completed`;
+
+  // One console open at a time, the picker's own behaviour: opening one is how you pick the
+  // console you are reading, and the shared WORLD_OPEN_KEY carries that over to the Journey tab.
+  host.querySelectorAll(".lib-console-head").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const box = btn.closest(".lib-console");
+      const list = box.querySelector(".lib-worlds");
+      const open = list.hidden;
+      list.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      box.dataset.open = open ? "1" : "0";
+      if (!open) return;
+      localStorage.setItem(WORLD_OPEN_KEY, box.dataset.platform);
+      host.querySelectorAll(".lib-console").forEach(other => {
+        if (other === box) return;
+        other.dataset.open = "0";
+        const l = other.querySelector(".lib-worlds"); if (l) l.hidden = true;
+        const h = other.querySelector(".lib-console-head"); if (h) h.setAttribute("aria-expanded", "false");
+      });
+      renderMapPicker();                    // the two tabs must never disagree about the console
+    }));
+
+  host.querySelectorAll(".game-card").forEach(card =>
     card.addEventListener("click", () => cycleStatus(card.dataset.id)));
+
+  // A world can hand you to its map, so the library is a way into the Journey tab and not just
+  // a list that shadows it.
+  host.querySelectorAll(".lib-world-go").forEach(btn =>
+    btn.addEventListener("click", () => {
+      // The console you are handing over from is the console the picker should open on, so the
+      // world you land on is the one on screen rather than one folded away a console up.
+      const consoleName = btn.closest(".lib-console")?.dataset.platform;
+      if (consoleName) localStorage.setItem(WORLD_OPEN_KEY, consoleName);
+      selectJourneyMap(btn.dataset.map);
+      const tab = document.querySelector('.tab[data-tab="journey"]');
+      if (tab && !tab.classList.contains("active")) tab.click();
+      else { loadJourney(btn.dataset.map); requestAnimationFrame(sizeJourneyFrame); }
+      closeMapMenu();                       // arriving from the library is already a choice
+    }));
 }
 
 /* ------------------------------------------------------------------ */
@@ -454,7 +617,7 @@ function applyGate() {
   set("#stat-playing", "—"); set("#stat-unlocks", "—");
   const clear = (sel) => { const el = $(sel); if (el) el.innerHTML = ""; };
   clear("#genre-bars"); clear("#platform-bars"); clear("#recent-unlocks");
-  clear("#game-grid"); clear("#ach-groups"); clear("#sync-log");
+  clear("#library-worlds"); clear("#ach-groups"); clear("#sync-log");
   set("#library-count", "Sign in to see the library.");
   set("#who-line", "");
   const who = $("#who-line"); if (who) who.hidden = true;

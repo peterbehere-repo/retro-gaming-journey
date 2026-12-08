@@ -151,19 +151,7 @@ main.wide { max-width: 2400px; padding: .9rem 1rem 1.2rem; }
 .recent .when { color: var(--muted); white-space: nowrap; }
 .recent .empty { color: var(--muted); }
 
-.library-controls { display: grid; gap: .7rem; margin-bottom: 1rem; }
-.genre-tabs { display: flex; flex-wrap: wrap; gap: .4rem; }
-.genre-tab {
-  background: var(--surface); border: 1px solid var(--border); color: var(--muted);
-  font: inherit; font-size: .8rem; padding: .45rem .85rem; border-radius: 999px; cursor: pointer;
-}
-.genre-tab.active { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 700; }
-.platform-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
-.chip {
-  background: var(--surface-2); border: 1px solid var(--border); color: var(--muted);
-  font: inherit; font-size: .72rem; padding: .3rem .7rem; border-radius: 999px; cursor: pointer;
-}
-.chip.active { color: var(--fg); border-color: var(--accent-2); box-shadow: 0 0 8px rgba(123,108,255,.4); }
+.library-controls { display: grid; gap: .7rem; margin-bottom: .8rem; }
 #search {
   background: var(--surface); border: 1px solid var(--border); color: var(--fg);
   font: inherit; padding: .6rem .9rem; border-radius: var(--radius); max-width: 420px; width: 100%;
@@ -173,16 +161,69 @@ main.wide { max-width: 2400px; padding: .9rem 1rem 1.2rem; }
 .scope-note { font-size: .72rem; color: var(--muted); margin-bottom: .7rem; line-height: 1.5; max-width: 70ch; }
 .library-count { font-size: .75rem; color: var(--muted); margin-bottom: .35rem; letter-spacing: .06em; }
 
+/* The library is laid out like the Journey picker: era heading, console row, worlds inside it.
+   The console row borrows the picker's shape (name, meta, caret) so the two tabs feel like the
+   same menu, one of them carrying titles instead of pill links. */
+.library-worlds { display: grid; gap: 1.4rem; }
+.lib-era { display: grid; gap: .55rem; }
+.lib-era + .lib-era { padding-top: 1.1rem; border-top: 1px solid var(--border); }
+.lib-era-head { display: flex; align-items: baseline; gap: .55rem; }
+.lib-era-name {
+  font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--fg);
+  white-space: nowrap;
+}
+.lib-era-meta { margin-left: auto; font-size: .62rem; letter-spacing: .07em; color: var(--muted); text-align: right; }
+
+.lib-console {
+  border: 1px solid var(--border); border-radius: 12px;
+  background: rgba(22,26,46,.5); overflow: hidden;
+}
+.lib-console-head {
+  display: flex; align-items: center; gap: .6rem; width: 100%; cursor: pointer;
+  font: inherit; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-align: left;
+  padding: .6rem .8rem; border: 0; background: none; color: var(--fg);
+}
+.lib-console-head:hover, .lib-console-head:focus-visible { background: var(--surface-2); outline: none; }
+.lib-console-name { flex: 0 0 auto; }
+.lib-console-meta { margin-left: auto; font-size: .64rem; font-weight: 400; letter-spacing: .05em; color: var(--muted); }
+.lib-console-pct { flex: 0 0 auto; font-size: .64rem; color: var(--accent); letter-spacing: .05em; }
+.lib-console-caret {
+  flex: 0 0 auto; width: 0; height: 0;
+  border-left: 4px solid transparent; border-right: 4px solid transparent;
+  border-top: 5px solid var(--muted); transition: transform .15s ease;
+}
+.lib-console-head[aria-expanded="true"] .lib-console-caret { transform: rotate(180deg); }
+.lib-worlds { display: grid; gap: 1rem; padding: .2rem .8rem 1rem; border-top: 1px solid var(--border); }
+.lib-worlds[hidden] { display: none; }
+
+.lib-world { display: grid; gap: .5rem; padding-top: .8rem; }
+.lib-world + .lib-world { border-top: 1px dashed var(--border); }
+.lib-world-head { display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
+.lib-world-name {
+  margin: 0; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+}
+.lib-world-meta { font-size: .64rem; color: var(--muted); letter-spacing: .05em; }
+.lib-world-go {
+  margin-left: auto; font: inherit; font-size: .64rem; letter-spacing: .06em; cursor: pointer;
+  color: var(--muted); background: none; border: 1px solid var(--border); border-radius: 999px;
+  padding: .2rem .6rem;
+}
+.lib-world-go:hover, .lib-world-go:focus-visible { color: var(--accent); border-color: var(--accent); outline: none; }
+.lib-world-bar { height: 5px; }
+.lib-world .game-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .5rem; }
+
 .game-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: .7rem; }
 .game-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: .8rem .9rem; display: flex; flex-direction: column; gap: .45rem; cursor: pointer;
   transition: transform .12s ease, border-color .12s ease;
+  font: inherit; color: var(--fg); text-align: left;
 }
 .game-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.game-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .game-card .title { font-size: .84rem; font-weight: 600; line-height: 1.35; }
 .game-card .meta { font-size: .68rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
-.status { font-size: .68rem; padding: .22rem .55rem; border-radius: 999px; align-self: flex-start; letter-spacing: .08em; }
+.status { font-size: .68rem; padding: .22rem .55rem; border-radius: 999px; align-self: flex-start; letter-spacing: .08em; white-space: nowrap; }
 .status.locked { background: var(--surface-2); color: var(--muted); }
 .status.playing { background: rgba(123,108,255,.2); color: #b3a8ff; border: 1px solid var(--accent-2); }
 .status.completed { background: rgba(84,242,184,.15); color: var(--accent); border: 1px solid var(--accent); }
@@ -602,6 +643,15 @@ pre { overflow-x: auto; }
   /* Phones: the picker spans the width, so a long genre name never gets clipped. */
   .world-menu { max-height: min(72vh, 30rem); }
 
+  .lib-worlds { padding: .2rem .5rem .8rem; }
+  .lib-console-head { padding: .55rem .6rem; gap: .45rem; }
+  .lib-console-worlds { display: none; }   /* the console name already says which console */
+  .lib-console-pct { display: none; }      /* "1 of 100 completed" is the figure that matters */
+  .lib-era-done { display: none; }         /* the console rows carry their own counts */
+  .lib-world-go { margin-left: 0; }
+  /* Twenty titles per world one-per-row would be a scroll to nowhere: two to a row. */
+  .lib-world .game-grid { grid-template-columns: 1fr 1fr; }
+
   /* Phones: the strapline is the next thing to go, and the avatar sits tight to the title. */
   .tagline { display: none; }
   .auth-toggle { width: 34px; height: 34px; }
@@ -609,7 +659,7 @@ pre { overflow-x: auto; }
 
 /* Touch screens: never ask a thumb to hit a 20px control. */
 @media (pointer: coarse) {
-  .tab, .btn, .chip, .wm-platform, .wm-genre { min-height: 40px; }
+  .tab, .btn, .chip, .wm-platform, .wm-genre, .lib-console-head, .lib-world-go { min-height: 40px; }
   .auth-toggle { width: 40px; height: 40px; }
   .auth-menu-item { min-height: 44px; }
   input, select, textarea { font-size: 16px; } /* below 16px iOS zooms the page on focus */
