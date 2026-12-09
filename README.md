@@ -95,9 +95,22 @@ shut, one screen's worth — on a first visit and after the last console is clos
 does not fling a drawer open, and the Journey picker's console is not read either: only a fold you
 made on this tab opens anything. That fold is remembered in `localStorage`, the console under
 `rgj.libConsole` and each world under `rgj.libWorlds`; a search opens every console and world it
-finds, and clearing it returns you to your own folds, not to the matches. The dashboard, its bars and the
-achievement cards stay gated by `ACTIVE_PLATFORMS`. Progress itself comes from
-RetroAchievements: every NES title carries three picks — easy,
+finds, and clearing it returns you to your own folds, not to the matches. The dashboard and
+its bars stay gated by `ACTIVE_PLATFORMS` (NES) — the library and the achievements tab do not.
+
+The **Achievements tab** is the same shelf one level deeper: the same eras, consoles and worlds
+from the same `libScopes()` call, so a world on a Journey map cannot be missing its picks here.
+Each world folds to its own twenty titles and their three picks, and every title carries the
+three dots of its stars on the card's title line. It has the same fold rules as the Library but
+its own memory (`rgj.achConsole`, `rgj.achWorlds`): reading Genesis in the Library must not
+rearrange this tab. A folded world's cards are built when it opens, not on every render — with
+493 titles on the shelf that is the difference between a redraw and a stutter. "Load from
+RetroAchievements" walks every world of every console (not NES plus a hand-kept list), and the
+status line counts the whole shelf: how many titles carry three picks, how many RA could not
+match, and how many of the 1,479 stars are lit. The Diorama Wing — twenty NES Action cases under
+glass — is folded below the shelf and mounts the first time it is opened.
+
+Progress itself comes from RetroAchievements: every title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
 on each Journey map path point (see [`js/achievements.js`](js/achievements.js)).
 The character sprites beside a path point stay hidden until you earn them: the first star

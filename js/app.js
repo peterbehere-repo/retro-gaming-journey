@@ -451,16 +451,121 @@ function renderLibrary() {
 /* Achievements                                                        */
 /* ------------------------------------------------------------------ */
 
-// Titles grouped by genre for one platform — by default the same 20-per-genre NES library the
-// Journey map draws. Genesis asks for its own worlds through the same shape.
-function achGroups(platform) {
-  const p = platform || "nes";
-  const out = [];
-  for (const genre of GENRES) {
-    const titles = (GAME_LIBRARY[genre] && GAME_LIBRARY[genre][p]) || [];
-    if (titles.length) out.push([genre, titles]);
-  }
-  return out;
+/* ------------------------------------------------------------------ */
+/* Achievements — the Library's own shelf, one level deeper             */
+/* ------------------------------------------------------------------ */
+
+// The Achievements tab is the same shelf as the Library, not a NES-only list: eras, consoles
+// and worlds come from libScopes(), so a world on a Journey map cannot be missing its picks
+// here, and a console that gains a world gains it in both tabs at once.
+//
+// Same fold rules as the Library — one console open, one world per console, everything shut
+// until you open it — but the folds are this tab's own (rgj.achConsole / rgj.achWorlds).
+// Reading Genesis in the Library must not rearrange this tab the next time you arrive.
+
+const ACH_CONSOLE_KEY = "rgj.achConsole";
+const ACH_WORLD_KEY = "rgj.achWorlds";
+function achWorldState() {
+  try { return JSON.parse(localStorage.getItem(ACH_WORLD_KEY) || "{}"); } catch (e) { return {}; }
+}
+
+// One title's three picks, and which of them this account has lit.
+function achPicks(platform, title) {
+  const g = ACH.get(platform, title);
+  if (!g) return { state: "unloaded", picks: [], lit: 0 };
+  if (!g.raId) return { state: "unmatched", picks: [], lit: 0 };
+  if (!g.picks || !g.picks.length)
+    return { state: "empty", picks: [], lit: 0, raId: g.raId, raTitle: g.raTitle };
+  const have = ACH.earnedOf(platform, title);
+  const picks = g.picks.map(p => ({ ...p, earned: !!have[p.id] }));
+  return { state: "ready", picks, lit: picks.filter(p => p.earned).length, raId: g.raId, raTitle: g.raTitle };
+}
+
+// A world's totals. An unloaded title still counts towards the maximum: its three stars exist
+// whether or not this browser has asked RetroAchievements about it yet, so the denominator does
+// not jump around as you load.
+function achWorldStats(genre, platform) {
+  const titles = (GAME_LIBRARY[genre] && GAME_LIBRARY[genre][platform]) || [];
+  const rows = titles.map(t => [t, achPicks(platform, t)]);
+  return {
+    titles, rows,
+    lit: rows.reduce((n, [, r]) => n + r.lit, 0),
+    filled: rows.filter(([, r]) => r.state === "ready").length,
+    unmatched: rows.filter(([, r]) => r.state === "unmatched").length,
+    total: titles.length,
+    max: titles.length * ACH.TIERS.length,
+  };
+}
+
+// The titles inside one world — the same lookup libWorldStats uses, so a card and a Journey
+// map point are always the same game.
+function achTitles(genre, platform) {
+  return (GAME_LIBRARY[genre] && GAME_LIBRARY[genre][platform]) || [];
+}
+
+const starDots = lit => ACH.TIERS.map((_, i) => `<i class="${i < lit ? "on" : ""}"></i>`).join("");
+
+function achCard(platform, title, r) {
+  const diBtn = (platform === "nes" && window.DIORAMA && DIORAMA.has(title))
+    ? `<button type="button" class="ach-di" data-di="${esc(title)}" title="Open the ${esc(title)} diorama">&#9672; diorama</button>`
+    : "";
+  const head = `<div class="gname"><span>${esc(title)}</span>${diBtn}
+      <span class="ach-stars" title="${r.state === "ready" ? `${r.lit} of 3 picks lit` : "no picks loaded"}">` +
+    `${r.state === "ready" ? starDots(r.lit) : ""}</span></div>`;
+  if (r.state === "unloaded") return `<article class="ach-game">${head}
+      <div class="ach-missing">Not loaded. Press “Load from RetroAchievements”.</div></article>`;
+  if (r.state === "unmatched") return `<article class="ach-game">${head}
+      <div class="ach-missing">No match on RetroAchievements for this title.</div></article>`;
+  return `<article class="ach-game">${head}
+      <div class="gra">RA #${r.raId}${r.raTitle && RA.normTitle(r.raTitle) !== RA.normTitle(title) ? ` · ${esc(r.raTitle)}` : ""}</div>
+      <div class="ach-tiers">
+        ${r.picks.length ? r.picks.map(p => `
+          <div class="ach-tier ${p.tier} ${p.earned ? "earned" : ""}">
+            <span class="tag">${p.tier === "intermediate" ? "mid" : p.tier}</span>
+            <div>
+              <div class="atitle">${p.earned ? "★ " : ""}${esc(p.title)}</div>
+              <div class="adesc">${esc(p.desc)}</div>
+              <div class="apoints">${p.points} pts · ratio ${p.ratio}${p.type ? ` · ${esc(p.type)}` : ""}</div>
+            </div>
+          </div>`).join("") : '<div class="ach-missing">RA lists no achievements for this game.</div>'}
+      </div></article>`;
+}
+
+// Cards are built when a world is opened, not up front: 493 titles × three tiers is a lot of
+// markup to throw away every time a status tap re-renders the page, and a shut world shows none
+// of it anyway.
+function fillAchWorld(grid) {
+  if (!grid || grid.dataset.filled === "1") return;
+  const sec = grid.closest(".lib-world");
+  const s = achWorldStats(sec.dataset.world, sec.dataset.plat);
+  grid.innerHTML = s.rows.map(([t, r]) => achCard(sec.dataset.plat, t, r)).join("");
+  grid.dataset.filled = "1";
+  wireAchDioramaButtons(grid);
+}
+
+function wireAchDioramaButtons(host) {
+  host.querySelectorAll(".ach-di").forEach(b => b.addEventListener("click", e => {
+    e.stopPropagation();
+    openDioramaCase(b.dataset.di);
+  }));
+}
+
+// The wing lives folded now that the tab covers five consoles, so a card's diorama button has
+// to be able to open the wing before it can open a case in it.
+function openDioramaCase(title) {
+  if (!window.DIORAMA) return;
+  const wing = $("#ach-wing");
+  if (wing && !wing.open) wing.open = true;
+  mountDioramaWing();
+  DIORAMA.open(DIORAMA.GAMES.indexOf(title));
+}
+
+function mountDioramaWing() {
+  const host = $("#diorama-wing");
+  if (!host || !window.DIORAMA) return false;
+  DIORAMA.mount(host);              // idempotent: builds once, then a no-op
+  DIORAMA.refresh();                // the stars may have moved since it was built
+  return true;
 }
 
 function renderAchievements() {
@@ -468,68 +573,146 @@ function renderAchievements() {
   const host = $("#ach-groups");
   if (!host) return;
   const status = $("#ach-status");
-  const all = achGroups().flatMap(([, t]) => t);
-  const s = ACH.summary("nes", all);
 
-  // Any Action title with a diorama gets a way in from its card as well as the wing.
-  const diBtn = t => (window.DIORAMA && DIORAMA.has(t))
-    ? `<button type="button" class="ach-di" data-di="${esc(t)}" title="Open the ${esc(t)} diorama">&#9672; diorama</button>`
-    : "";
+  const folds = achWorldState();
+  const lastConsole = localStorage.getItem(ACH_CONSOLE_KEY) || null;
+  let allTitles = 0, allFilled = 0, allUnmatched = 0, allLit = 0, allMax = 0;
+  const sections = [];
 
-  host.innerHTML = achGroups().map(([genre, titles]) => `
-    <section class="ach-genre">
-      <h3>${esc(genreLabel(genre))} · ${titles.length} NES titles</h3>
-      <div class="ach-grid">
-        ${titles.map(title => {
-          const g = ACH.get("nes", title);
-          if (!g) return `
-            <div class="ach-game">
-              <div class="gname"><span>${esc(title)}</span>${diBtn(title)}</div>
-              <div class="ach-missing">Not loaded. Press “Load from RetroAchievements”.</div>
-            </div>`;
-          if (!g.raId) return `
-            <div class="ach-game">
-              <div class="gname"><span>${esc(title)}</span>${diBtn(title)}</div>
-              <div class="ach-missing">No match on RetroAchievements for this title.</div>
-            </div>`;
-          const have = g.picks.length ? ACH.earnedOf("nes", title) : {};
-          return `
-            <div class="ach-game">
-              <div class="gname"><span>${esc(title)}</span>${diBtn(title)}</div>
-              <div class="gra">RA #${g.raId}${g.raTitle && RA.normTitle(g.raTitle) !== RA.normTitle(title) ? ` · ${esc(g.raTitle)}` : ""}</div>
-              <div class="ach-tiers">
-                ${g.picks.length ? g.picks.map(p => `
-                  <div class="ach-tier ${p.tier} ${have[p.id] ? "earned" : ""}">
-                    <span class="tag">${p.tier === "intermediate" ? "mid" : p.tier}</span>
-                    <div>
-                      <div class="atitle">${have[p.id] ? "★ " : ""}${esc(p.title)}</div>
-                      <div class="adesc">${esc(p.desc)}</div>
-                      <div class="apoints">${p.points} pts · ratio ${p.ratio}${p.type ? ` · ${esc(p.type)}` : ""}</div>
-                    </div>
-                  </div>`).join("") : '<div class="ach-missing">RA lists no achievements for this game.</div>'}
-              </div>
-            </div>`;
-        }).join("")}
+  for (const era of libScopes()) {
+    const consoles = [];
+    let eraWorlds = 0, eraTitles = 0, eraLit = 0, eraMax = 0;
+
+    for (const c of era.consoles) {
+      // The picker's own console name ("Sega Master System", not "SMS"), so this row and the
+      // Library row above it read the same.
+      const name = c.name;
+      const consoleOpen = c.key === lastConsole;
+      const worlds = [];
+      let cWorlds = 0, cLit = 0, cMax = 0, wi = 0;
+
+      for (const w of c.worlds) {
+        const s = achWorldStats(w.genre, c.key);
+        cWorlds++; cLit += s.lit; cMax += s.max;
+        eraWorlds++; eraTitles += s.total; eraLit += s.lit; eraMax += s.max;
+        allTitles += s.total; allFilled += s.filled; allUnmatched += s.unmatched;
+        allLit += s.lit; allMax += s.max;
+
+        const open = !!folds[`${c.key}|${w.genre}`];
+        const pct = s.max ? Math.round(s.lit / s.max * 100) : 0;
+        const bodyId = `ach-${c.key}-${wi++}`;
+        worlds.push(`<section class="lib-world" data-world="${esc(w.genre)}" data-plat="${esc(c.key)}"
+            data-key="${esc(c.key)}|${esc(w.genre)}" data-open="${open ? 1 : 0}">
+          <div class="lib-world-head">
+            <button type="button" class="lib-world-toggle" aria-expanded="${open}"
+              aria-controls="${esc(bodyId)}" title="Show or hide the ${esc(w.label)} picks">
+              <span class="lib-world-name">${esc(w.label)}</span>
+              <span class="lib-world-meta">${s.lit} of ${s.max} stars · ${s.total} title${s.total === 1 ? "" : "s"}</span>
+              <span class="lib-world-caret" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div class="bar-track lib-world-bar" role="img"
+            aria-label="${pct}% of the ${esc(w.label)} stars on ${esc(name)} lit">
+            <div class="bar-fill" style="width:${pct}%"></div>
+          </div>
+          <div class="ach-grid" id="${esc(bodyId)}"${open ? "" : " hidden"}></div>
+        </section>`);
+      }
+
+      const pct = cMax ? Math.round(cLit / cMax * 100) : 0;
+      consoles.push(`<div class="lib-console" data-platform="${esc(name)}" data-key="${esc(c.key)}"
+          data-open="${consoleOpen ? 1 : 0}">
+        <button type="button" class="lib-console-head" aria-expanded="${consoleOpen}"
+          aria-controls="ach-worlds-${esc(c.key)}">
+          <span class="lib-console-name">${esc(name)}</span>
+          <span class="lib-console-meta">
+            <span class="lib-console-worlds">${cWorlds} world${cWorlds === 1 ? "" : "s"} · </span>` +
+          `<span>${cLit} of ${cMax} stars</span>
+          </span>
+          <span class="lib-console-pct">${pct}%</span>
+          <span class="lib-console-caret" aria-hidden="true"></span>
+        </button>
+        <div class="lib-worlds" id="ach-worlds-${esc(c.key)}"${consoleOpen ? "" : " hidden"}>
+          ${worlds.join("")}
+        </div>
+      </div>`);
+    }
+
+    if (!consoles.length) continue;
+    sections.push(`<section class="lib-era" aria-labelledby="ach-era-${esc(era.id)}">
+      <div class="lib-era-head" id="ach-era-${esc(era.id)}">
+        <span class="lib-era-name">${esc(era.label)}</span>
+        <span class="lib-era-meta">${consoles.length} console${consoles.length === 1 ? "" : "s"} · ` +
+        `${eraWorlds} worlds · ${eraTitles} titles
+          <span class="lib-era-done">· ${eraLit} of ${eraMax} stars</span></span>
       </div>
-    </section>`).join("") || '<p class="ach-missing">No NES titles in scope.</p>';
-
-  host.querySelectorAll(".ach-di").forEach(b => b.addEventListener("click", e => {
-    e.stopPropagation();
-    if (window.DIORAMA) DIORAMA.open(DIORAMA.GAMES.indexOf(b.dataset.di));
-  }));
-
-  // The wing reads the same three picks; remount once, then tell it the stars may have moved.
-  if (window.DIORAMA) {
-    DIORAMA.mount($("#diorama-wing"));
-    DIORAMA.refresh();
+      ${consoles.join("")}
+    </section>`);
   }
 
+  host.innerHTML = sections.join("") ||
+    '<p class="ach-missing">No titles in scope.</p>';
+
+  // A world that was left open gets its cards back immediately, so a re-render never empties
+  // the shelf you are reading.
+  host.querySelectorAll('.lib-world[data-open="1"] .ach-grid').forEach(fillAchWorld);
+
+  host.querySelectorAll(".lib-console-head").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const box = btn.closest(".lib-console");
+      const list = box.querySelector(".lib-worlds");
+      const open = list.hidden;
+      list.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      box.dataset.open = open ? "1" : "0";
+      // Only a console you opened on this tab is remembered; shutting the last one clears it,
+      // so a tab nobody has touched arrives with all five shut.
+      if (open) localStorage.setItem(ACH_CONSOLE_KEY, box.dataset.key);
+      else if (localStorage.getItem(ACH_CONSOLE_KEY) === box.dataset.key)
+        localStorage.removeItem(ACH_CONSOLE_KEY);
+      if (!open) return;
+      host.querySelectorAll(".lib-console").forEach(other => {
+        if (other === box) return;
+        other.dataset.open = "0";
+        const l = other.querySelector(".lib-worlds"); if (l) l.hidden = true;
+        const h = other.querySelector(".lib-console-head"); if (h) h.setAttribute("aria-expanded", "false");
+      });
+    }));
+
+  host.querySelectorAll(".lib-world-toggle").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const sec = btn.closest(".lib-world");
+      const box = btn.closest(".lib-console");
+      const grid = sec.querySelector(".ach-grid");
+      const open = grid.hidden;
+      const state = achWorldState();
+      if (open) box.querySelectorAll(".lib-world").forEach(other => {
+        if (other === sec) return;
+        other.dataset.open = "0";
+        const g = other.querySelector(".ach-grid"); if (g) g.hidden = true;
+        const b = other.querySelector(".lib-world-toggle"); if (b) b.setAttribute("aria-expanded", "false");
+        state[other.dataset.key] = 0;
+      });
+      if (open) fillAchWorld(grid);
+      grid.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      sec.dataset.open = open ? "1" : "0";
+      state[sec.dataset.key] = open ? 1 : 0;
+      localStorage.setItem(ACH_WORLD_KEY, JSON.stringify(state));
+    }));
+
+  wireAchDioramaButtons(host);
+
+  // The wing reads the same three picks; if it has been opened once, tell it the stars moved.
+  const wing = $("#ach-wing");
+  if (wing && wing.open) mountDioramaWing();
+
   if (status) {
-    const parts = [`${s.filled} of ${s.total} games carry three picks`];
-    if (s.unmatched) parts.push(`${s.unmatched} unmatched on RA`);
-    if (!s.filled) parts.push("add your RA account in Sync, then load");
+    const parts = [`${allFilled} of ${allTitles} titles carry three picks`];
+    if (allUnmatched) parts.push(`${allUnmatched} unmatched on RA`);
+    parts.push(`${allLit} of ${allMax} stars lit`);
     status.textContent = parts.join(" · ");
-    status.className = "ach-status" + (s.filled === s.total ? " ok" : "");
+    status.className = "ach-status" + (allFilled === allTitles ? " ok" : "");
   }
   // Tell the Journey map its stars may have changed.
   const f = document.getElementById("journey-frame");
@@ -1797,6 +1980,13 @@ $("#btn-ra-pull").addEventListener("click", async () => {
 /* Achievements tab                                                    */
 /* ------------------------------------------------------------------ */
 
+// The wing is folded now that this tab covers five consoles, so it is built the first time it is
+// opened — a closed details would otherwise carry twenty cases of markup and images for nothing.
+document.addEventListener("DOMContentLoaded", () => {
+  const wing = $("#ach-wing");
+  if (wing) wing.addEventListener("toggle", () => { if (wing.open) mountDioramaWing(); });
+});
+
 function achHint(msg, cls) {
   const el = $("#ach-status");
   if (!el) return;
@@ -1808,51 +1998,39 @@ $("#ach-load").addEventListener("click", async () => {
   if (!RA.configured()) return achHint("Sign in with your RetroAchievements account first — the button in the top right.", "err");
   const btn = $("#ach-load");
   btn.disabled = true;
-  const groups = achGroups();
+  // Every console on the shelf, driven by libScopes() rather than a platform list kept by hand:
+  // adding a console to the Journey picker must not mean remembering to add it here as well.
+  // (Before the Library/achievements rework this only filled NES plus the four map consoles,
+  // which left nothing to show on a console whose worlds had never been asked about.)
+  const scope = libScopes().flatMap(era => era.consoles.flatMap(c =>
+    c.worlds.map(w => ({ key: c.key, label: w.label, genre: w.genre }))));
   try {
-    for (const [genre, titles] of groups) {
-      achHint(`Fetching ${genre}…`);
-      await ACH.ensure("nes", titles, {
-        onProgress: (done, total) => total && achHint(`${genre}: ${done}/${total}…`)
+    for (const w of scope) {
+      const name = (PLATFORMS[w.key] && PLATFORMS[w.key].short) || w.key;
+      const titles = achTitles(w.genre, w.key);
+      achHint(`Fetching ${name} ${w.label}…`);
+      await ACH.ensure(w.key, titles, {
+        onProgress: (done, total) => total && achHint(`${name} ${w.label}: ${done}/${total}…`)
       });
       renderAchievements();
     }
     // Only games the player has actually touched can have earned picks; skip the rest.
-    const played = [];
-    for (const [genre, titles] of groups)
-      for (const t of titles) {
-        const id = gameId(genre, "nes", t);
-        if (state.unlocks[id] && state.unlocks[id].count > 0) played.push(t);
-      }
+    const played = TRACKED_GAMES.filter(g => ((state.unlocks || {})[g.id] || {}).count > 0);
     if (played.length) {
       achHint(`Reading your earned achievements (${played.length} played title${played.length === 1 ? "" : "s"})…`);
-      for (const t of played) { try { await ACH.ensureEarned("nes", t); } catch (e) { /* leave unmarked */ } }
+      for (const g of played) {
+        try { await ACH.ensureEarned(g.platform, g.title); } catch (e) { /* leave unmarked */ }
+      }
     }
-    // The Journey worlds for consoles that are not on the dashboard read the same catalogue
-    // and the same earned store, so this button has to fill them too — otherwise those maps
-    // open with every point still at zero. Driven by MAP_PLATFORMS so adding a console to the
-    // picker does not also mean remembering to add it here.
     const filled = [];
-    for (const platform of MAP_PLATFORMS) {
-      const name = PLATFORMS[platform].short;
-      const groups2 = achGroups(platform);
-      for (const [genre, titles] of groups2) {
-        achHint(`Fetching ${name} ${genre}…`);
-        await ACH.ensure(platform, titles, {
-          onProgress: (done, total) => total && achHint(`${name} ${genre}: ${done}/${total}…`)
-        });
-      }
-      const played2 = TRACKED_GAMES
-        .filter(g => g.platform === platform && ((state.unlocks || {})[g.id] || {}).count > 0);
-      if (played2.length) {
-        achHint(`Reading earned ${name} achievements (${played2.length})…`);
-        for (const g of played2) { try { await ACH.ensureEarned(platform, g.title); } catch (e) { /* leave unmarked */ } }
-      }
-      filled.push(`${ACH.summary(platform, groups2.flatMap(([, t]) => t)).filled} ${name}`);
+    for (const era of libScopes()) for (const c of era.consoles) {
+      const titles = c.worlds.flatMap(w => achTitles(w.genre, c.key));
+      const s = ACH.summary(c.key, titles);
+      filled.push(`${s.filled} ${(PLATFORMS[c.key] && PLATFORMS[c.key].short) || c.key}`);
     }
     renderAchievements();
-    logSync(`Achievements loaded: ${ACH.summary("nes", achGroups().flatMap(([, t]) => t)).filled} NES titles ` +
-      `and ${filled.join(", ")} titles now carry three picks.`, "ok");
+    logSync(`Achievements loaded: ${filled.join(" · ")} titles now carry three picks ` +
+      `(of ${TRACKED_GAMES.length} in scope).`, "ok");
   } catch (err) {
     achHint(`Load failed: ${err.message}`, "err");
   } finally {

@@ -1,7 +1,9 @@
 # Three achievements per game
 
-Every NES title in the library carries exactly three RetroAchievements picks, and those
-same three are the stars on the matching Journey map path point. There is one source of
+Every title in the library — all 493 across the five consoles the Journey tab draws — carries
+exactly three RetroAchievements picks, and those same three are the stars on the matching
+Journey map path point. The Achievements tab lists them the way the Library lists the shelf:
+eras, consoles, worlds, each folded until opened. There is one source of
 truth: [`js/achievements.js`](../js/achievements.js).
 
 ## Why RA rather than hand-written goals

@@ -531,8 +531,21 @@ body.journey-view main.wide { padding: .5rem .7rem .6rem; }
   margin-bottom: .6rem; border-bottom: 1px solid var(--border); padding-bottom: .35rem;
 }
 .ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: .8rem; }
+/* A shut world owns an empty grid (its cards are built when it opens), so [hidden] has to win
+   against the display:grid above. */
+.ach-grid[hidden] { display: none; }
 .ach-game { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem; }
-.ach-game .gname { font-size: .84rem; font-weight: 700; margin-bottom: .1rem; }
+.ach-game .gname {
+  display: flex; align-items: center; gap: .5rem;
+  font-size: .84rem; font-weight: 700; margin-bottom: .1rem;
+}
+/* Three dots, one per pick: how much of a title you have done, readable without opening it. */
+.ach-stars { margin-left: auto; display: inline-flex; gap: 3px; flex: 0 0 auto; }
+.ach-stars i {
+  width: 7px; height: 7px; border-radius: 50%; background: transparent;
+  border: 1px solid var(--border); display: block;
+}
+.ach-stars i.on { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 6px rgba(84,242,184,.45); }
 .ach-game .gra { font-size: .66rem; color: var(--muted); margin-bottom: .55rem; }
 .ach-tiers { display: grid; gap: .45rem; }
 .ach-tier { display: grid; grid-template-columns: 4.6rem 1fr; gap: .55rem; align-items: start; }

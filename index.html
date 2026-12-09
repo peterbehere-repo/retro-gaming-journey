@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Retro Gaming Journey</title>
   <meta name="description" content="Offline-first retro emulation progress dashboard. Sync your handheld achievements on demand." />
-  <link rel="stylesheet" href="css/styles.css?v=iter45" />
+  <link rel="stylesheet" href="css/styles.css?v=iter46" />
   <link rel="stylesheet" href="css/dioramas.css?v=iter32" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>" />
 </head>
@@ -159,12 +159,6 @@
     <!-- ACHIEVEMENTS -->
     <section id="panel-achievements" class="panel">
       <h2>Achievements</h2>
-      <p class="sync-note">
-        Three RetroAchievements picks per title — <strong>easy</strong>, <strong>intermediate</strong>
-        and <strong>advanced</strong> — chosen by RA's own retro ratio (<em>TrueRatio</em>: points
-        weighted by how rare the achievement is). The same three are the stars on each Journey map
-        path point, so lighting a star here lights it there.
-      </p>
 
       <div class="ach-bar">
         <button id="ach-load" class="btn btn-small">Load from RetroAchievements</button>
@@ -172,16 +166,18 @@
         <span id="ach-status" class="ach-status">No achievements loaded yet.</span>
       </div>
 
-      <!-- The Diorama Wing is built by js/dioramas.js: twenty cases, one per Action title. -->
-      <div id="diorama-wing"></div>
+      <!-- The Library's own shelf, one level deeper: eras → consoles → worlds, each world's
+           twenty titles and their three picks. Built by renderAchievements() in js/app.js. -->
+      <div id="ach-groups"></div>
 
-      <details class="ach-more" id="ach-more">
+      <!-- The Diorama Wing (js/dioramas.js): twenty NES Action cases under glass. Mounted the
+           first time the section is opened, so a folded wing costs nothing to carry. -->
+      <details class="ach-more" id="ach-wing">
         <summary class="ach-more-head">
-          <span>Every game's three picks</span>
-          <span class="ach-more-hint">the full written list — all 20 Action titles</span>
+          <span>The Diorama Wing</span>
+          <span class="ach-more-hint">twenty NES Action worlds under glass</span>
         </summary>
-        <div class="ach-summary" id="ach-summary"></div>
-        <div id="ach-groups"></div>
+        <div id="diorama-wing"></div>
       </details>
     </section>
 
@@ -478,7 +474,7 @@
   <script src="js/dioramas.js?v=iter31"></script>
   <script src="js/identity.js?v=4"></script>
   <script src="js/map-versions.js"></script>
-  <script src="js/app.js?v=iter66"></script>
+  <script src="js/app.js?v=iter67"></script>
   <script src="js/sdcard.js?v=4"></script>
   <script src="js/httpsync.js?v=6"></script>
   <script src="js/savesync.js?v=9"></script>
