@@ -15,7 +15,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHEETS = "/rool-drive/Retro Journey/Dioramas/sheets"
 GROUPS = os.path.join(ROOT, "tools", "sheets.json")
 
+ARCHIVE = ("sources are archived on the diorama-sources branch:\n"
+           "  git fetch origin diorama-sources\n"
+           "  git worktree add /tmp/diorama-src origin/diorama-sources\n"
+           "then point SHEETS at /tmp/diorama-src/sheets, or copy that tree back.")
+
+
 def main():
+    if not os.path.isdir(SHEETS):
+        print(f"{SHEETS} is not here — {ARCHIVE}")
+        sys.exit(1)
     only = None
     if "--only" in sys.argv:
         only = int(sys.argv[sys.argv.index("--only") + 1])

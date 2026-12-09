@@ -190,7 +190,16 @@ def sources():
     return found
 
 
+ARCHIVE = ("source art is archived on the diorama-sources branch:\n"
+           "  git fetch origin diorama-sources\n"
+           "  git worktree add /tmp/diorama-src origin/diorama-sources\n"
+           "then copy it back to {src} to bake.")
+
+
 def main():
+    if not os.path.isdir(SRC):
+        print(f"{SRC} is not here — " + ARCHIVE.format(src=SRC))
+        sys.exit(1)
     only = sys.argv[1:] or None
     manifest = {}
     for platform, items in sources().items():
