@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Slice a 2x2 diorama sheet into four named source images.
 
-Generating four dioramas in one image costs a quarter of generating them one at
+Generating four dioramas in one image costs a cut of generating them one at
 a time, so the remaining art is produced as 2x2 sheets: four separate isometric
 blocks on a single flat checkerboard, one per quadrant.
 
@@ -73,18 +73,36 @@ def checker_frame(size, tones, square=64):
 
 def main():
     sheet, platform, names = sys.argv[1], sys.argv[2], sys.argv[3:]
-    if len(names) != 4:
-        sys.exit("need exactly four game names, in reading order")
+    # A grid wider than 2x2 is allowed: `--grid 3x3` reads nine names in reading order.
+    cols = rows = 2
+    if names and names[0] == "--grid":
+        cols, rows = (int(x) for x in names[1].lower().split("x"))
+        names = names[2:]
+    # A tail group is short: the last sheet of the shelf holds seven, drawn on a 3x3 sheet with
+    # two cells left empty. Names are read in reading order and the spare cells are ignored.
+    if not 1 <= len(names) <= cols * rows:
+        sys.exit(f"need at most {cols * rows} game names, in reading order")
     im = Image.open(sheet).convert("RGB")
     W, H = im.size
-    cw, ch = W // 2, H // 2
+    cw, ch = W // cols, H // rows
+    ORDER = [(f"r{r+1}c{c+1}", c, r) for r in range(rows) for c in range(cols)]
     tones = sheet_tones(im)
-    outdir = os.path.join(SRC, platform)
-    os.makedirs(outdir, exist_ok=True)
+    os.makedirs(os.path.join(SRC, platform), exist_ok=True)
     report = []
+    # A tighter grid leaves less gutter between cells, so the margin has to shrink with it: at 40px
+    # on a 3x3 sheet the crop reaches into the neighbouring block and the baker keeps the fragment
+    # as a stray shard at the top of the card.
+    margin = min(MARGIN, max(6, cw // 24))
     for (label, cx, cy), name in zip(ORDER, names):
-        x0, y0 = max(0, cx * cw - MARGIN), max(0, cy * ch - MARGIN)
-        x1, y1 = min(W, (cx + 1) * cw + MARGIN), min(H, (cy + 1) * ch + MARGIN)
+        # A sheet can straddle consoles (the tail of one world and the head of another), so a name
+        # may carry its own console: "genesis::Sonic the Hedgehog 2".
+        cellplat = platform
+        if "::" in name:
+            cellplat, name = name.split("::", 1)
+        outdir = os.path.join(SRC, cellplat)
+        os.makedirs(outdir, exist_ok=True)
+        x0, y0 = max(0, cx * cw - margin), max(0, cy * ch - margin)
+        x1, y1 = min(W, (cx + 1) * cw + margin), min(H, (cy + 1) * ch + margin)
         cell = im.crop((x0, y0, x1, y1))
         score = border_is_checker(cell, tones)
         if score < 0.92:                        # art reaches the edge: reframe

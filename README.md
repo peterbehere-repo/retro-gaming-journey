@@ -120,24 +120,24 @@ exists — that manifest, not a hand-kept list, is what decides whether a card g
 Bake from source art with `python3 tools/build-diorama-cards.py <platform>`; sources live in
 `/rool-drive/Retro Journey/Dioramas/<platform>/<Title> Diorama.png`.
 
-**Four to a sheet.** A bespoke generation costs the same whether it draws one diorama or four, so
-the NES floor was filled four at a time: one 2x2 image with the four blocks on a single checker
-field, quartered by `tools/slice-diorama-sheet.py` into ordinary sources, then baked as usual.
-That is 15 credits a case instead of 60. The slicer crops each quadrant with a margin of the
-sheet's own gutter and pads a quadrant whose art reaches its edge with a synthetic checkerboard
-built from the sheet's own two tones, because the baker reads the background tones off the image
-border and flood-fills from it.
+**Nine to a sheet.** A bespoke generation costs the same whether it draws one diorama or nine, so
+the floor is filled nine at a time: one 3x3 image with the nine blocks on a single flat background, cut
+into ordinary sources by `tools/slice-diorama-sheet.py`, then baked as usual. That is
+about 6 credits a case. `tools/sheets.json` lists every group of nine in reading order (a group may
+straddle two consoles), `tools/bake-sheets.py` slices what is present and bakes each console once,
+and sources land in `/rool-drive/Retro Journey/Dioramas/sheets/grp<NN>.png`.
 
-Where the coverage stands: **NES 100 of 100 slots** (90 distinct games; Sweet Home is in both RPG
-and Point & Click and hangs a case in each room), SMS 20 of 100, Genesis / TurboGrafx-16 / SNES 0.
-426 slots to go, which is 107 sheets.
+Two things learned from the first two hundred cases. A 3x3 sheet needs a much tighter crop margin
+than a 2x2 one — at 40px the slice reaches into the neighbouring block and the baker keeps the
+fragment as a stray shard at the top of the card, so the margin now scales with the cell size. And
+the newer sheets are drawn on one flat navy colour rather than a checkerboard: the model used to
+sometimes paint a second checkerboard *inside* the frame as a backdrop, which the baker can only
+tell from artwork by colour, leaving a texture panel behind the scene on about a fifth of the NES
+cases. Asking for a plain solid background removes that at the source.
 
-One artefact to know about: a sheet occasionally comes back with a *second* checkerboard drawn
-inside the frame — the model painting a backdrop panel behind the room. The baker removes the
-sheet's own checker and can only tell a backdrop from artwork by colour, so on about a fifth of
-the NES cases that panel is still there and reads as texture behind the scene. Asking for a plain
-solid background colour instead of a checkerboard removes it at the source, and is what the
-remaining consoles should use.
+Where the coverage stands: **NES 100 of 100 slots**, **Sega Master System 100 of 100**, **Genesis
+72 of 100** (64 distinct games so far), TurboGrafx-16 and SNES still empty — 221 slots to go, which
+is 25 sheets.
 
 Progress itself comes from RetroAchievements: every title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
