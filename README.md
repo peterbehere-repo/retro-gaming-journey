@@ -118,15 +118,24 @@ waiting, so a new world on the shelf never shows a hole. Clicking a case's ◈ c
 opens the wing and that case's stage. Art is filed by console under `img/dioramas/<platform>/`
 as `<slug>-420.webp` and `<slug>-900.webp`, and `img/dioramas/manifest.json` lists what actually
 exists — that manifest, not a hand-kept list, is what decides whether a card grows a chip.
-Bake from source art with `python3 tools/build-diorama-cards.py <platform>`; sources live in
-`/rool-drive/Retro Journey/Dioramas/<platform>/<Title> Diorama.png`.
+Bake from source art with `python3 tools/build-diorama-cards.py <platform>`. The sources are
+**archived on the `diorama-sources` branch**, not on this one: 503 images, 228 MB, which did not
+belong on the machine's 10 GB disk once every case was built. The site needs none of them —
+every case it shows is already baked into `img/dioramas`. To bake again, put them back first:
+
+```bash
+git fetch origin diorama-sources
+git worktree add /tmp/diorama-src origin/diorama-sources
+# then either point SRC at /tmp/diorama-src, or copy it back to
+# /rool-drive/Retro Journey/Dioramas/ and run tools/bake-sheets.py as before
+```
 
 **Nine to a sheet.** A bespoke generation costs the same whether it draws one diorama or nine, so
 the floor is filled nine at a time: one 3x3 image with the nine blocks on a single flat background, cut
 into ordinary sources by `tools/slice-diorama-sheet.py`, then baked as usual. That is
 about 6 credits a case. `tools/sheets.json` lists every group of nine in reading order (a group may
 straddle two consoles), `tools/bake-sheets.py` slices what is present and bakes each console once,
-and sources land in `/rool-drive/Retro Journey/Dioramas/sheets/grp<NN>.png`.
+and a new sheet is saved as `sheets/grp<NN>.png` in that same archive.
 
 Two things learned from the first two hundred cases. A 3x3 sheet needs a much tighter crop margin
 than a 2x2 one — at 40px the slice reaches into the neighbouring block and the baker keeps the
@@ -136,9 +145,9 @@ sometimes paint a second checkerboard *inside* the frame as a backdrop, which th
 tell from artwork by colour, leaving a texture panel behind the scene on about a fifth of the NES
 cases. Asking for a plain solid background removes that at the source.
 
-Where the coverage stands: **NES 100 of 100 slots**, **Sega Master System 100 of 100**, **Genesis
-72 of 100** (64 distinct games so far), TurboGrafx-16 and SNES still empty — 221 slots to go, which
-is 25 sheets.
+Where the coverage stands: **all 493 slots built** — NES, Master System, Genesis and
+TurboGrafx-16 at 100 of 100, SNES at 93 of 93 — from 38 sheets. A game that sits in two worlds hangs
+a case in both, so the wing's 493 cases are 493 slots rather than 493 distinct games.
 
 Progress itself comes from RetroAchievements: every title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
