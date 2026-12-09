@@ -266,17 +266,14 @@ function renderLibrary() {
   const q = searchQuery.trim().toLowerCase();
   $("#search").placeholder = "Search every Journey title...";
 
-  // A status tap re-renders the library, so remember which consoles were open before the
-  // rebuild — otherwise every tap would fold the page back up under the reader.
-  const wasOpen = new Set([...host.querySelectorAll('.lib-console[data-open="1"]')]
-    .map(el => el.dataset.platform));
-  const fallback = wasOpen.size ? null : (localStorage.getItem(WORLD_OPEN_KEY) || currentJourneyMap().platform);
-
-  // Worlds fold shut, and a status tap re-renders the library, so read what is open on screen
-  // before the rebuild replaces it — otherwise every tap would pop a drawer back open.
+  // Folds come from storage only — never from the DOM. A search forces consoles and worlds
+  // open, and harvesting that would leave the matches expanded when the box is cleared again.
+  // Storage is written by the toggles themselves, so it is also what survives a status tap.
+  // The picker's own console (WORLD_OPEN_KEY) is deliberately not consulted: it defaults to
+  // NES, and reading it made the library arrive with NES flung open every time — a fold nobody
+  // made on this tab. With neither key set, the library is collapsed: consoles and genres.
+  const lastConsole = localStorage.getItem(LIB_CONSOLE_KEY) || null;
   const worldState = libWorldState();
-  for (const el of host.querySelectorAll(".lib-world[data-key]"))
-    worldState[el.dataset.key] = el.dataset.open === "1" ? 1 : 0;
 
   let allTitles = 0, allDone = 0, allWorlds = 0, shownTitles = 0;
   const sections = [];
@@ -287,7 +284,7 @@ function renderLibrary() {
 
     for (const c of era.consoles) {
       // Open on a search (you are looking at what is inside) or the console you were last in.
-      const consoleOpen = q ? true : (fallback ? c.name === fallback : wasOpen.has(c.name));
+      const consoleOpen = q ? true : c.name === lastConsole;
       const entries = [];
       let cWorlds = 0, cTitles = 0, cDone = 0, wi = 0;
 
@@ -390,6 +387,11 @@ function renderLibrary() {
       list.hidden = !open;
       btn.setAttribute("aria-expanded", String(open));
       box.dataset.open = open ? "1" : "0";
+      // Remember only a console you opened on this tab; shutting the last one clears the
+      // memory, so a library nobody has touched really is all shut.
+      if (open) localStorage.setItem(LIB_CONSOLE_KEY, box.dataset.platform);
+      else if (localStorage.getItem(LIB_CONSOLE_KEY) === box.dataset.platform)
+        localStorage.removeItem(LIB_CONSOLE_KEY);
       if (!open) return;
       // No genre opens with the console: a console's five rows are the point, and you tap the
       // one you came for. (A genre you left open last time is already open, from the stored fold.)
@@ -1061,6 +1063,10 @@ const WORLD_OPEN_KEY = "rgj.worldOpen";
 // everything absent is shut, so the library always arrives as collapsed genres — progress does
 // not fling a drawer open at you, and what you opened last time is where you resume.
 const LIB_WORLD_KEY = "rgj.libWorlds";
+
+// Which console is open in the library. Set only when a console row is clicked on this tab, and
+// cleared when the last one is shut; absent means every console (and so every genre) is collapsed.
+const LIB_CONSOLE_KEY = "rgj.libConsole";
 function libWorldState() {
   try {
     const raw = JSON.parse(localStorage.getItem(LIB_WORLD_KEY) || "{}");
