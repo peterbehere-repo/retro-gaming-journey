@@ -1,6 +1,6 @@
 /* Retro Gaming Journey — the Diorama Wing (Achievements tab).
-   Twenty dioramas, one per NES Action title, presented as objects under glass on a
-   lit showroom floor. Every case is a real <button>: click opens the stage, arrow keys
+   One diorama per game, console by console, presented as objects under glass on a
+   lit showroom floor: a rail of consoles and a room per world of the console on show. Every case is a real <button>: click opens the stage, arrow keys
    walk the shelf, Escape closes. Depth is decoration only — nothing here is required
    to read the page. */
 
@@ -554,7 +554,8 @@
 }
 
 /* ── the written list folds away under the wing ───────────────────────── */
-.ach-more { margin-top: .4rem; }
+/* Opening the wing should not park its first line under the sticky tab bar. */
+.ach-more { margin-top: .4rem; scroll-margin-top: 7.5rem; }
 .ach-more-head {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .7rem;
   list-style: none; cursor: pointer; padding: .6rem .2rem;
