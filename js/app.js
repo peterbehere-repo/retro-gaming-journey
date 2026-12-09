@@ -506,8 +506,10 @@ function achTitles(genre, platform) {
 const starDots = lit => ACH.TIERS.map((_, i) => `<i class="${i < lit ? "on" : ""}"></i>`).join("");
 
 function achCard(platform, title, r) {
-  const diBtn = (platform === "nes" && window.DIORAMA && DIORAMA.has(title))
-    ? `<button type="button" class="ach-di" data-di="${esc(title)}" title="Open the ${esc(title)} diorama">&#9672; diorama</button>`
+  // A case exists on the wing for this game on this console, or there is no chip to press.
+  const diBtn = (window.DIORAMA && DIORAMA.has && DIORAMA.has(platform, title))
+    ? `<button type="button" class="ach-di" data-di="${esc(title)}" data-plat="${esc(platform)}"
+         title="Open the ${esc(title)} diorama">&#9672; diorama</button>`
     : "";
   const head = `<div class="gname"><span>${esc(title)}</span>${diBtn}
       <span class="ach-stars" title="${r.state === "ready" ? `${r.lit} of 3 picks lit` : "no picks loaded"}">` +
@@ -546,18 +548,20 @@ function fillAchWorld(grid) {
 function wireAchDioramaButtons(host) {
   host.querySelectorAll(".ach-di").forEach(b => b.addEventListener("click", e => {
     e.stopPropagation();
-    openDioramaCase(b.dataset.di);
+    openDioramaCase(b.dataset.plat, b.dataset.di);
   }));
 }
 
 // The wing lives folded now that the tab covers five consoles, so a card's diorama button has
 // to be able to open the wing before it can open a case in it.
-function openDioramaCase(title) {
+function openDioramaCase(platform, title) {
   if (!window.DIORAMA) return;
   const wing = $("#ach-wing");
   if (wing && !wing.open) wing.open = true;
   mountDioramaWing();
-  DIORAMA.open(DIORAMA.GAMES.indexOf(title));
+  // The wing may still be waiting on its manifest; its mount resolves that before any case
+  // can be opened, and openByTitle reports whether the case was found.
+  DIORAMA.openByTitle(platform, title);
 }
 
 function mountDioramaWing() {

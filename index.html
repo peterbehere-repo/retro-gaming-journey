@@ -6,7 +6,7 @@
   <title>Retro Gaming Journey</title>
   <meta name="description" content="Offline-first retro emulation progress dashboard. Sync your handheld achievements on demand." />
   <link rel="stylesheet" href="css/styles.css?v=iter46" />
-  <link rel="stylesheet" href="css/dioramas.css?v=iter32" />
+  <link rel="stylesheet" href="css/dioramas.css?v=iter47" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>" />
 </head>
 <body>
@@ -170,12 +170,13 @@
            twenty titles and their three picks. Built by renderAchievements() in js/app.js. -->
       <div id="ach-groups"></div>
 
-      <!-- The Diorama Wing (js/dioramas.js): twenty NES Action cases under glass. Mounted the
-           first time the section is opened, so a folded wing costs nothing to carry. -->
+      <!-- The Diorama Wing (js/dioramas.js): a case per game, console by console, built from the
+           same library as the Journey and Library tabs. Mounted the first time the section is
+           opened, so a folded wing costs nothing to carry. -->
       <details class="ach-more" id="ach-wing">
         <summary class="ach-more-head">
           <span>The Diorama Wing</span>
-          <span class="ach-more-hint">twenty NES Action worlds under glass</span>
+          <span class="ach-more-hint">every game under glass, console by console</span>
         </summary>
         <div id="diorama-wing"></div>
       </details>
@@ -471,10 +472,10 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/retroachievements.js?v=4"></script>
   <script src="js/achievements.js?v=4"></script>
-  <script src="js/dioramas.js?v=iter31"></script>
+  <script src="js/dioramas.js?v=iter47"></script>
   <script src="js/identity.js?v=4"></script>
   <script src="js/map-versions.js"></script>
-  <script src="js/app.js?v=iter67"></script>
+  <script src="js/app.js?v=iter68"></script>
   <script src="js/sdcard.js?v=4"></script>
   <script src="js/httpsync.js?v=6"></script>
   <script src="js/savesync.js?v=9"></script>

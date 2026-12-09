@@ -134,6 +134,45 @@
   pointer-events: none;
 }
 
+/* ── the console rail and the rooms ──────────────────────────────────── */
+/* The wing is a shelf, not a single wall: a rail of consoles, and under it one room per world
+   of the console on show. A room with no art yet still has its heading and says how many titles
+   are waiting — the wing is honest about what is built. */
+.dw-plats {
+  display: flex; flex-wrap: wrap; gap: .4rem;
+  padding: .2rem clamp(14px, 2vw, 26px) .1rem;
+  position: relative; z-index: 1;
+}
+.dw-plats .dw-chip { display: inline-flex; align-items: baseline; gap: .4rem; }
+.dw-plats .dw-chip b { font-weight: 700; letter-spacing: 0; color: #dfe5ff; }
+.dw-plats .dw-chip b span { font-weight: 400; opacity: .55; }
+
+.dw-room { position: relative; }
+.dw-room + .dw-room { margin-top: .2rem; }
+.dw-room[hidden] { display: none; }
+.dw-room-head {
+  display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap;
+  margin: 0; padding: .9rem clamp(14px, 2vw, 26px) .1rem;
+}
+.dw-room-name {
+  font-size: .66rem; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--accent); font-weight: 700;
+}
+.dw-room-count {
+  font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+  margin-left: auto;
+}
+.dw-room-note {
+  margin: 0; padding: .1rem clamp(14px, 2vw, 26px) 1.1rem;
+  font-size: .7rem; color: var(--subtle, #7c8aa8); line-height: 1.5;
+  border-bottom: 1px dashed rgba(150,170,230,.14);
+}
+.dw-room.empty .dw-room-name { color: var(--muted); }
+.dw-wallnote {
+  margin: .35rem 0 0; font-size: .66rem; letter-spacing: .04em; color: #8f9bbb;
+}
+.dw-wallnote b { color: var(--gold); }
+
 /* ── one case ─────────────────────────────────────────────────────────── */
 .dw-case {
   min-width: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit;

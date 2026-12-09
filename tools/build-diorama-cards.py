@@ -1,9 +1,18 @@
 #!/usr/bin/env python3
-"""Bake the NES dioramas into square 'glass case' cards for the Achievements tab.
+"""Bake the dioramas into square 'glass case' cards, one folder per console.
 
-The source art (rool-drive/Dioramas) is isometric pixel work generated on a dark
-grey/navy checkerboard (or, for a few, a painted backdrop). The checker is baked
-into the pixels, not an alpha channel, so this script:
+The Achievements tab's Diorama Wing used to be twenty NES Action cases. It now
+covers every world of every console on the shelf, so the art is filed by console:
+
+    /rool-drive/Retro Journey/Dioramas/<platform>/<Game> Diorama.png
+    /rool-drive/Retro Journey/Dioramas/<Game> Diorama.png      (legacy, = NES)
+
+`<platform>` is one of nes, sms, genesis, tg16, snes. The legacy flat files are
+still read as NES art, so nothing had to move.
+
+The source art is isometric pixel work generated on a dark grey/navy checkerboard
+(a few have a painted backdrop). The checker is baked into the pixels, not an
+alpha channel, so this script:
 
   1. reads the board's two tones off the border,
   2. flood-fills from the edge through anything within tolerance of either tone
@@ -12,50 +21,20 @@ into the pixels, not an alpha channel, so this script:
   4. fades the outer edge of the card back to its own colour, so any leftover
      checker or a hard rectangle edge disappears instead of framing the art.
 
-Output: img/dioramas/<slug>-420.webp (rail) and -900.webp (stage).
-Re-runnable. Sources are never modified.
+Output: img/dioramas/<platform>/<slug>-420.webp (case) and -900.webp (stage),
+plus img/dioramas/manifest.json — the list of what actually exists, which is what
+the wing reads to decide which cases it can hang. Re-runnable; sources are never
+modified. An "Alt" variant is only used when there is no plain one.
 """
 from PIL import Image, ImageFilter, ImageDraw
-import numpy as np, os
+import numpy as np, os, json, re, sys
 from collections import deque
 
-SRC = "/rool-drive/Dioramas"
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "img", "dioramas")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = "/rool-drive/Retro Journey/Dioramas"
+OUT = os.path.join(ROOT, "img", "dioramas")
 BG = (11, 14, 23)
-
-MAP = {
-    "Contra": "Contra Diorama.png",
-    "Super Mario Bros. 3": "SMB3 Diorama.png",
-    "Mega Man 2": "Mega Man 2 Diorama.png",
-    "Ninja Gaiden": "Ninja Gaiden Diorama.png",
-    "Castlevania III": "Castlevania III Diorama.png",
-    "Double Dragon II": "Double Dragon II Diorama.png",
-    "Bionic Commando": "Bionic Commando Diorama.png",
-    "Duck Tales": "DuckTales Diorama.png",
-    "Blaster Master": "Blaster Master Diorama.png",
-    "River City Ransom": "River City Ransom Diorama.png",
-    "Life Force": "Life Force Diorama.png",
-    "Gradius": "Gradius Diorama.png",
-    "Jackal": "Jackal Diorama.png",
-    "Skate or Die!": "Skate or Die! Diorama.png",
-    "Punch-Out!!": "Punch-Out!! Diorama.png",
-    "Bubble Bobble": "Bubble Bobble Diorama.png",
-    "Rygar": "Rygar Diorama.png",
-    "Ikari Warriors": "Ikari Warriors Diorama.png",
-    "Strider": "Strider Diorama.png",
-    "Section Z": "Section Z Diorama.png",
-}
-
-
-def slug(title):
-    s = title.lower().replace("!!", "").replace("!", "").replace(".", "")
-    out = []
-    for ch in s:
-        if ch.isalnum():
-            out.append(ch)
-        elif out and out[-1] != "-":
-            out.append("-")
-    return "".join(out).strip("-")
+PLATFORMS = ["nes", "sms", "genesis", "tg16", "snes"]
 
 
 def key_out(path, tol=32):
@@ -133,14 +112,116 @@ def card(art, size, inset=0.045):
     return Image.composite(bg, Image.new("RGB", (size, size), BG), edge)
 
 
+def js_slug(title):
+    """The web page's own slug (js/dioramas.js), so a file name can never disagree with it."""
+    s = str(title).lower().replace("!!", "")
+    s = re.sub(r"[!.]", "", s)
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def norm(st):
+    return re.sub(r"[^a-z0-9]", "", str(st).lower())
+
+
+# Legacy file names that do not spell their library title. Nothing else needs one: a file is
+# matched to its title by comparing letters and digits only, so punctuation and case are free.
+ALIAS = {
+    "smb3": "Super Mario Bros. 3",
+    "smb": "Super Mario Bros.",
+    "zelda2": "Zelda II: The Adventure of Link",
+}
+
+
+def library_titles():
+    """Every title on the shelf, read from the page's own data rather than a copy."""
+    src = open(os.path.join(ROOT, "js", "data.js")).read()
+    i = src.index("const GAME_LIBRARY = ")
+    j = src.index("\n};", i)
+    lib = json.loads(src[i + len("const GAME_LIBRARY = "):j + 2])
+    out = set()
+    for genres in lib.values():
+        for titles in genres.values():
+            out.update(titles or [])
+    return out
+
+
+def title_of(path):
+    """'DuckTales Diorama.png' -> 'Duck Tales'; None if it names no game on the shelf."""
+    stem = os.path.splitext(os.path.basename(path))[0]
+    for junk in (" Diorama", " diorama", " Alt", " alt"):
+        stem = stem.replace(junk, "")
+    by_norm = {norm(t): t for t in library_titles()}
+    return by_norm.get(norm(stem)) or ALIAS.get(norm(stem))
+
+
+def slugify(path_or_title):
+    """Slug for a source path (via its library title) or for a title already resolved."""
+    title = title_of(path_or_title) if os.path.sep in str(path_or_title) else path_or_title
+    return js_slug(title) if title else None
+
+
+def sources():
+    """{platform: {slug: path}} — platform folders first, legacy flat files as NES."""
+    found = {p: {} for p in PLATFORMS}
+    def add(platform, path):
+        s = slugify(path)
+        if not s:
+            print(f"  ?? {os.path.basename(path)}: no title on the shelf matches it — skipped")
+            return
+        found[platform].setdefault(s, path)
+
+    for p in PLATFORMS:
+        d = os.path.join(SRC, p)
+        if not os.path.isdir(d):
+            continue
+        for fn in sorted(os.listdir(d)):
+            if fn.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+                add(p, os.path.join(d, fn))
+    for fn in sorted(os.listdir(SRC)):
+        path = os.path.join(SRC, fn)
+        if os.path.isfile(path) and os.path.splitext(fn)[1].lower() in (".png", ".jpg", ".jpeg", ".webp"):
+            add("nes", path)
+    # A plain diorama beats an "Alt" one, whatever order the folder listed them in.
+    for p, items in found.items():
+        for s in list(items):
+            if s.endswith("-alt"):
+                items.setdefault(s[:-4], items[s])
+                del items[s]
+    return found
+
+
 def main():
-    os.makedirs(OUT, exist_ok=True)
-    for title, fn in MAP.items():
-        art = key_out(os.path.join(SRC, fn))
-        s = slug(title)
-        for px, q in ((420, 80), (900, 84)):
-            card(art, px).save(os.path.join(OUT, f"{s}-{px}.webp"), "WEBP", quality=q, method=6)
-        print(f"{s:22s} {art.size}")
+    only = sys.argv[1:] or None
+    manifest = {}
+    for platform, items in sources().items():
+        if only and platform not in only:
+            continue
+        if not items:
+            continue
+        out = os.path.join(OUT, platform)
+        os.makedirs(out, exist_ok=True)
+        slugs = []
+        for s, path in sorted(items.items()):
+            try:
+                art = key_out(path)
+            except Exception as e:                      # a broken source must not stop the batch
+                print(f"  !! {platform}/{s}: {e}")
+                continue
+            for px, q in ((420, 80), (900, 84)):
+                card(art, px).save(os.path.join(out, f"{s}-{px}.webp"), "WEBP", quality=q, method=6)
+            slugs.append(s)
+            print(f"{platform:8s} {s:34s} {art.size}")
+        manifest[platform] = slugs
+
+    # Merge, so baking one console does not wipe the record of the others.
+    mpath = os.path.join(OUT, "manifest.json")
+    if only and os.path.exists(mpath):
+        old = json.load(open(mpath))
+        old.update(manifest)
+        manifest = old
+    json.dump({k: sorted(v) for k, v in sorted(manifest.items())}, open(mpath, "w"), indent=1)
+    total = sum(len(v) for v in manifest.values())
+    print(f"\n{total} cases in the wing: " + ", ".join(f"{k} {len(v)}" for k, v in sorted(manifest.items())))
 
 
 if __name__ == "__main__":
