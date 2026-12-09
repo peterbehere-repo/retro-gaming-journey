@@ -120,6 +120,25 @@ exists — that manifest, not a hand-kept list, is what decides whether a card g
 Bake from source art with `python3 tools/build-diorama-cards.py <platform>`; sources live in
 `/rool-drive/Retro Journey/Dioramas/<platform>/<Title> Diorama.png`.
 
+**Four to a sheet.** A bespoke generation costs the same whether it draws one diorama or four, so
+the NES floor was filled four at a time: one 2x2 image with the four blocks on a single checker
+field, quartered by `tools/slice-diorama-sheet.py` into ordinary sources, then baked as usual.
+That is 15 credits a case instead of 60. The slicer crops each quadrant with a margin of the
+sheet's own gutter and pads a quadrant whose art reaches its edge with a synthetic checkerboard
+built from the sheet's own two tones, because the baker reads the background tones off the image
+border and flood-fills from it.
+
+Where the coverage stands: **NES 100 of 100 slots** (90 distinct games; Sweet Home is in both RPG
+and Point & Click and hangs a case in each room), SMS 20 of 100, Genesis / TurboGrafx-16 / SNES 0.
+426 slots to go, which is 107 sheets.
+
+One artefact to know about: a sheet occasionally comes back with a *second* checkerboard drawn
+inside the frame — the model painting a backdrop panel behind the room. The baker removes the
+sheet's own checker and can only tell a backdrop from artwork by colour, so on about a fifth of
+the NES cases that panel is still there and reads as texture behind the scene. Asking for a plain
+solid background colour instead of a checkerboard removes it at the source, and is what the
+remaining consoles should use.
+
 Progress itself comes from RetroAchievements: every title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
 on each Journey map path point (see [`js/achievements.js`](js/achievements.js)).
