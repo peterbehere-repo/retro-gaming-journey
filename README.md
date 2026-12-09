@@ -109,11 +109,12 @@ RetroAchievements" walks every world of every console (not NES plus a hand-kept 
 status line counts the whole shelf: how many titles carry three picks, how many RA could not
 match, and how many of the 1,479 stars are lit.
 
-The **Diorama Wing** is folded below that shelf and mounts the first time it is opened. It is not
-twenty NES cases any more: it is one case per game, console by console, with a room per world —
-the head of the wing counts how many of the 493 title slots are built (a game in two worlds hangs
-a case in both), a rail of console chips swaps the floor, and a room with no art yet still has its
-heading and says how many titles are waiting. Clicking a case's ◈ chip on an Achievements card
+The **Diorama Wing** is folded below that shelf and mounts the first time it is opened. It is one
+case per game, console by console, with a room per world — the head of the wing counts how many of
+the 493 title slots are built (a game in two worlds hangs a case in both) and a rail of console
+chips swaps the floor. All 493 are built: NES, Master System and Genesis at 100 of 100, TG16 at
+100, SNES at 93 of 93. A room with no art still keeps its heading and says how many titles are
+waiting, so a new world on the shelf never shows a hole. Clicking a case's ◈ chip on an Achievements card
 opens the wing and that case's stage. Art is filed by console under `img/dioramas/<platform>/`
 as `<slug>-420.webp` and `<slug>-900.webp`, and `img/dioramas/manifest.json` lists what actually
 exists — that manifest, not a hand-kept list, is what decides whether a card grows a chip.
