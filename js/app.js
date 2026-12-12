@@ -1306,8 +1306,14 @@ function renderMapPicker() {
 
   const eras = mapGroups();
   const everyPlatform = eras.flatMap(e => e.groups);
+  // The console holding the current world is ALWAYS open. Without that the picker contradicted
+  // its own header: it read "Genesis · Adventure Games" above a list with NES flung open and no
+  // tick anywhere, because the last console *opened* (in the library, say) was not the console
+  // the map was in. The console you last opened stays open beside it — the library hands one
+  // over — so remembering where you were browsing still works, but the tick is never hidden.
   const savedOpen = localStorage.getItem(WORLD_OPEN_KEY);
-  const open = everyPlatform.some(g => g.platform === savedOpen) ? savedOpen : active.platform;
+  const openers = new Set([active.platform]);
+  if (everyPlatform.some(g => g.platform === savedOpen)) openers.add(savedOpen);
 
   // Three levels: the era is the heading, the console under it is the row you open, and the
   // worlds inside that are the genres. One genre list per console keeps a second console from
@@ -1320,7 +1326,7 @@ function renderMapPicker() {
         <span class="wm-era-meta">${e.groups.length} console${e.groups.length === 1 ? "" : "s"}</span>
       </div>
       ${e.groups.map(g => {
-        const isOpen = g.platform === open;
+        const isOpen = openers.has(g.platform);
         const id = `wm-genres-${g.platform.replace(/\W+/g, "-")}`;
         return `<div class="wm-group" data-platform="${esc(g.platform)}">
           <button type="button" class="wm-platform" aria-expanded="${isOpen}" aria-controls="${id}">
@@ -1344,11 +1350,14 @@ function renderMapPicker() {
     </div>`;
   }).join("");
 
+  // Pointing at a world tells you what is in it, without opening it. Leaving the list puts the
+  // current world's own blurb back, so the note under the picker never disagrees with its header.
+  bodyEl.onmouseleave = () => setBlurb(active);
+
   bodyEl.querySelectorAll(".wm-platform").forEach(btn =>
     btn.addEventListener("click", () => toggleWorldGroup(btn.closest(".wm-group"))));
   bodyEl.querySelectorAll(".wm-genre").forEach(item => {
     item.addEventListener("click", () => { closeMapMenu(); selectJourneyMap(item.dataset.map); });
-    // Pointing at a world tells you what is in it, without opening it.
     const m = JOURNEY_MAPS.find(x => x.id === item.dataset.map);
     if (m) ["mouseenter", "focus"].forEach(ev =>
       item.addEventListener(ev, () => setBlurb(m)));
@@ -1405,7 +1414,14 @@ function setMapMenu(open) {
     renderMapPicker();
     positionMapMenu();
     const on = menu.querySelector(".wm-genre.active") || menu.querySelector(".wm-genre");
-    if (on) on.focus({ preventScroll: true });
+    if (on) {
+      on.focus({ preventScroll: true });
+      // On a phone the menu scrolls, and the current world can sit below the fold. Bring its row
+      // into view without moving the page behind it.
+      const r = on.getBoundingClientRect(), mr = menu.getBoundingClientRect();
+      if (r.top < mr.top + 8) menu.scrollTop += r.top - mr.top - 40;
+      else if (r.bottom > mr.bottom - 8) menu.scrollTop += r.bottom - mr.bottom + 40;
+    }
   } else if (wasOpen && menu.contains(document.activeElement)) {
     tab.focus({ preventScroll: true });
   }
@@ -1550,6 +1566,9 @@ function selectJourneyMap(id) {
   const map = JOURNEY_MAPS.find(m => m.id === id);
   if (!map) return;
   localStorage.setItem(JOURNEY_MAP_KEY, id);
+  // Picking a world is also picking its console: the picker reopens on the list you last chose
+  // from, not on whatever console happened to be open before the choice was made.
+  localStorage.setItem(WORLD_OPEN_KEY, map.platform);
   renderMapPicker();
   const panel = document.getElementById("panel-journey");
   if (panel && panel.classList.contains("active")) {
