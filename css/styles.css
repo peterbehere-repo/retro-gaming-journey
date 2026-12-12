@@ -377,7 +377,8 @@ body.journey-view main.wide { padding: .5rem .7rem .6rem; }
 /* The head is stacked, not a row: at this width the hint and the world name fought over one
    line and both wrapped (JOURNEY / WORLD / Genesis · Adventure / Games). A tiny label above
    gives the world name the full width, so it reads on one line. */
-.wm-head { display: grid; gap: .12rem; padding: .34rem .55rem .3rem; }
+.wm-head { position: sticky; top: -.28rem; z-index: 3; display: grid; gap: .12rem; padding: .34rem .55rem .3rem;
+  background: rgba(16,20,36,.985); border-bottom: 1px solid var(--border); }
 .wm-hint { font-size: .58rem; line-height: 1.1; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .wm-current { font-size: .78rem; line-height: 1.25; font-weight: 700; color: var(--accent); }
 .wm-body { display: grid; gap: .1rem; }
@@ -386,7 +387,7 @@ body.journey-view main.wide { padding: .5rem .7rem .6rem; }
 .wm-era { display: grid; gap: .1rem; }
 .wm-era + .wm-era { margin-top: .5rem; }
 .wm-era-head {
-  position: sticky; top: -.28rem; z-index: 1;
+  position: sticky; top: calc(-.28rem + var(--wm-head-h, 2.4rem)); z-index: 2;
   display: flex; align-items: baseline; gap: .45rem;
   padding: .4rem .55rem .26rem;
   background: rgba(16,20,36,.985); border-bottom: 1px solid var(--border);

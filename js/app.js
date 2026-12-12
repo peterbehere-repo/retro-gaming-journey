@@ -904,6 +904,11 @@ document.querySelectorAll(".tab").forEach(t =>
       p.classList.toggle("active", p.id === `panel-${t.dataset.tab}`));
     // The journey map is the one panel that wants the full width of the window.
     document.querySelector("main").classList.toggle("wide", t.dataset.tab === "journey");
+    // Journey stops the page scrolling, so a scroll position left behind by the last tab (a long
+    // Library, say) would be stuck there for good: the header sits above the viewport and
+    // overflow:hidden leaves nothing to scroll back with, so the Journey tab — the picker's
+    // handle — is gone. Come up to the top before the map takes the window.
+    if (t.dataset.tab === "journey" && (window.scrollX || window.scrollY)) window.scrollTo(0, 0);
     document.body.classList.toggle("journey-view", t.dataset.tab === "journey");
     if (t.dataset.tab === "journey") {
       loadJourney(); requestAnimationFrame(sizeJourneyFrame); requestAnimationFrame(settleJourneyMap);
@@ -1397,8 +1402,11 @@ function positionMapMenu() {
     ? margin
     : Math.max(margin, Math.min(Math.round(r.left), vw - width - margin));
   menu.style.left = left + "px";
-  menu.style.top = Math.round(r.bottom + 6) + "px";
-  menu.style.maxHeight = Math.max(220, window.innerHeight - r.bottom - 18) + "px";
+  // Never above the top of the window, whatever the anchor says — a menu that opens off-screen
+  // looks exactly like a menu that did not open.
+  const top = Math.max(margin, Math.round(r.bottom + 6));
+  menu.style.top = top + "px";
+  menu.style.maxHeight = Math.max(220, window.innerHeight - top - 18) + "px";
 }
 
 function setMapMenu(open) {
@@ -1411,7 +1419,15 @@ function setMapMenu(open) {
   if (scrim) scrim.hidden = !open;
   tab.setAttribute("aria-expanded", String(!!open));
   if (open) {
+    // The picker hangs off the Journey tab, so it can only hang where the tab is. If the page is
+    // scrolled the tab is above the viewport and the menu opens off-screen with it: put the header
+    // back on screen first, then measure it.
+    if (window.scrollX || window.scrollY) window.scrollTo(0, 0);
     renderMapPicker();
+    // The head sticks to the top of a scrolling menu, so the world you are in stays named while you
+    // read down a long console list. The era headings stick underneath it, which needs its height.
+    const head = menu.querySelector(".wm-head");
+    if (head) menu.style.setProperty("--wm-head-h", head.offsetHeight + "px");
     positionMapMenu();
     const on = menu.querySelector(".wm-genre.active") || menu.querySelector(".wm-genre");
     if (on) {
