@@ -349,9 +349,9 @@ function flyTo(x, y, s, dur) {
 }
 let touched = false;
 if (window.ResizeObserver) {
-  new ResizeObserver(() => { if (!touched) fit(); }).observe(vp);
+  new ResizeObserver(() => { if (!touched) openDefaultView(); }).observe(vp);
 }
-window.addEventListener("resize", () => { if (!touched) fit(); });
+window.addEventListener("resize", () => { if (!touched) openDefaultView(); });
 function markTouched(){ touched = true; }
 vp.addEventListener("wheel", e => { markTouched(); detachPt(); cancelFly();
   e.preventDefault();
@@ -398,12 +398,15 @@ ptsel.onchange = () => { if (ptsel.value === "") fitAll(); else goPt(+ptsel.valu
 document.querySelectorAll(".pnode").forEach(el => {
   el.addEventListener("click", e => { if (moved > 5) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
 });
-(function openOnLastUpdated(){
+/* Open on that point, straight there rather than flying in from the fit view. Also the
+   default view for a resize: the map sits in an iframe that can settle after load, so
+   until the viewer touches the map the point stays centred. */
+function openDefaultView(){
   const i = lastUpdatedPoint(), g = DATA.games[i];
-  markTouched();                         // a resize must not refit the whole map over the point
-  centerOn(g.x, g.y, PT_ZOOM);           // land straight on it, not a fly-in from the fit view
+  centerOn(g.x, g.y, PT_ZOOM);
   ptsel.value = i;
-})();
+}
+openDefaultView();
 
 /* ---------------- mobile / touch: pan, pinch-zoom, tap ---------------- */
 /* A phone gets one-finger pan, two-finger pinch, and a generous tap target on every
@@ -485,5 +488,5 @@ if (coarsePointer) {
   if (lastLegend) lastLegend.textContent = "drag to pan \u00b7 pinch to zoom \u00b7 tap a point";
   const hint = document.querySelector("#popcard");
 }
-window.addEventListener("orientationchange", () => setTimeout(() => { if (!touched) fit(); }, 120));
+window.addEventListener("orientationchange", () => setTimeout(() => { if (!touched) openDefaultView(); }, 120));
 </script></body></html>
