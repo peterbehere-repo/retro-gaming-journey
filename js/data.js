@@ -177,7 +177,7 @@ const GAME_LIBRARY = {
       "Columns III", "Dr. Robotnik's Mean Bean Machine", "Puyo Puyo 2", "The Lost Vikings", "Lemmings",
       "Pac-Attack", "Shove It! The Warehouse Game", "Blockout", "Klax", "Marble Madness",
       "Flicky", "Columns", "Trampoline Terror!", "Bonanza Bros.", "Zoom!",
-      "Mega Bomberman", "Dune II: Battle for Arrakis", "Paperboy", "Mickey's Ultimate Challenge", "Gear Works"
+      "Mega Bomberman", "Dune II: Battle for Arrakis", "Paperboy", "Mickey's Ultimate Challenge", "Shanghai II: Dragon's Eye"
     ],
         "sms": [
       "Lemmings", "Maze Hunter 3-D", "Monopoly", "Putt & Putter",
@@ -217,7 +217,7 @@ const GAME_LIBRARY = {
       "Beyond Shadowgate", "It Came from the Desert", "J.B. Harold Murder Club", "Sherlock Holmes: Consulting Detective", "Sherlock Holmes: Consulting Detective Vol. II",
       "Loom", "Xak III: The Eternal Recurrence", "Shape Shifter", "Gate of Thunder", "Marchen Maze",
       "Lords of Thunder", "Bonk's Revenge", "Bonk 3: Bonk's Big Adventure", "Dead Moon", "Silent Debuggers",
-      "Keith Courage in Alpha Zones", "Valis II", "J.J. & Jeff", "Bump 'n' Jump", "Impossamole"
+      "Keith Courage in Alpha Zones", "Valis II", "J.J. & Jeff", "Prince of Persia", "Impossamole"
     ],
     "genesis": [
       "The Terminator", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Gauntlet IV",
