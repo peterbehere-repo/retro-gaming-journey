@@ -163,6 +163,26 @@ function achFor(name){
   return {raId:c.raId,raTitle:c.raTitle,picks:c.picks.map(p=>Object.assign({},p,{earned:!!e[p.id]}))};
 }
 function starsFor(name){const a=achFor(name);return a?a.picks.filter(p=>p.earned).length:0;}
+
+/* Which point the map opens on: the one whose achievements were earned most recently.
+   The earned cache stores a date per achievement ("2026-10-01 12:00:00"), so the newest
+   date across the whole map names the last point that moved. Signed out, or an account
+   with no unlocks, opens on pt 1. */
+function lastUpdatedPoint(){
+  const who = sessionUser();
+  if(!who) return 0;
+  const earned = achStore("rgj-ach-earned-v1:u:"+who);
+  let best = 0, bestAt = -Infinity;
+  DATA.games.forEach((g,i)=>{
+    const c = achStore("rgj-ach-v1")["nes|"+normT(g.name)];
+    if(!c || !c.raId) return;
+    for(const d of Object.values(earned[c.raId] || {})){
+      const t = Date.parse(String(d).replace(" ","T"));
+      if(t > bestAt){ bestAt = t; best = i; }
+    }
+  });
+  return best;
+}
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
 
 document.getElementById("world").src = DATA.world;
@@ -476,7 +496,12 @@ ptsel.addEventListener("mousedown", () => { if (ptsel.value === "") ptsel.value 
 function fitAll() { touched = true; flyTo(MAPW / 2, MAPH / 2, fitScale()); ptsel.value = ""; }
 ptsel.onchange = () => { if (ptsel.value === "") fitAll(); else goPt(+ptsel.value); };
 drawNodes();
-fit();
+(function openOnLastUpdated(){
+  const i = lastUpdatedPoint(), g = DATA.games[i];
+  touched = true;                        // a resize must not refit the whole map over the point
+  centerOn(g.x, g.y, PT_ZOOM);           // land straight on it, not a fly-in from the fit view
+  ptsel.value = i;
+})();
 // The map is embedded in an iframe that can settle after load; refit while the
 // view is still untouched so the artwork always fills the frame.
 const fitted = () => { if (!touched) fit(); };

@@ -154,6 +154,27 @@ function starsFor(name){
 }
 function syncStars(){ DATA.games.forEach(g=>{ g.stars = starsFor(g.name); }); }
 
+/* Which point the map opens on: the one whose achievements were earned most recently.
+   The earned cache stores a date per achievement ("2026-10-01 12:00:00"), so the newest
+   date across the whole map names the last point that moved. Signed out, or an account
+   with no unlocks, opens on pt 1. */
+function achCat(name){ return achStore("rgj-ach-v1")["nes|"+normT(name)] || null; }
+function lastUpdatedPoint(){
+  const who = sessionUser();
+  if(!who) return 0;
+  const earned = achStore("rgj-ach-earned-v1:u:"+who);
+  let best = 0, bestAt = -Infinity;
+  DATA.games.forEach((g,i)=>{
+    const c = achCat(g.name);
+    if(!c || !c.raId) return;
+    for(const d of Object.values(earned[c.raId] || {})){
+      const t = Date.parse(String(d).replace(" ","T"));
+      if(t > bestAt){ bestAt = t; best = i; }
+    }
+  });
+  return best;
+}
+
 document.getElementById("world").src = DATA.world;
 const ov=document.getElementById("ov");
 const R=31;
@@ -377,7 +398,12 @@ ptsel.onchange = () => { if (ptsel.value === "") fitAll(); else goPt(+ptsel.valu
 document.querySelectorAll(".pnode").forEach(el => {
   el.addEventListener("click", e => { if (moved > 5) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
 });
-fit();
+(function openOnLastUpdated(){
+  const i = lastUpdatedPoint(), g = DATA.games[i];
+  markTouched();                         // a resize must not refit the whole map over the point
+  centerOn(g.x, g.y, PT_ZOOM);           // land straight on it, not a fly-in from the fit view
+  ptsel.value = i;
+})();
 
 /* ---------------- mobile / touch: pan, pinch-zoom, tap ---------------- */
 /* A phone gets one-finger pan, two-finger pinch, and a generous tap target on every
