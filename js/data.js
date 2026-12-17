@@ -125,7 +125,7 @@ const GAME_LIBRARY = {
       "Ys Book I & II", "Ys III: Wanderers from Ys", "Neutopia", "Neutopia II", "Dungeon Explorer",
       "Dungeon Explorer II", "Cadash", "Double Dungeons", "Cosmic Fantasy 2", "Dragon's Curse",
       "Bravoman", "Legend of Hero Tonma", "Magical Chase", "Military Madness", "Order of the Griffon",
-      "Dragon Slayer: The Legend of Heroes", "Sorcerian", "Vasteel", "World Court Tennis", "Startling Odyssey"
+      "Dragon Slayer: The Legend of Heroes", "Might and Magic III: Isles of Terra", "Vasteel", "World Court Tennis", "Exile"
     ],
     "genesis": [
       "Phantasy Star II", "Phantasy Star IV", "Phantasy Star III", "Shining Force", "Shining Force II",
@@ -214,10 +214,10 @@ const GAME_LIBRARY = {
       "Gargoyle's Quest II", "Hudson Hawk", "North and South", "Where in Time is Carmen Sandiego?", "Home Alone"
     ],
     "tg16": [
-      "Beyond Shadowgate", "Snatcher", "J.B. Harold Murder Club", "Sherlock Holmes: Consulting Detective", "Sherlock Holmes: Consulting Detective Vol. II",
-      "Loom", "Xak III: The Eternal Recurrence", "Gulliver Boy", "Graduation", "Marchen Maze",
-      "Mirai Shounen Conan", "Xak", "Tenchi Muyo! Ryououki", "Urusei Yatsura", "Digital Comic Patlabor: Chapter of Griffon",
-      "Cosmic Fantasy: Bouken Shounen Yuu", "Valis II", "Dragon Knight II", "Dragon Knight III", "Fushigi no Umi no Nadia"
+      "Beyond Shadowgate", "It Came from the Desert", "J.B. Harold Murder Club", "Sherlock Holmes: Consulting Detective", "Sherlock Holmes: Consulting Detective Vol. II",
+      "Loom", "Xak III: The Eternal Recurrence", "Shape Shifter", "Gate of Thunder", "Marchen Maze",
+      "Lords of Thunder", "Bonk's Revenge", "Bonk 3: Bonk's Big Adventure", "Dead Moon", "Silent Debuggers",
+      "Keith Courage in Alpha Zones", "Valis II", "J.J. & Jeff", "Bump 'n' Jump", "Impossamole"
     ],
     "genesis": [
       "The Terminator", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Gauntlet IV",
