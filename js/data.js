@@ -181,7 +181,7 @@ const GAME_LIBRARY = {
     ],
         "sms": [
       "Lemmings", "Maze Hunter 3-D", "Monopoly", "Putt & Putter",
-      "Solomon no Kagi: Oujo Rihita no Namida", "Sega Chess", "Mahjong Sengoku Jidai", "Trivial Pursuit",
+      "Solomon no Kagi: Oujo Rihita no Namida", "Sega Chess", "Dr. Robotnik's Mean Bean Machine", "Trivial Pursuit",
       "Baku Baku Animal", "Fantasy Zone: The Maze", "Final Bubble Bobble", "Montezuma's Revenge",
       "Krusty's Fun House", "Teddy Boy", "Penguin Land", "Columns",
       "Klax", "Marble Madness", "Woody Pop", "Shanghai"
@@ -234,8 +234,8 @@ const GAME_LIBRARY = {
     ],
     "snes": [
       "Clock Tower", "Scooby-Doo Mystery", "Kamaitachi no Yoru", "Otogirisou",
-      "Tsukikomori", "Alice no Paint Adventure", "Gakkou de Atta Kowai Hanashi", "The Firemen",
-      "Shadowrun", "Dark Half", "Ganpuru: Gunman's Proof", "Zakuro no Aji",
+      "Dragon's Lair", "SOS", "Uncharted Waters: New Horizons", "The Firemen",
+      "Shadowrun", "Dark Half", "Ganpuru: Gunman's Proof", "Harvest Moon",
       "Metal Max 2"
     ],
     "gba": [
