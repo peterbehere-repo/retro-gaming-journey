@@ -2198,37 +2198,37 @@
    ],
    "unmatched": false
   },
-  "nes|klax": {
-   "raId": 5925,
-   "raTitle": "Klax",
+  "nes|adventures in magic kingdom": {
+   "raId": 1527,
+   "raTitle": "Adventures in the Magic Kingdom",
    "raConsole": "NES/Famicom",
    "matchScore": 100,
    "picks": [
     {
-     "id": 69229,
-     "title": "Klax Amateur",
-     "desc": "Create fifteen Klaxes without a game over",
-     "points": 5,
-     "ratio": 6,
+     "id": 47911,
+     "title": "Ya Dun Goofed!",
+     "desc": "Give us your name, not his!",
+     "points": 1,
+     "ratio": 1,
      "type": "",
      "tier": "easy"
     },
     {
-     "id": 66118,
-     "title": "Wave Destroyer III",
-     "desc": "Complete Waves 11-15",
-     "points": 10,
-     "ratio": 90,
-     "type": "progression",
+     "id": 47925,
+     "title": "When You Wish Upon a Star",
+     "desc": "Collect and hold 99 stars",
+     "points": 5,
+     "ratio": 13,
+     "type": "",
      "tier": "intermediate"
     },
     {
-     "id": 69228,
-     "title": "Wave Destroyer XXI",
-     "desc": "Complete Wave 100",
-     "points": 50,
-     "ratio": 1249,
-     "type": "win_condition",
+     "id": 47917,
+     "title": "An Actual Fire Hazard",
+     "desc": "Collect 79 or more candles before reaching the boss of the Haunted Mansion",
+     "points": 25,
+     "ratio": 83,
+     "type": "",
      "tier": "advanced"
     }
    ],

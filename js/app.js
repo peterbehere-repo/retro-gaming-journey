@@ -1230,7 +1230,7 @@ const JOURNEY_MAPS = [
            "authentic SNES adventures exist.",
   },
 ];
-const JOURNEY_MAP_VERSION = "iter28";
+const JOURNEY_MAP_VERSION = "iter29";
 /* Per-map cache buster. tools/stamp-maps.py writes a hash of each map's own bytes
    to js/map-versions.js, so editing a world changes its URL and the browser cannot
    keep serving the old one from GitHub Pages' 10-minute HTML cache. Falls back to
