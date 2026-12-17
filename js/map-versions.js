@@ -8,7 +8,7 @@ window.MAP_VERSIONS = {
  "journey-map-genesis-puzzle.html": "f8a4e8380a",
  "journey-map-genesis-rpg.html": "31730d614e",
  "journey-map-genesis-vn.html": "2475669dce",
- "journey-map-puzzle.html": "4ae09138e7",
+ "journey-map-puzzle.html": "31839e304a",
  "journey-map-rpg.html": "d4eef8e76a",
  "journey-map-sms-action.html": "c996590c32",
  "journey-map-sms-adventure.html": "013ddfc947",
