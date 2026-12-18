@@ -57,31 +57,38 @@ pulling the card, and that is not a limitation of this dashboard.
 
 ## Iteration plan
 
-The full 600-title directory ships from day one, but the **site reveals one console per
-iteration**. Visibility and all stats (completion %, bars, achievements, asset counts) are
+The full 693-title directory ships from day one; the **dashboard reveals one console per
+iteration** (the Journey, Library and Achievements tabs follow `TRACKED_PLATFORMS` instead). Visibility and all stats (completion %, bars, achievements, asset counts) are
 gated by a single switch in [`js/data.js`](js/data.js):
 
 ```js
-const ACTIVE_PLATFORMS = ["nes"];   // iteration 1 — add "tg16", "genesis", "snes", "gba", "nds" later
+const ACTIVE_PLATFORMS = ["nes"];   // iteration 1 — add "tg16", "genesis", "sms", "snes" later (gba, nds dormant)
 ```
 
 | Iteration | Console | Active library |
 |---|---|---|
 | 1 (live) | NES | 5 × 20 = 100 titles |
-| 2+ | TG16, Genesis, SNES, GBA, NDS | +100 each, up to the full 600 |
+| 2+ | TG16, Genesis, SMS, SNES | +100 each, up to the 493 tracked titles (GBA/NDS stay dormant) |
 
-## The 600-title library
+## The library grid
 
-`js/data.js` ships the full **System Directory Data Grid**: 5 genres × 6 platforms
-(NES, TurboGrafx-16, SEGA Genesis, SNES, GBA, NDS) × exactly 20 curated titles = **600 games**.
+`js/data.js` ships the **System Directory Data Grid**: 5 genres × 7 platforms
+(NES, TurboGrafx-16, SEGA Genesis, Sega Master System, SNES, GBA, NDS), 20 curated
+titles each except the SNES Visual Novels / Point & Click bucket (13) = **693 games**.
 
-| Genre | NES | TG16 | Genesis | SNES | GBA | NDS |
-|---|---|---|---|---|---|---|
-| Action | 20 | 20 | 20 | 20 | 20 | 20 |
-| Adventure | 20 | 20 | 20 | 20 | 20 | 20 |
-| RPG | 20 | 20 | 20 | 20 | 20 | 20 |
-| Puzzle | 20 | 20 | 20 | 20 | 20 | 20 |
-| Visual Novels / Point & Click | 20 | 20 | 20 | 20 | 20 | 20 |
+| Genre | NES | TG16 | Genesis | SMS | SNES | GBA | NDS |
+|---|---|---|---|---|---|---|---|
+| Action | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
+| Adventure | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
+| RPG | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
+| Puzzle | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
+| Visual Novels / Point & Click | 20 | 20 | 20 | 20 | 13 | 20 | 20 |
+
+NES, SNES, Genesis, SMS and TG16 are the tracked platforms (the Journey maps, Library and
+Achievements tabs); GBA and NDS are dormant rows kept from the original grid. Titles are
+edited over time by game swaps — the procedure and ledger live in `/space/memory`
+(`game-swap-procedure`, `game-swaps-applied`). TurboGrafx-CD discs sit inside the 87-title
+TG16 list as exceptions, not as a separate platform.
 
 The dashboard uses the grid as the progression canvas: cycle any card between
 *not started → playing → completed* and watch genre/platform completion fill in. The
@@ -223,7 +230,7 @@ CREATE TABLE achievement_queue (
 ```
 index.html                 dashboard app (GitHub Pages root)
 css/styles.css             CRT-flavoured retro theme
-js/data.js                 600-title System Directory Data Grid
+js/data.js                 693-title System Directory Data Grid
 js/retroachievements.js    RA API client (CORS-open, credentials in localStorage)
 js/achievements.js         three picks per game (easy/mid/advanced) + earned-state merge
 js/app.js                  dashboard / library / achievements / sync console
