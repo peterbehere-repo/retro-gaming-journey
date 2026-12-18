@@ -1,7 +1,7 @@
 {
  "schema": "rgj-asset-index-v1",
- "total_games": 600,
- "total_assets": 1800,
+ "total_games": 693,
+ "total_assets": 2079,
  "tiers": [
   "beginner",
   "intermediate",
@@ -654,12 +654,12 @@
    "game": "Kid Chameleon",
    "genre": "Action",
    "system": "genesis",
-   "slug": "kid-chameleon",
-   "asset_base": "assets/Action/genesis/kid-chameleon",
+   "slug": "kid_chameleon",
+   "asset_base": "assets/Action/genesis/kid_chameleon",
    "assets": [
-    "assets/Action/genesis/kid-chameleon_beginner.png",
-    "assets/Action/genesis/kid-chameleon_intermediate.png",
-    "assets/Action/genesis/kid-chameleon_advanced.png"
+    "assets/Action/genesis/kid_chameleon_beginner.png",
+    "assets/Action/genesis/kid_chameleon_intermediate.png",
+    "assets/Action/genesis/kid_chameleon_advanced.png"
    ]
   },
   {
@@ -735,15 +735,243 @@
    ]
   },
   {
-   "game": "Super Metroid",
+   "game": "Castle of Illusion starring Mickey Mouse",
    "genre": "Action",
-   "system": "snes",
-   "slug": "super_metroid",
-   "asset_base": "assets/Action/snes/super_metroid",
+   "system": "sms",
+   "slug": "castle_of_illusion_starring_mickey_mouse",
+   "asset_base": "assets/Action/sms/castle_of_illusion_starring_mickey_mouse",
    "assets": [
-    "assets/Action/snes/super_metroid_beginner.png",
-    "assets/Action/snes/super_metroid_intermediate.png",
-    "assets/Action/snes/super_metroid_advanced.png"
+    "assets/Action/sms/castle_of_illusion_starring_mickey_mouse_beginner.png",
+    "assets/Action/sms/castle_of_illusion_starring_mickey_mouse_intermediate.png",
+    "assets/Action/sms/castle_of_illusion_starring_mickey_mouse_advanced.png"
+   ]
+  },
+  {
+   "game": "Land of Illusion starring Mickey Mouse",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "land_of_illusion_starring_mickey_mouse",
+   "asset_base": "assets/Action/sms/land_of_illusion_starring_mickey_mouse",
+   "assets": [
+    "assets/Action/sms/land_of_illusion_starring_mickey_mouse_beginner.png",
+    "assets/Action/sms/land_of_illusion_starring_mickey_mouse_intermediate.png",
+    "assets/Action/sms/land_of_illusion_starring_mickey_mouse_advanced.png"
+   ]
+  },
+  {
+   "game": "Psychic World",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "psychic_world",
+   "asset_base": "assets/Action/sms/psychic_world",
+   "assets": [
+    "assets/Action/sms/psychic_world_beginner.png",
+    "assets/Action/sms/psychic_world_intermediate.png",
+    "assets/Action/sms/psychic_world_advanced.png"
+   ]
+  },
+  {
+   "game": "Psycho Fox",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "psycho_fox",
+   "asset_base": "assets/Action/sms/psycho_fox",
+   "assets": [
+    "assets/Action/sms/psycho_fox_beginner.png",
+    "assets/Action/sms/psycho_fox_intermediate.png",
+    "assets/Action/sms/psycho_fox_advanced.png"
+   ]
+  },
+  {
+   "game": "Shinobi",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "shinobi",
+   "asset_base": "assets/Action/sms/shinobi",
+   "assets": [
+    "assets/Action/sms/shinobi_beginner.png",
+    "assets/Action/sms/shinobi_intermediate.png",
+    "assets/Action/sms/shinobi_advanced.png"
+   ]
+  },
+  {
+   "game": "R-Type",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "rtype",
+   "asset_base": "assets/Action/sms/rtype",
+   "assets": [
+    "assets/Action/sms/rtype_beginner.png",
+    "assets/Action/sms/rtype_intermediate.png",
+    "assets/Action/sms/rtype_advanced.png"
+   ]
+  },
+  {
+   "game": "Power Strike",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "power_strike",
+   "asset_base": "assets/Action/sms/power_strike",
+   "assets": [
+    "assets/Action/sms/power_strike_beginner.png",
+    "assets/Action/sms/power_strike_intermediate.png",
+    "assets/Action/sms/power_strike_advanced.png"
+   ]
+  },
+  {
+   "game": "Power Strike II",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "power_strike_ii",
+   "asset_base": "assets/Action/sms/power_strike_ii",
+   "assets": [
+    "assets/Action/sms/power_strike_ii_beginner.png",
+    "assets/Action/sms/power_strike_ii_intermediate.png",
+    "assets/Action/sms/power_strike_ii_advanced.png"
+   ]
+  },
+  {
+   "game": "Bomber Raid",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "bomber_raid",
+   "asset_base": "assets/Action/sms/bomber_raid",
+   "assets": [
+    "assets/Action/sms/bomber_raid_beginner.png",
+    "assets/Action/sms/bomber_raid_intermediate.png",
+    "assets/Action/sms/bomber_raid_advanced.png"
+   ]
+  },
+  {
+   "game": "Space Harrier",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "space_harrier",
+   "asset_base": "assets/Action/sms/space_harrier",
+   "assets": [
+    "assets/Action/sms/space_harrier_beginner.png",
+    "assets/Action/sms/space_harrier_intermediate.png",
+    "assets/Action/sms/space_harrier_advanced.png"
+   ]
+  },
+  {
+   "game": "After Burner",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "after_burner",
+   "asset_base": "assets/Action/sms/after_burner",
+   "assets": [
+    "assets/Action/sms/after_burner_beginner.png",
+    "assets/Action/sms/after_burner_intermediate.png",
+    "assets/Action/sms/after_burner_advanced.png"
+   ]
+  },
+  {
+   "game": "Altered Beast",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "altered_beast",
+   "asset_base": "assets/Action/sms/altered_beast",
+   "assets": [
+    "assets/Action/sms/altered_beast_beginner.png",
+    "assets/Action/sms/altered_beast_intermediate.png",
+    "assets/Action/sms/altered_beast_advanced.png"
+   ]
+  },
+  {
+   "game": "Cloud Master",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "cloud_master",
+   "asset_base": "assets/Action/sms/cloud_master",
+   "assets": [
+    "assets/Action/sms/cloud_master_beginner.png",
+    "assets/Action/sms/cloud_master_intermediate.png",
+    "assets/Action/sms/cloud_master_advanced.png"
+   ]
+  },
+  {
+   "game": "The Ninja",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "the_ninja",
+   "asset_base": "assets/Action/sms/the_ninja",
+   "assets": [
+    "assets/Action/sms/the_ninja_beginner.png",
+    "assets/Action/sms/the_ninja_intermediate.png",
+    "assets/Action/sms/the_ninja_advanced.png"
+   ]
+  },
+  {
+   "game": "Wonder Boy III: The Dragon's Trap",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "wonder_boy_iii_the_dragons_trap",
+   "asset_base": "assets/Action/sms/wonder_boy_iii_the_dragons_trap",
+   "assets": [
+    "assets/Action/sms/wonder_boy_iii_the_dragons_trap_beginner.png",
+    "assets/Action/sms/wonder_boy_iii_the_dragons_trap_intermediate.png",
+    "assets/Action/sms/wonder_boy_iii_the_dragons_trap_advanced.png"
+   ]
+  },
+  {
+   "game": "Alex Kidd in Miracle World",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "alex_kidd_in_miracle_world",
+   "asset_base": "assets/Action/sms/alex_kidd_in_miracle_world",
+   "assets": [
+    "assets/Action/sms/alex_kidd_in_miracle_world_beginner.png",
+    "assets/Action/sms/alex_kidd_in_miracle_world_intermediate.png",
+    "assets/Action/sms/alex_kidd_in_miracle_world_advanced.png"
+   ]
+  },
+  {
+   "game": "Alex Kidd in Shinobi World",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "alex_kidd_in_shinobi_world",
+   "asset_base": "assets/Action/sms/alex_kidd_in_shinobi_world",
+   "assets": [
+    "assets/Action/sms/alex_kidd_in_shinobi_world_beginner.png",
+    "assets/Action/sms/alex_kidd_in_shinobi_world_intermediate.png",
+    "assets/Action/sms/alex_kidd_in_shinobi_world_advanced.png"
+   ]
+  },
+  {
+   "game": "Fantasy Zone",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "fantasy_zone",
+   "asset_base": "assets/Action/sms/fantasy_zone",
+   "assets": [
+    "assets/Action/sms/fantasy_zone_beginner.png",
+    "assets/Action/sms/fantasy_zone_intermediate.png",
+    "assets/Action/sms/fantasy_zone_advanced.png"
+   ]
+  },
+  {
+   "game": "Fantasy Zone II: The Tears of Opa-Opa",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "fantasy_zone_ii_the_tears_of_opaopa",
+   "asset_base": "assets/Action/sms/fantasy_zone_ii_the_tears_of_opaopa",
+   "assets": [
+    "assets/Action/sms/fantasy_zone_ii_the_tears_of_opaopa_beginner.png",
+    "assets/Action/sms/fantasy_zone_ii_the_tears_of_opaopa_intermediate.png",
+    "assets/Action/sms/fantasy_zone_ii_the_tears_of_opaopa_advanced.png"
+   ]
+  },
+  {
+   "game": "Alien Syndrome",
+   "genre": "Action",
+   "system": "sms",
+   "slug": "alien_syndrome",
+   "asset_base": "assets/Action/sms/alien_syndrome",
+   "assets": [
+    "assets/Action/sms/alien_syndrome_beginner.png",
+    "assets/Action/sms/alien_syndrome_intermediate.png",
+    "assets/Action/sms/alien_syndrome_advanced.png"
    ]
   },
   {
@@ -759,6 +987,18 @@
    ]
   },
   {
+   "game": "Super Metroid",
+   "genre": "Action",
+   "system": "snes",
+   "slug": "super_metroid",
+   "asset_base": "assets/Action/snes/super_metroid",
+   "assets": [
+    "assets/Action/snes/super_metroid_beginner.png",
+    "assets/Action/snes/super_metroid_intermediate.png",
+    "assets/Action/snes/super_metroid_advanced.png"
+   ]
+  },
+  {
    "game": "Mega Man X",
    "genre": "Action",
    "system": "snes",
@@ -771,39 +1011,75 @@
    ]
   },
   {
-   "game": "Castlevania IV",
+   "game": "Mega Man X2",
    "genre": "Action",
    "system": "snes",
-   "slug": "castlevania_iv",
-   "asset_base": "assets/Action/snes/castlevania_iv",
+   "slug": "mega_man_x2",
+   "asset_base": "assets/Action/snes/mega_man_x2",
    "assets": [
-    "assets/Action/snes/castlevania_iv_beginner.png",
-    "assets/Action/snes/castlevania_iv_intermediate.png",
-    "assets/Action/snes/castlevania_iv_advanced.png"
+    "assets/Action/snes/mega_man_x2_beginner.png",
+    "assets/Action/snes/mega_man_x2_intermediate.png",
+    "assets/Action/snes/mega_man_x2_advanced.png"
    ]
   },
   {
-   "game": "Contra III",
+   "game": "Super Castlevania IV",
    "genre": "Action",
    "system": "snes",
-   "slug": "contra_iii",
-   "asset_base": "assets/Action/snes/contra_iii",
+   "slug": "super_castlevania_iv",
+   "asset_base": "assets/Action/snes/super_castlevania_iv",
    "assets": [
-    "assets/Action/snes/contra_iii_beginner.png",
-    "assets/Action/snes/contra_iii_intermediate.png",
-    "assets/Action/snes/contra_iii_advanced.png"
+    "assets/Action/snes/super_castlevania_iv_beginner.png",
+    "assets/Action/snes/super_castlevania_iv_intermediate.png",
+    "assets/Action/snes/super_castlevania_iv_advanced.png"
    ]
   },
   {
-   "game": "Donkey Kong Country 2",
+   "game": "Contra III: The Alien Wars",
    "genre": "Action",
    "system": "snes",
-   "slug": "donkey_kong_country_2",
-   "asset_base": "assets/Action/snes/donkey_kong_country_2",
+   "slug": "contra_iii_the_alien_wars",
+   "asset_base": "assets/Action/snes/contra_iii_the_alien_wars",
    "assets": [
-    "assets/Action/snes/donkey_kong_country_2_beginner.png",
-    "assets/Action/snes/donkey_kong_country_2_intermediate.png",
-    "assets/Action/snes/donkey_kong_country_2_advanced.png"
+    "assets/Action/snes/contra_iii_the_alien_wars_beginner.png",
+    "assets/Action/snes/contra_iii_the_alien_wars_intermediate.png",
+    "assets/Action/snes/contra_iii_the_alien_wars_advanced.png"
+   ]
+  },
+  {
+   "game": "Donkey Kong Country",
+   "genre": "Action",
+   "system": "snes",
+   "slug": "donkey_kong_country",
+   "asset_base": "assets/Action/snes/donkey_kong_country",
+   "assets": [
+    "assets/Action/snes/donkey_kong_country_beginner.png",
+    "assets/Action/snes/donkey_kong_country_intermediate.png",
+    "assets/Action/snes/donkey_kong_country_advanced.png"
+   ]
+  },
+  {
+   "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+   "genre": "Action",
+   "system": "snes",
+   "slug": "donkey_kong_country_2_diddys_kong_quest",
+   "asset_base": "assets/Action/snes/donkey_kong_country_2_diddys_kong_quest",
+   "assets": [
+    "assets/Action/snes/donkey_kong_country_2_diddys_kong_quest_beginner.png",
+    "assets/Action/snes/donkey_kong_country_2_diddys_kong_quest_intermediate.png",
+    "assets/Action/snes/donkey_kong_country_2_diddys_kong_quest_advanced.png"
+   ]
+  },
+  {
+   "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble",
+   "genre": "Action",
+   "system": "snes",
+   "slug": "donkey_kong_country_3_dixie_kongs_double_trouble",
+   "asset_base": "assets/Action/snes/donkey_kong_country_3_dixie_kongs_double_trouble",
+   "assets": [
+    "assets/Action/snes/donkey_kong_country_3_dixie_kongs_double_trouble_beginner.png",
+    "assets/Action/snes/donkey_kong_country_3_dixie_kongs_double_trouble_intermediate.png",
+    "assets/Action/snes/donkey_kong_country_3_dixie_kongs_double_trouble_advanced.png"
    ]
   },
   {
@@ -819,15 +1095,15 @@
    ]
   },
   {
-   "game": "Hagane",
+   "game": "Hagane: The Final Conflict",
    "genre": "Action",
    "system": "snes",
-   "slug": "hagane",
-   "asset_base": "assets/Action/snes/hagane",
+   "slug": "hagane_the_final_conflict",
+   "asset_base": "assets/Action/snes/hagane_the_final_conflict",
    "assets": [
-    "assets/Action/snes/hagane_beginner.png",
-    "assets/Action/snes/hagane_intermediate.png",
-    "assets/Action/snes/hagane_advanced.png"
+    "assets/Action/snes/hagane_the_final_conflict_beginner.png",
+    "assets/Action/snes/hagane_the_final_conflict_intermediate.png",
+    "assets/Action/snes/hagane_the_final_conflict_advanced.png"
    ]
   },
   {
@@ -855,15 +1131,15 @@
    ]
   },
   {
-   "game": "Teenage Mutant Ninja Turtles IV",
+   "game": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
    "genre": "Action",
    "system": "snes",
-   "slug": "teenage_mutant_ninja_turtles_iv",
-   "asset_base": "assets/Action/snes/teenage_mutant_ninja_turtles_iv",
+   "slug": "teenage_mutant_ninja_turtles_iv_turtles_in_time",
+   "asset_base": "assets/Action/snes/teenage_mutant_ninja_turtles_iv_turtles_in_time",
    "assets": [
-    "assets/Action/snes/teenage_mutant_ninja_turtles_iv_beginner.png",
-    "assets/Action/snes/teenage_mutant_ninja_turtles_iv_intermediate.png",
-    "assets/Action/snes/teenage_mutant_ninja_turtles_iv_advanced.png"
+    "assets/Action/snes/teenage_mutant_ninja_turtles_iv_turtles_in_time_beginner.png",
+    "assets/Action/snes/teenage_mutant_ninja_turtles_iv_turtles_in_time_intermediate.png",
+    "assets/Action/snes/teenage_mutant_ninja_turtles_iv_turtles_in_time_advanced.png"
    ]
   },
   {
@@ -903,30 +1179,6 @@
    ]
   },
   {
-   "game": "Cybernator",
-   "genre": "Action",
-   "system": "snes",
-   "slug": "cybernator",
-   "asset_base": "assets/Action/snes/cybernator",
-   "assets": [
-    "assets/Action/snes/cybernator_beginner.png",
-    "assets/Action/snes/cybernator_intermediate.png",
-    "assets/Action/snes/cybernator_advanced.png"
-   ]
-  },
-  {
-   "game": "The Combatribes",
-   "genre": "Action",
-   "system": "snes",
-   "slug": "the_combatribes",
-   "asset_base": "assets/Action/snes/the_combatribes",
-   "assets": [
-    "assets/Action/snes/the_combatribes_beginner.png",
-    "assets/Action/snes/the_combatribes_intermediate.png",
-    "assets/Action/snes/the_combatribes_advanced.png"
-   ]
-  },
-  {
    "game": "Super Ghouls 'n Ghosts",
    "genre": "Action",
    "system": "snes",
@@ -939,39 +1191,27 @@
    ]
   },
   {
-   "game": "Space Megaforce",
+   "game": "Sparkster",
    "genre": "Action",
    "system": "snes",
-   "slug": "space_megaforce",
-   "asset_base": "assets/Action/snes/space_megaforce",
+   "slug": "sparkster",
+   "asset_base": "assets/Action/snes/sparkster",
    "assets": [
-    "assets/Action/snes/space_megaforce_beginner.png",
-    "assets/Action/snes/space_megaforce_intermediate.png",
-    "assets/Action/snes/space_megaforce_advanced.png"
+    "assets/Action/snes/sparkster_beginner.png",
+    "assets/Action/snes/sparkster_intermediate.png",
+    "assets/Action/snes/sparkster_advanced.png"
    ]
   },
   {
-   "game": "Axelay",
+   "game": "Zombies Ate My Neighbors",
    "genre": "Action",
    "system": "snes",
-   "slug": "axelay",
-   "asset_base": "assets/Action/snes/axelay",
+   "slug": "zombies_ate_my_neighbors",
+   "asset_base": "assets/Action/snes/zombies_ate_my_neighbors",
    "assets": [
-    "assets/Action/snes/axelay_beginner.png",
-    "assets/Action/snes/axelay_intermediate.png",
-    "assets/Action/snes/axelay_advanced.png"
-   ]
-  },
-  {
-   "game": "R-Type III",
-   "genre": "Action",
-   "system": "snes",
-   "slug": "rtype_iii",
-   "asset_base": "assets/Action/snes/rtype_iii",
-   "assets": [
-    "assets/Action/snes/rtype_iii_beginner.png",
-    "assets/Action/snes/rtype_iii_intermediate.png",
-    "assets/Action/snes/rtype_iii_advanced.png"
+    "assets/Action/snes/zombies_ate_my_neighbors_beginner.png",
+    "assets/Action/snes/zombies_ate_my_neighbors_intermediate.png",
+    "assets/Action/snes/zombies_ate_my_neighbors_advanced.png"
    ]
   },
   {
@@ -1899,15 +2139,15 @@
    ]
   },
   {
-   "game": "Gargoyle's Quest II",
+   "game": "Monster Lair",
    "genre": "Adventure",
    "system": "tg16",
-   "slug": "gargoyles_quest_ii",
-   "asset_base": "assets/Adventure/tg16/gargoyles_quest_ii",
+   "slug": "monster_lair",
+   "asset_base": "assets/Adventure/tg16/monster_lair",
    "assets": [
-    "assets/Adventure/tg16/gargoyles_quest_ii_beginner.png",
-    "assets/Adventure/tg16/gargoyles_quest_ii_intermediate.png",
-    "assets/Adventure/tg16/gargoyles_quest_ii_advanced.png"
+    "assets/Adventure/tg16/monster_lair_beginner.png",
+    "assets/Adventure/tg16/monster_lair_intermediate.png",
+    "assets/Adventure/tg16/monster_lair_advanced.png"
    ]
   },
   {
@@ -1935,15 +2175,15 @@
    ]
   },
   {
-   "game": "Landstalker",
+   "game": "Pirates! Gold",
    "genre": "Adventure",
    "system": "genesis",
-   "slug": "landstalker",
-   "asset_base": "assets/Adventure/genesis/landstalker",
+   "slug": "pirates_gold",
+   "asset_base": "assets/Adventure/genesis/pirates_gold",
    "assets": [
-    "assets/Adventure/genesis/landstalker_beginner.png",
-    "assets/Adventure/genesis/landstalker_intermediate.png",
-    "assets/Adventure/genesis/landstalker_advanced.png"
+    "assets/Adventure/genesis/pirates_gold_beginner.png",
+    "assets/Adventure/genesis/pirates_gold_intermediate.png",
+    "assets/Adventure/genesis/pirates_gold_advanced.png"
    ]
   },
   {
@@ -1959,15 +2199,15 @@
    ]
   },
   {
-   "game": "Crusader of Centy",
+   "game": "Monster World IV",
    "genre": "Adventure",
    "system": "genesis",
-   "slug": "crusader_of_centy",
-   "asset_base": "assets/Adventure/genesis/crusader_of_centy",
+   "slug": "monster_world_iv",
+   "asset_base": "assets/Adventure/genesis/monster_world_iv",
    "assets": [
-    "assets/Adventure/genesis/crusader_of_centy_beginner.png",
-    "assets/Adventure/genesis/crusader_of_centy_intermediate.png",
-    "assets/Adventure/genesis/crusader_of_centy_advanced.png"
+    "assets/Adventure/genesis/monster_world_iv_beginner.png",
+    "assets/Adventure/genesis/monster_world_iv_intermediate.png",
+    "assets/Adventure/genesis/monster_world_iv_advanced.png"
    ]
   },
   {
@@ -1983,15 +2223,15 @@
    ]
   },
   {
-   "game": "Monster World IV",
+   "game": "Landstalker",
    "genre": "Adventure",
    "system": "genesis",
-   "slug": "monster_world_iv",
-   "asset_base": "assets/Adventure/genesis/monster_world_iv",
+   "slug": "landstalker",
+   "asset_base": "assets/Adventure/genesis/landstalker",
    "assets": [
-    "assets/Adventure/genesis/monster_world_iv_beginner.png",
-    "assets/Adventure/genesis/monster_world_iv_intermediate.png",
-    "assets/Adventure/genesis/monster_world_iv_advanced.png"
+    "assets/Adventure/genesis/landstalker_beginner.png",
+    "assets/Adventure/genesis/landstalker_intermediate.png",
+    "assets/Adventure/genesis/landstalker_advanced.png"
    ]
   },
   {
@@ -2139,30 +2379,6 @@
    ]
   },
   {
-   "game": "Pirates! Gold",
-   "genre": "Adventure",
-   "system": "genesis",
-   "slug": "pirates_gold",
-   "asset_base": "assets/Adventure/genesis/pirates_gold",
-   "assets": [
-    "assets/Adventure/genesis/pirates_gold_beginner.png",
-    "assets/Adventure/genesis/pirates_gold_intermediate.png",
-    "assets/Adventure/genesis/pirates_gold_advanced.png"
-   ]
-  },
-  {
-   "game": "Another World",
-   "genre": "Adventure",
-   "system": "genesis",
-   "slug": "another_world",
-   "asset_base": "assets/Adventure/genesis/another_world",
-   "assets": [
-    "assets/Adventure/genesis/another_world_beginner.png",
-    "assets/Adventure/genesis/another_world_intermediate.png",
-    "assets/Adventure/genesis/another_world_advanced.png"
-   ]
-  },
-  {
    "game": "Cadash",
    "genre": "Adventure",
    "system": "genesis",
@@ -2175,6 +2391,270 @@
    ]
   },
   {
+   "game": "Starflight",
+   "genre": "Adventure",
+   "system": "genesis",
+   "slug": "starflight",
+   "asset_base": "assets/Adventure/genesis/starflight",
+   "assets": [
+    "assets/Adventure/genesis/starflight_beginner.png",
+    "assets/Adventure/genesis/starflight_intermediate.png",
+    "assets/Adventure/genesis/starflight_advanced.png"
+   ]
+  },
+  {
+   "game": "Crusader of Centy",
+   "genre": "Adventure",
+   "system": "genesis",
+   "slug": "crusader_of_centy",
+   "asset_base": "assets/Adventure/genesis/crusader_of_centy",
+   "assets": [
+    "assets/Adventure/genesis/crusader_of_centy_beginner.png",
+    "assets/Adventure/genesis/crusader_of_centy_intermediate.png",
+    "assets/Adventure/genesis/crusader_of_centy_advanced.png"
+   ]
+  },
+  {
+   "game": "Zillion",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "zillion",
+   "asset_base": "assets/Adventure/sms/zillion",
+   "assets": [
+    "assets/Adventure/sms/zillion_beginner.png",
+    "assets/Adventure/sms/zillion_intermediate.png",
+    "assets/Adventure/sms/zillion_advanced.png"
+   ]
+  },
+  {
+   "game": "Zillion II: The Tri Formation",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "zillion_ii_the_tri_formation",
+   "asset_base": "assets/Adventure/sms/zillion_ii_the_tri_formation",
+   "assets": [
+    "assets/Adventure/sms/zillion_ii_the_tri_formation_beginner.png",
+    "assets/Adventure/sms/zillion_ii_the_tri_formation_intermediate.png",
+    "assets/Adventure/sms/zillion_ii_the_tri_formation_advanced.png"
+   ]
+  },
+  {
+   "game": "Lord of the Sword",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "lord_of_the_sword",
+   "asset_base": "assets/Adventure/sms/lord_of_the_sword",
+   "assets": [
+    "assets/Adventure/sms/lord_of_the_sword_beginner.png",
+    "assets/Adventure/sms/lord_of_the_sword_intermediate.png",
+    "assets/Adventure/sms/lord_of_the_sword_advanced.png"
+   ]
+  },
+  {
+   "game": "Vampire: Master of Darkness",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "vampire_master_of_darkness",
+   "asset_base": "assets/Adventure/sms/vampire_master_of_darkness",
+   "assets": [
+    "assets/Adventure/sms/vampire_master_of_darkness_beginner.png",
+    "assets/Adventure/sms/vampire_master_of_darkness_intermediate.png",
+    "assets/Adventure/sms/vampire_master_of_darkness_advanced.png"
+   ]
+  },
+  {
+   "game": "Streets of Rage",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "streets_of_rage",
+   "asset_base": "assets/Adventure/sms/streets_of_rage",
+   "assets": [
+    "assets/Adventure/sms/streets_of_rage_beginner.png",
+    "assets/Adventure/sms/streets_of_rage_intermediate.png",
+    "assets/Adventure/sms/streets_of_rage_advanced.png"
+   ]
+  },
+  {
+   "game": "Streets of Rage 2",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "streets_of_rage_2",
+   "asset_base": "assets/Adventure/sms/streets_of_rage_2",
+   "assets": [
+    "assets/Adventure/sms/streets_of_rage_2_beginner.png",
+    "assets/Adventure/sms/streets_of_rage_2_intermediate.png",
+    "assets/Adventure/sms/streets_of_rage_2_advanced.png"
+   ]
+  },
+  {
+   "game": "Golden Axe",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "golden_axe",
+   "asset_base": "assets/Adventure/sms/golden_axe",
+   "assets": [
+    "assets/Adventure/sms/golden_axe_beginner.png",
+    "assets/Adventure/sms/golden_axe_intermediate.png",
+    "assets/Adventure/sms/golden_axe_advanced.png"
+   ]
+  },
+  {
+   "game": "Ninja Gaiden",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "ninja_gaiden",
+   "asset_base": "assets/Adventure/sms/ninja_gaiden",
+   "assets": [
+    "assets/Adventure/sms/ninja_gaiden_beginner.png",
+    "assets/Adventure/sms/ninja_gaiden_intermediate.png",
+    "assets/Adventure/sms/ninja_gaiden_advanced.png"
+   ]
+  },
+  {
+   "game": "Jurassic Park",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "jurassic_park",
+   "asset_base": "assets/Adventure/sms/jurassic_park",
+   "assets": [
+    "assets/Adventure/sms/jurassic_park_beginner.png",
+    "assets/Adventure/sms/jurassic_park_intermediate.png",
+    "assets/Adventure/sms/jurassic_park_advanced.png"
+   ]
+  },
+  {
+   "game": "Star Wars",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "star_wars",
+   "asset_base": "assets/Adventure/sms/star_wars",
+   "assets": [
+    "assets/Adventure/sms/star_wars_beginner.png",
+    "assets/Adventure/sms/star_wars_intermediate.png",
+    "assets/Adventure/sms/star_wars_advanced.png"
+   ]
+  },
+  {
+   "game": "Michael Jackson's Moonwalker",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "michael_jacksons_moonwalker",
+   "asset_base": "assets/Adventure/sms/michael_jacksons_moonwalker",
+   "assets": [
+    "assets/Adventure/sms/michael_jacksons_moonwalker_beginner.png",
+    "assets/Adventure/sms/michael_jacksons_moonwalker_intermediate.png",
+    "assets/Adventure/sms/michael_jacksons_moonwalker_advanced.png"
+   ]
+  },
+  {
+   "game": "Batman Returns",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "batman_returns",
+   "asset_base": "assets/Adventure/sms/batman_returns",
+   "assets": [
+    "assets/Adventure/sms/batman_returns_beginner.png",
+    "assets/Adventure/sms/batman_returns_intermediate.png",
+    "assets/Adventure/sms/batman_returns_advanced.png"
+   ]
+  },
+  {
+   "game": "Alien 3",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "alien_3",
+   "asset_base": "assets/Adventure/sms/alien_3",
+   "assets": [
+    "assets/Adventure/sms/alien_3_beginner.png",
+    "assets/Adventure/sms/alien_3_intermediate.png",
+    "assets/Adventure/sms/alien_3_advanced.png"
+   ]
+  },
+  {
+   "game": "Indiana Jones and the Last Crusade",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "indiana_jones_and_the_last_crusade",
+   "asset_base": "assets/Adventure/sms/indiana_jones_and_the_last_crusade",
+   "assets": [
+    "assets/Adventure/sms/indiana_jones_and_the_last_crusade_beginner.png",
+    "assets/Adventure/sms/indiana_jones_and_the_last_crusade_intermediate.png",
+    "assets/Adventure/sms/indiana_jones_and_the_last_crusade_advanced.png"
+   ]
+  },
+  {
+   "game": "Spider-Man vs. The Kingpin",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "spiderman_vs_the_kingpin",
+   "asset_base": "assets/Adventure/sms/spiderman_vs_the_kingpin",
+   "assets": [
+    "assets/Adventure/sms/spiderman_vs_the_kingpin_beginner.png",
+    "assets/Adventure/sms/spiderman_vs_the_kingpin_intermediate.png",
+    "assets/Adventure/sms/spiderman_vs_the_kingpin_advanced.png"
+   ]
+  },
+  {
+   "game": "The Addams Family",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "the_addams_family",
+   "asset_base": "assets/Adventure/sms/the_addams_family",
+   "assets": [
+    "assets/Adventure/sms/the_addams_family_beginner.png",
+    "assets/Adventure/sms/the_addams_family_intermediate.png",
+    "assets/Adventure/sms/the_addams_family_advanced.png"
+   ]
+  },
+  {
+   "game": "The Flintstones",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "the_flintstones",
+   "asset_base": "assets/Adventure/sms/the_flintstones",
+   "assets": [
+    "assets/Adventure/sms/the_flintstones_beginner.png",
+    "assets/Adventure/sms/the_flintstones_intermediate.png",
+    "assets/Adventure/sms/the_flintstones_advanced.png"
+   ]
+  },
+  {
+   "game": "The Lion King",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "the_lion_king",
+   "asset_base": "assets/Adventure/sms/the_lion_king",
+   "assets": [
+    "assets/Adventure/sms/the_lion_king_beginner.png",
+    "assets/Adventure/sms/the_lion_king_intermediate.png",
+    "assets/Adventure/sms/the_lion_king_advanced.png"
+   ]
+  },
+  {
+   "game": "Vigilante",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "vigilante",
+   "asset_base": "assets/Adventure/sms/vigilante",
+   "assets": [
+    "assets/Adventure/sms/vigilante_beginner.png",
+    "assets/Adventure/sms/vigilante_intermediate.png",
+    "assets/Adventure/sms/vigilante_advanced.png"
+   ]
+  },
+  {
+   "game": "Rastan",
+   "genre": "Adventure",
+   "system": "sms",
+   "slug": "rastan",
+   "asset_base": "assets/Adventure/sms/rastan",
+   "assets": [
+    "assets/Adventure/sms/rastan_beginner.png",
+    "assets/Adventure/sms/rastan_intermediate.png",
+    "assets/Adventure/sms/rastan_advanced.png"
+   ]
+  },
+  {
    "game": "The Legend of Zelda: A Link to the Past",
    "genre": "Adventure",
    "system": "snes",
@@ -2184,42 +2664,6 @@
     "assets/Adventure/snes/the_legend_of_zelda_a_link_to_the_past_beginner.png",
     "assets/Adventure/snes/the_legend_of_zelda_a_link_to_the_past_intermediate.png",
     "assets/Adventure/snes/the_legend_of_zelda_a_link_to_the_past_advanced.png"
-   ]
-  },
-  {
-   "game": "Super Metroid",
-   "genre": "Adventure",
-   "system": "snes",
-   "slug": "super_metroid",
-   "asset_base": "assets/Adventure/snes/super_metroid",
-   "assets": [
-    "assets/Adventure/snes/super_metroid_beginner.png",
-    "assets/Adventure/snes/super_metroid_intermediate.png",
-    "assets/Adventure/snes/super_metroid_advanced.png"
-   ]
-  },
-  {
-   "game": "Super Mario RPG",
-   "genre": "Adventure",
-   "system": "snes",
-   "slug": "super_mario_rpg",
-   "asset_base": "assets/Adventure/snes/super_mario_rpg",
-   "assets": [
-    "assets/Adventure/snes/super_mario_rpg_beginner.png",
-    "assets/Adventure/snes/super_mario_rpg_intermediate.png",
-    "assets/Adventure/snes/super_mario_rpg_advanced.png"
-   ]
-  },
-  {
-   "game": "Secret of Mana",
-   "genre": "Adventure",
-   "system": "snes",
-   "slug": "secret_of_mana",
-   "asset_base": "assets/Adventure/snes/secret_of_mana",
-   "assets": [
-    "assets/Adventure/snes/secret_of_mana_beginner.png",
-    "assets/Adventure/snes/secret_of_mana_intermediate.png",
-    "assets/Adventure/snes/secret_of_mana_advanced.png"
    ]
   },
   {
@@ -2271,27 +2715,51 @@
    ]
   },
   {
-   "game": "Another World",
+   "game": "The Lost Vikings",
    "genre": "Adventure",
    "system": "snes",
-   "slug": "another_world",
-   "asset_base": "assets/Adventure/snes/another_world",
+   "slug": "the_lost_vikings",
+   "asset_base": "assets/Adventure/snes/the_lost_vikings",
    "assets": [
-    "assets/Adventure/snes/another_world_beginner.png",
-    "assets/Adventure/snes/another_world_intermediate.png",
-    "assets/Adventure/snes/another_world_advanced.png"
+    "assets/Adventure/snes/the_lost_vikings_beginner.png",
+    "assets/Adventure/snes/the_lost_vikings_intermediate.png",
+    "assets/Adventure/snes/the_lost_vikings_advanced.png"
    ]
   },
   {
-   "game": "Flashback",
+   "game": "The Lost Vikings II",
    "genre": "Adventure",
    "system": "snes",
-   "slug": "flashback",
-   "asset_base": "assets/Adventure/snes/flashback",
+   "slug": "the_lost_vikings_ii",
+   "asset_base": "assets/Adventure/snes/the_lost_vikings_ii",
    "assets": [
-    "assets/Adventure/snes/flashback_beginner.png",
-    "assets/Adventure/snes/flashback_intermediate.png",
-    "assets/Adventure/snes/flashback_advanced.png"
+    "assets/Adventure/snes/the_lost_vikings_ii_beginner.png",
+    "assets/Adventure/snes/the_lost_vikings_ii_intermediate.png",
+    "assets/Adventure/snes/the_lost_vikings_ii_advanced.png"
+   ]
+  },
+  {
+   "game": "Flashback: The Quest for Identity",
+   "genre": "Adventure",
+   "system": "snes",
+   "slug": "flashback_the_quest_for_identity",
+   "asset_base": "assets/Adventure/snes/flashback_the_quest_for_identity",
+   "assets": [
+    "assets/Adventure/snes/flashback_the_quest_for_identity_beginner.png",
+    "assets/Adventure/snes/flashback_the_quest_for_identity_intermediate.png",
+    "assets/Adventure/snes/flashback_the_quest_for_identity_advanced.png"
+   ]
+  },
+  {
+   "game": "Out of This World",
+   "genre": "Adventure",
+   "system": "snes",
+   "slug": "out_of_this_world",
+   "asset_base": "assets/Adventure/snes/out_of_this_world",
+   "assets": [
+    "assets/Adventure/snes/out_of_this_world_beginner.png",
+    "assets/Adventure/snes/out_of_this_world_intermediate.png",
+    "assets/Adventure/snes/out_of_this_world_advanced.png"
    ]
   },
   {
@@ -2319,30 +2787,6 @@
    ]
   },
   {
-   "game": "The Lost Vikings",
-   "genre": "Adventure",
-   "system": "snes",
-   "slug": "the_lost_vikings",
-   "asset_base": "assets/Adventure/snes/the_lost_vikings",
-   "assets": [
-    "assets/Adventure/snes/the_lost_vikings_beginner.png",
-    "assets/Adventure/snes/the_lost_vikings_intermediate.png",
-    "assets/Adventure/snes/the_lost_vikings_advanced.png"
-   ]
-  },
-  {
-   "game": "The Lost Vikings 2",
-   "genre": "Adventure",
-   "system": "snes",
-   "slug": "the_lost_vikings_2",
-   "asset_base": "assets/Adventure/snes/the_lost_vikings_2",
-   "assets": [
-    "assets/Adventure/snes/the_lost_vikings_2_beginner.png",
-    "assets/Adventure/snes/the_lost_vikings_2_intermediate.png",
-    "assets/Adventure/snes/the_lost_vikings_2_advanced.png"
-   ]
-  },
-  {
    "game": "Goof Troop",
    "genre": "Adventure",
    "system": "snes",
@@ -2355,51 +2799,87 @@
    ]
   },
   {
-   "game": "Hook",
+   "game": "Equinox",
    "genre": "Adventure",
    "system": "snes",
-   "slug": "hook",
-   "asset_base": "assets/Adventure/snes/hook",
+   "slug": "equinox",
+   "asset_base": "assets/Adventure/snes/equinox",
    "assets": [
-    "assets/Adventure/snes/hook_beginner.png",
-    "assets/Adventure/snes/hook_intermediate.png",
-    "assets/Adventure/snes/hook_advanced.png"
+    "assets/Adventure/snes/equinox_beginner.png",
+    "assets/Adventure/snes/equinox_intermediate.png",
+    "assets/Adventure/snes/equinox_advanced.png"
    ]
   },
   {
-   "game": "Indiana Jones' Greatest Adventures",
+   "game": "Brain Lord",
    "genre": "Adventure",
    "system": "snes",
-   "slug": "indiana_jones_greatest_adventures",
-   "asset_base": "assets/Adventure/snes/indiana_jones_greatest_adventures",
+   "slug": "brain_lord",
+   "asset_base": "assets/Adventure/snes/brain_lord",
    "assets": [
-    "assets/Adventure/snes/indiana_jones_greatest_adventures_beginner.png",
-    "assets/Adventure/snes/indiana_jones_greatest_adventures_intermediate.png",
-    "assets/Adventure/snes/indiana_jones_greatest_adventures_advanced.png"
+    "assets/Adventure/snes/brain_lord_beginner.png",
+    "assets/Adventure/snes/brain_lord_intermediate.png",
+    "assets/Adventure/snes/brain_lord_advanced.png"
    ]
   },
   {
-   "game": "Aladdin",
+   "game": "Young Merlin",
    "genre": "Adventure",
    "system": "snes",
-   "slug": "aladdin",
-   "asset_base": "assets/Adventure/snes/aladdin",
+   "slug": "young_merlin",
+   "asset_base": "assets/Adventure/snes/young_merlin",
    "assets": [
-    "assets/Adventure/snes/aladdin_beginner.png",
-    "assets/Adventure/snes/aladdin_intermediate.png",
-    "assets/Adventure/snes/aladdin_advanced.png"
+    "assets/Adventure/snes/young_merlin_beginner.png",
+    "assets/Adventure/snes/young_merlin_intermediate.png",
+    "assets/Adventure/snes/young_merlin_advanced.png"
    ]
   },
   {
-   "game": "The Lion King",
+   "game": "Nosferatu",
    "genre": "Adventure",
    "system": "snes",
-   "slug": "the_lion_king",
-   "asset_base": "assets/Adventure/snes/the_lion_king",
+   "slug": "nosferatu",
+   "asset_base": "assets/Adventure/snes/nosferatu",
    "assets": [
-    "assets/Adventure/snes/the_lion_king_beginner.png",
-    "assets/Adventure/snes/the_lion_king_intermediate.png",
-    "assets/Adventure/snes/the_lion_king_advanced.png"
+    "assets/Adventure/snes/nosferatu_beginner.png",
+    "assets/Adventure/snes/nosferatu_intermediate.png",
+    "assets/Adventure/snes/nosferatu_advanced.png"
+   ]
+  },
+  {
+   "game": "The Legend of the Mystical Ninja",
+   "genre": "Adventure",
+   "system": "snes",
+   "slug": "the_legend_of_the_mystical_ninja",
+   "asset_base": "assets/Adventure/snes/the_legend_of_the_mystical_ninja",
+   "assets": [
+    "assets/Adventure/snes/the_legend_of_the_mystical_ninja_beginner.png",
+    "assets/Adventure/snes/the_legend_of_the_mystical_ninja_intermediate.png",
+    "assets/Adventure/snes/the_legend_of_the_mystical_ninja_advanced.png"
+   ]
+  },
+  {
+   "game": "Super Adventure Island II",
+   "genre": "Adventure",
+   "system": "snes",
+   "slug": "super_adventure_island_ii",
+   "asset_base": "assets/Adventure/snes/super_adventure_island_ii",
+   "assets": [
+    "assets/Adventure/snes/super_adventure_island_ii_beginner.png",
+    "assets/Adventure/snes/super_adventure_island_ii_intermediate.png",
+    "assets/Adventure/snes/super_adventure_island_ii_advanced.png"
+   ]
+  },
+  {
+   "game": "Alcahest",
+   "genre": "Adventure",
+   "system": "snes",
+   "slug": "alcahest",
+   "asset_base": "assets/Adventure/snes/alcahest",
+   "assets": [
+    "assets/Adventure/snes/alcahest_beginner.png",
+    "assets/Adventure/snes/alcahest_intermediate.png",
+    "assets/Adventure/snes/alcahest_advanced.png"
    ]
   },
   {
@@ -3315,27 +3795,27 @@
    ]
   },
   {
-   "game": "Shiryu Fushigi no Ryu",
+   "game": "Dragon Slayer: The Legend of Heroes",
    "genre": "RPG",
    "system": "tg16",
-   "slug": "shiryu_fushigi_no_ryu",
-   "asset_base": "assets/RPG/tg16/shiryu_fushigi_no_ryu",
+   "slug": "dragon_slayer_the_legend_of_heroes",
+   "asset_base": "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes",
    "assets": [
-    "assets/RPG/tg16/shiryu_fushigi_no_ryu_beginner.png",
-    "assets/RPG/tg16/shiryu_fushigi_no_ryu_intermediate.png",
-    "assets/RPG/tg16/shiryu_fushigi_no_ryu_advanced.png"
+    "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes_beginner.png",
+    "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes_intermediate.png",
+    "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes_advanced.png"
    ]
   },
   {
-   "game": "Sorcerian",
+   "game": "Might and Magic III: Isles of Terra",
    "genre": "RPG",
    "system": "tg16",
-   "slug": "sorcerian",
-   "asset_base": "assets/RPG/tg16/sorcerian",
+   "slug": "might_and_magic_iii_isles_of_terra",
+   "asset_base": "assets/RPG/tg16/might_and_magic_iii_isles_of_terra",
    "assets": [
-    "assets/RPG/tg16/sorcerian_beginner.png",
-    "assets/RPG/tg16/sorcerian_intermediate.png",
-    "assets/RPG/tg16/sorcerian_advanced.png"
+    "assets/RPG/tg16/might_and_magic_iii_isles_of_terra_beginner.png",
+    "assets/RPG/tg16/might_and_magic_iii_isles_of_terra_intermediate.png",
+    "assets/RPG/tg16/might_and_magic_iii_isles_of_terra_advanced.png"
    ]
   },
   {
@@ -3363,27 +3843,15 @@
    ]
   },
   {
-   "game": "Digital Comic Monsters",
+   "game": "Exile",
    "genre": "RPG",
    "system": "tg16",
-   "slug": "digital_comic_monsters",
-   "asset_base": "assets/RPG/tg16/digital_comic_monsters",
+   "slug": "exile",
+   "asset_base": "assets/RPG/tg16/exile",
    "assets": [
-    "assets/RPG/tg16/digital_comic_monsters_beginner.png",
-    "assets/RPG/tg16/digital_comic_monsters_intermediate.png",
-    "assets/RPG/tg16/digital_comic_monsters_advanced.png"
-   ]
-  },
-  {
-   "game": "Phantasy Star IV",
-   "genre": "RPG",
-   "system": "genesis",
-   "slug": "phantasy_star_iv",
-   "asset_base": "assets/RPG/genesis/phantasy_star_iv",
-   "assets": [
-    "assets/RPG/genesis/phantasy_star_iv_beginner.png",
-    "assets/RPG/genesis/phantasy_star_iv_intermediate.png",
-    "assets/RPG/genesis/phantasy_star_iv_advanced.png"
+    "assets/RPG/tg16/exile_beginner.png",
+    "assets/RPG/tg16/exile_intermediate.png",
+    "assets/RPG/tg16/exile_advanced.png"
    ]
   },
   {
@@ -3396,6 +3864,18 @@
     "assets/RPG/genesis/phantasy_star_ii_beginner.png",
     "assets/RPG/genesis/phantasy_star_ii_intermediate.png",
     "assets/RPG/genesis/phantasy_star_ii_advanced.png"
+   ]
+  },
+  {
+   "game": "Phantasy Star IV",
+   "genre": "RPG",
+   "system": "genesis",
+   "slug": "phantasy_star_iv",
+   "asset_base": "assets/RPG/genesis/phantasy_star_iv",
+   "assets": [
+    "assets/RPG/genesis/phantasy_star_iv_beginner.png",
+    "assets/RPG/genesis/phantasy_star_iv_intermediate.png",
+    "assets/RPG/genesis/phantasy_star_iv_advanced.png"
    ]
   },
   {
@@ -3435,15 +3915,15 @@
    ]
   },
   {
-   "game": "Shining in the Darkness",
+   "game": "Fatal Labyrinth",
    "genre": "RPG",
    "system": "genesis",
-   "slug": "shining_in_the_darkness",
-   "asset_base": "assets/RPG/genesis/shining_in_the_darkness",
+   "slug": "fatal_labyrinth",
+   "asset_base": "assets/RPG/genesis/fatal_labyrinth",
    "assets": [
-    "assets/RPG/genesis/shining_in_the_darkness_beginner.png",
-    "assets/RPG/genesis/shining_in_the_darkness_intermediate.png",
-    "assets/RPG/genesis/shining_in_the_darkness_advanced.png"
+    "assets/RPG/genesis/fatal_labyrinth_beginner.png",
+    "assets/RPG/genesis/fatal_labyrinth_intermediate.png",
+    "assets/RPG/genesis/fatal_labyrinth_advanced.png"
    ]
   },
   {
@@ -3567,15 +4047,15 @@
    ]
   },
   {
-   "game": "Might and Magic III",
+   "game": "Shining in the Darkness",
    "genre": "RPG",
    "system": "genesis",
-   "slug": "might_and_magic_iii",
-   "asset_base": "assets/RPG/genesis/might_and_magic_iii",
+   "slug": "shining_in_the_darkness",
+   "asset_base": "assets/RPG/genesis/shining_in_the_darkness",
    "assets": [
-    "assets/RPG/genesis/might_and_magic_iii_beginner.png",
-    "assets/RPG/genesis/might_and_magic_iii_intermediate.png",
-    "assets/RPG/genesis/might_and_magic_iii_advanced.png"
+    "assets/RPG/genesis/shining_in_the_darkness_beginner.png",
+    "assets/RPG/genesis/shining_in_the_darkness_intermediate.png",
+    "assets/RPG/genesis/shining_in_the_darkness_advanced.png"
    ]
   },
   {
@@ -3591,15 +4071,15 @@
    ]
   },
   {
-   "game": "Fatal Labyrinth",
+   "game": "Might and Magic II",
    "genre": "RPG",
    "system": "genesis",
-   "slug": "fatal_labyrinth",
-   "asset_base": "assets/RPG/genesis/fatal_labyrinth",
+   "slug": "might_and_magic_ii",
+   "asset_base": "assets/RPG/genesis/might_and_magic_ii",
    "assets": [
-    "assets/RPG/genesis/fatal_labyrinth_beginner.png",
-    "assets/RPG/genesis/fatal_labyrinth_intermediate.png",
-    "assets/RPG/genesis/fatal_labyrinth_advanced.png"
+    "assets/RPG/genesis/might_and_magic_ii_beginner.png",
+    "assets/RPG/genesis/might_and_magic_ii_intermediate.png",
+    "assets/RPG/genesis/might_and_magic_ii_advanced.png"
    ]
   },
   {
@@ -3615,6 +4095,246 @@
    ]
   },
   {
+   "game": "Phantasy Star",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "phantasy_star",
+   "asset_base": "assets/RPG/sms/phantasy_star",
+   "assets": [
+    "assets/RPG/sms/phantasy_star_beginner.png",
+    "assets/RPG/sms/phantasy_star_intermediate.png",
+    "assets/RPG/sms/phantasy_star_advanced.png"
+   ]
+  },
+  {
+   "game": "Ys: The Vanished Omens",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "ys_the_vanished_omens",
+   "asset_base": "assets/RPG/sms/ys_the_vanished_omens",
+   "assets": [
+    "assets/RPG/sms/ys_the_vanished_omens_beginner.png",
+    "assets/RPG/sms/ys_the_vanished_omens_intermediate.png",
+    "assets/RPG/sms/ys_the_vanished_omens_advanced.png"
+   ]
+  },
+  {
+   "game": "Miracle Warriors: Seal of the Dark Lord",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "miracle_warriors_seal_of_the_dark_lord",
+   "asset_base": "assets/RPG/sms/miracle_warriors_seal_of_the_dark_lord",
+   "assets": [
+    "assets/RPG/sms/miracle_warriors_seal_of_the_dark_lord_beginner.png",
+    "assets/RPG/sms/miracle_warriors_seal_of_the_dark_lord_intermediate.png",
+    "assets/RPG/sms/miracle_warriors_seal_of_the_dark_lord_advanced.png"
+   ]
+  },
+  {
+   "game": "Ultima IV: Quest of the Avatar",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "ultima_iv_quest_of_the_avatar",
+   "asset_base": "assets/RPG/sms/ultima_iv_quest_of_the_avatar",
+   "assets": [
+    "assets/RPG/sms/ultima_iv_quest_of_the_avatar_beginner.png",
+    "assets/RPG/sms/ultima_iv_quest_of_the_avatar_intermediate.png",
+    "assets/RPG/sms/ultima_iv_quest_of_the_avatar_advanced.png"
+   ]
+  },
+  {
+   "game": "SpellCaster",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "spellcaster",
+   "asset_base": "assets/RPG/sms/spellcaster",
+   "assets": [
+    "assets/RPG/sms/spellcaster_beginner.png",
+    "assets/RPG/sms/spellcaster_intermediate.png",
+    "assets/RPG/sms/spellcaster_advanced.png"
+   ]
+  },
+  {
+   "game": "Dragon Crystal",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "dragon_crystal",
+   "asset_base": "assets/RPG/sms/dragon_crystal",
+   "assets": [
+    "assets/RPG/sms/dragon_crystal_beginner.png",
+    "assets/RPG/sms/dragon_crystal_intermediate.png",
+    "assets/RPG/sms/dragon_crystal_advanced.png"
+   ]
+  },
+  {
+   "game": "Golvellius: Valley of Doom",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "golvellius_valley_of_doom",
+   "asset_base": "assets/RPG/sms/golvellius_valley_of_doom",
+   "assets": [
+    "assets/RPG/sms/golvellius_valley_of_doom_beginner.png",
+    "assets/RPG/sms/golvellius_valley_of_doom_intermediate.png",
+    "assets/RPG/sms/golvellius_valley_of_doom_advanced.png"
+   ]
+  },
+  {
+   "game": "Golden Axe Warrior",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "golden_axe_warrior",
+   "asset_base": "assets/RPG/sms/golden_axe_warrior",
+   "assets": [
+    "assets/RPG/sms/golden_axe_warrior_beginner.png",
+    "assets/RPG/sms/golden_axe_warrior_intermediate.png",
+    "assets/RPG/sms/golden_axe_warrior_advanced.png"
+   ]
+  },
+  {
+   "game": "Wonder Boy in Monster Land",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "wonder_boy_in_monster_land",
+   "asset_base": "assets/RPG/sms/wonder_boy_in_monster_land",
+   "assets": [
+    "assets/RPG/sms/wonder_boy_in_monster_land_beginner.png",
+    "assets/RPG/sms/wonder_boy_in_monster_land_intermediate.png",
+    "assets/RPG/sms/wonder_boy_in_monster_land_advanced.png"
+   ]
+  },
+  {
+   "game": "Wonder Boy in Monster World",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "wonder_boy_in_monster_world",
+   "asset_base": "assets/RPG/sms/wonder_boy_in_monster_world",
+   "assets": [
+    "assets/RPG/sms/wonder_boy_in_monster_world_beginner.png",
+    "assets/RPG/sms/wonder_boy_in_monster_world_intermediate.png",
+    "assets/RPG/sms/wonder_boy_in_monster_world_advanced.png"
+   ]
+  },
+  {
+   "game": "Kenseiden",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "kenseiden",
+   "asset_base": "assets/RPG/sms/kenseiden",
+   "assets": [
+    "assets/RPG/sms/kenseiden_beginner.png",
+    "assets/RPG/sms/kenseiden_intermediate.png",
+    "assets/RPG/sms/kenseiden_advanced.png"
+   ]
+  },
+  {
+   "game": "Danan: The Jungle Fighter",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "danan_the_jungle_fighter",
+   "asset_base": "assets/RPG/sms/danan_the_jungle_fighter",
+   "assets": [
+    "assets/RPG/sms/danan_the_jungle_fighter_beginner.png",
+    "assets/RPG/sms/danan_the_jungle_fighter_intermediate.png",
+    "assets/RPG/sms/danan_the_jungle_fighter_advanced.png"
+   ]
+  },
+  {
+   "game": "Gain Ground",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "gain_ground",
+   "asset_base": "assets/RPG/sms/gain_ground",
+   "assets": [
+    "assets/RPG/sms/gain_ground_beginner.png",
+    "assets/RPG/sms/gain_ground_intermediate.png",
+    "assets/RPG/sms/gain_ground_advanced.png"
+   ]
+  },
+  {
+   "game": "Heroes of the Lance",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "heroes_of_the_lance",
+   "asset_base": "assets/RPG/sms/heroes_of_the_lance",
+   "assets": [
+    "assets/RPG/sms/heroes_of_the_lance_beginner.png",
+    "assets/RPG/sms/heroes_of_the_lance_intermediate.png",
+    "assets/RPG/sms/heroes_of_the_lance_advanced.png"
+   ]
+  },
+  {
+   "game": "Populous",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "populous",
+   "asset_base": "assets/RPG/sms/populous",
+   "assets": [
+    "assets/RPG/sms/populous_beginner.png",
+    "assets/RPG/sms/populous_intermediate.png",
+    "assets/RPG/sms/populous_advanced.png"
+   ]
+  },
+  {
+   "game": "Rampart",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "rampart",
+   "asset_base": "assets/RPG/sms/rampart",
+   "assets": [
+    "assets/RPG/sms/rampart_beginner.png",
+    "assets/RPG/sms/rampart_intermediate.png",
+    "assets/RPG/sms/rampart_advanced.png"
+   ]
+  },
+  {
+   "game": "Haja no Fuuin",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "haja_no_fuuin",
+   "asset_base": "assets/RPG/sms/haja_no_fuuin",
+   "assets": [
+    "assets/RPG/sms/haja_no_fuuin_beginner.png",
+    "assets/RPG/sms/haja_no_fuuin_intermediate.png",
+    "assets/RPG/sms/haja_no_fuuin_advanced.png"
+   ]
+  },
+  {
+   "game": "Makai Retsuden",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "makai_retsuden",
+   "asset_base": "assets/RPG/sms/makai_retsuden",
+   "assets": [
+    "assets/RPG/sms/makai_retsuden_beginner.png",
+    "assets/RPG/sms/makai_retsuden_intermediate.png",
+    "assets/RPG/sms/makai_retsuden_advanced.png"
+   ]
+  },
+  {
+   "game": "Kujaku Ou",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "kujaku_ou",
+   "asset_base": "assets/RPG/sms/kujaku_ou",
+   "assets": [
+    "assets/RPG/sms/kujaku_ou_beginner.png",
+    "assets/RPG/sms/kujaku_ou_intermediate.png",
+    "assets/RPG/sms/kujaku_ou_advanced.png"
+   ]
+  },
+  {
+   "game": "Gauntlet",
+   "genre": "RPG",
+   "system": "sms",
+   "slug": "gauntlet",
+   "asset_base": "assets/RPG/sms/gauntlet",
+   "assets": [
+    "assets/RPG/sms/gauntlet_beginner.png",
+    "assets/RPG/sms/gauntlet_intermediate.png",
+    "assets/RPG/sms/gauntlet_advanced.png"
+   ]
+  },
+  {
    "game": "Chrono Trigger",
    "genre": "RPG",
    "system": "snes",
@@ -3624,6 +4344,30 @@
     "assets/RPG/snes/chrono_trigger_beginner.png",
     "assets/RPG/snes/chrono_trigger_intermediate.png",
     "assets/RPG/snes/chrono_trigger_advanced.png"
+   ]
+  },
+  {
+   "game": "Final Fantasy IV",
+   "genre": "RPG",
+   "system": "snes",
+   "slug": "final_fantasy_iv",
+   "asset_base": "assets/RPG/snes/final_fantasy_iv",
+   "assets": [
+    "assets/RPG/snes/final_fantasy_iv_beginner.png",
+    "assets/RPG/snes/final_fantasy_iv_intermediate.png",
+    "assets/RPG/snes/final_fantasy_iv_advanced.png"
+   ]
+  },
+  {
+   "game": "Final Fantasy V",
+   "genre": "RPG",
+   "system": "snes",
+   "slug": "final_fantasy_v",
+   "asset_base": "assets/RPG/snes/final_fantasy_v",
+   "assets": [
+    "assets/RPG/snes/final_fantasy_v_beginner.png",
+    "assets/RPG/snes/final_fantasy_v_intermediate.png",
+    "assets/RPG/snes/final_fantasy_v_advanced.png"
    ]
   },
   {
@@ -3651,27 +4395,15 @@
    ]
   },
   {
-   "game": "Super Mario RPG",
+   "game": "Super Mario RPG: Legend of the Seven Stars",
    "genre": "RPG",
    "system": "snes",
-   "slug": "super_mario_rpg",
-   "asset_base": "assets/RPG/snes/super_mario_rpg",
+   "slug": "super_mario_rpg_legend_of_the_seven_stars",
+   "asset_base": "assets/RPG/snes/super_mario_rpg_legend_of_the_seven_stars",
    "assets": [
-    "assets/RPG/snes/super_mario_rpg_beginner.png",
-    "assets/RPG/snes/super_mario_rpg_intermediate.png",
-    "assets/RPG/snes/super_mario_rpg_advanced.png"
-   ]
-  },
-  {
-   "game": "Final Fantasy IV",
-   "genre": "RPG",
-   "system": "snes",
-   "slug": "final_fantasy_iv",
-   "asset_base": "assets/RPG/snes/final_fantasy_iv",
-   "assets": [
-    "assets/RPG/snes/final_fantasy_iv_beginner.png",
-    "assets/RPG/snes/final_fantasy_iv_intermediate.png",
-    "assets/RPG/snes/final_fantasy_iv_advanced.png"
+    "assets/RPG/snes/super_mario_rpg_legend_of_the_seven_stars_beginner.png",
+    "assets/RPG/snes/super_mario_rpg_legend_of_the_seven_stars_intermediate.png",
+    "assets/RPG/snes/super_mario_rpg_legend_of_the_seven_stars_advanced.png"
    ]
   },
   {
@@ -3684,6 +4416,18 @@
     "assets/RPG/snes/secret_of_mana_beginner.png",
     "assets/RPG/snes/secret_of_mana_intermediate.png",
     "assets/RPG/snes/secret_of_mana_advanced.png"
+   ]
+  },
+  {
+   "game": "Trials of Mana",
+   "genre": "RPG",
+   "system": "snes",
+   "slug": "trials_of_mana",
+   "asset_base": "assets/RPG/snes/trials_of_mana",
+   "assets": [
+    "assets/RPG/snes/trials_of_mana_beginner.png",
+    "assets/RPG/snes/trials_of_mana_intermediate.png",
+    "assets/RPG/snes/trials_of_mana_advanced.png"
    ]
   },
   {
@@ -3723,75 +4467,51 @@
    ]
   },
   {
-   "game": "Tactics Ogre",
+   "game": "Ogre Battle: The March of the Black Queen",
    "genre": "RPG",
    "system": "snes",
-   "slug": "tactics_ogre",
-   "asset_base": "assets/RPG/snes/tactics_ogre",
+   "slug": "ogre_battle_the_march_of_the_black_queen",
+   "asset_base": "assets/RPG/snes/ogre_battle_the_march_of_the_black_queen",
    "assets": [
-    "assets/RPG/snes/tactics_ogre_beginner.png",
-    "assets/RPG/snes/tactics_ogre_intermediate.png",
-    "assets/RPG/snes/tactics_ogre_advanced.png"
+    "assets/RPG/snes/ogre_battle_the_march_of_the_black_queen_beginner.png",
+    "assets/RPG/snes/ogre_battle_the_march_of_the_black_queen_intermediate.png",
+    "assets/RPG/snes/ogre_battle_the_march_of_the_black_queen_advanced.png"
    ]
   },
   {
-   "game": "Terranigma",
+   "game": "Fire Emblem: Monsho No Nazo",
    "genre": "RPG",
    "system": "snes",
-   "slug": "terranigma",
-   "asset_base": "assets/RPG/snes/terranigma",
+   "slug": "fire_emblem_monsho_no_nazo",
+   "asset_base": "assets/RPG/snes/fire_emblem_monsho_no_nazo",
    "assets": [
-    "assets/RPG/snes/terranigma_beginner.png",
-    "assets/RPG/snes/terranigma_intermediate.png",
-    "assets/RPG/snes/terranigma_advanced.png"
+    "assets/RPG/snes/fire_emblem_monsho_no_nazo_beginner.png",
+    "assets/RPG/snes/fire_emblem_monsho_no_nazo_intermediate.png",
+    "assets/RPG/snes/fire_emblem_monsho_no_nazo_advanced.png"
    ]
   },
   {
-   "game": "Illusion of Gaia",
+   "game": "Fire Emblem: Thracia 776",
    "genre": "RPG",
    "system": "snes",
-   "slug": "illusion_of_gaia",
-   "asset_base": "assets/RPG/snes/illusion_of_gaia",
+   "slug": "fire_emblem_thracia_776",
+   "asset_base": "assets/RPG/snes/fire_emblem_thracia_776",
    "assets": [
-    "assets/RPG/snes/illusion_of_gaia_beginner.png",
-    "assets/RPG/snes/illusion_of_gaia_intermediate.png",
-    "assets/RPG/snes/illusion_of_gaia_advanced.png"
+    "assets/RPG/snes/fire_emblem_thracia_776_beginner.png",
+    "assets/RPG/snes/fire_emblem_thracia_776_intermediate.png",
+    "assets/RPG/snes/fire_emblem_thracia_776_advanced.png"
    ]
   },
   {
-   "game": "Soul Blazer",
+   "game": "Bahamut Lagoon",
    "genre": "RPG",
    "system": "snes",
-   "slug": "soul_blazer",
-   "asset_base": "assets/RPG/snes/soul_blazer",
+   "slug": "bahamut_lagoon",
+   "asset_base": "assets/RPG/snes/bahamut_lagoon",
    "assets": [
-    "assets/RPG/snes/soul_blazer_beginner.png",
-    "assets/RPG/snes/soul_blazer_intermediate.png",
-    "assets/RPG/snes/soul_blazer_advanced.png"
-   ]
-  },
-  {
-   "game": "Secret of Evermore",
-   "genre": "RPG",
-   "system": "snes",
-   "slug": "secret_of_evermore",
-   "asset_base": "assets/RPG/snes/secret_of_evermore",
-   "assets": [
-    "assets/RPG/snes/secret_of_evermore_beginner.png",
-    "assets/RPG/snes/secret_of_evermore_intermediate.png",
-    "assets/RPG/snes/secret_of_evermore_advanced.png"
-   ]
-  },
-  {
-   "game": "Shadowrun",
-   "genre": "RPG",
-   "system": "snes",
-   "slug": "shadowrun",
-   "asset_base": "assets/RPG/snes/shadowrun",
-   "assets": [
-    "assets/RPG/snes/shadowrun_beginner.png",
-    "assets/RPG/snes/shadowrun_intermediate.png",
-    "assets/RPG/snes/shadowrun_advanced.png"
+    "assets/RPG/snes/bahamut_lagoon_beginner.png",
+    "assets/RPG/snes/bahamut_lagoon_intermediate.png",
+    "assets/RPG/snes/bahamut_lagoon_advanced.png"
    ]
   },
   {
@@ -3819,27 +4539,15 @@
    ]
   },
   {
-   "game": "Ogre Battle",
+   "game": "Shadowrun",
    "genre": "RPG",
    "system": "snes",
-   "slug": "ogre_battle",
-   "asset_base": "assets/RPG/snes/ogre_battle",
+   "slug": "shadowrun",
+   "asset_base": "assets/RPG/snes/shadowrun",
    "assets": [
-    "assets/RPG/snes/ogre_battle_beginner.png",
-    "assets/RPG/snes/ogre_battle_intermediate.png",
-    "assets/RPG/snes/ogre_battle_advanced.png"
-   ]
-  },
-  {
-   "game": "7th Saga",
-   "genre": "RPG",
-   "system": "snes",
-   "slug": "7th_saga",
-   "asset_base": "assets/RPG/snes/7th_saga",
-   "assets": [
-    "assets/RPG/snes/7th_saga_beginner.png",
-    "assets/RPG/snes/7th_saga_intermediate.png",
-    "assets/RPG/snes/7th_saga_advanced.png"
+    "assets/RPG/snes/shadowrun_beginner.png",
+    "assets/RPG/snes/shadowrun_intermediate.png",
+    "assets/RPG/snes/shadowrun_advanced.png"
    ]
   },
   {
@@ -3852,6 +4560,18 @@
     "assets/RPG/snes/robotrek_beginner.png",
     "assets/RPG/snes/robotrek_intermediate.png",
     "assets/RPG/snes/robotrek_advanced.png"
+   ]
+  },
+  {
+   "game": "Live-A-Live",
+   "genre": "RPG",
+   "system": "snes",
+   "slug": "livealive",
+   "asset_base": "assets/RPG/snes/livealive",
+   "assets": [
+    "assets/RPG/snes/livealive_beginner.png",
+    "assets/RPG/snes/livealive_intermediate.png",
+    "assets/RPG/snes/livealive_advanced.png"
    ]
   },
   {
@@ -4395,30 +5115,6 @@
    ]
   },
   {
-   "game": "Adventures of Lolo",
-   "genre": "Puzzle",
-   "system": "nes",
-   "slug": "adventures_of_lolo",
-   "asset_base": "assets/Puzzle/nes/adventures_of_lolo",
-   "assets": [
-    "assets/Puzzle/nes/adventures_of_lolo_beginner.png",
-    "assets/Puzzle/nes/adventures_of_lolo_intermediate.png",
-    "assets/Puzzle/nes/adventures_of_lolo_advanced.png"
-   ]
-  },
-  {
-   "game": "Adventures of Lolo 2",
-   "genre": "Puzzle",
-   "system": "nes",
-   "slug": "adventures_of_lolo_2",
-   "asset_base": "assets/Puzzle/nes/adventures_of_lolo_2",
-   "assets": [
-    "assets/Puzzle/nes/adventures_of_lolo_2_beginner.png",
-    "assets/Puzzle/nes/adventures_of_lolo_2_intermediate.png",
-    "assets/Puzzle/nes/adventures_of_lolo_2_advanced.png"
-   ]
-  },
-  {
    "game": "Adventures of Lolo 3",
    "genre": "Puzzle",
    "system": "nes",
@@ -4431,15 +5127,39 @@
    ]
   },
   {
-   "game": "Klax",
+   "game": "Wrecking Crew",
    "genre": "Puzzle",
    "system": "nes",
-   "slug": "klax",
-   "asset_base": "assets/Puzzle/nes/klax",
+   "slug": "wrecking_crew",
+   "asset_base": "assets/Puzzle/nes/wrecking_crew",
    "assets": [
-    "assets/Puzzle/nes/klax_beginner.png",
-    "assets/Puzzle/nes/klax_intermediate.png",
-    "assets/Puzzle/nes/klax_advanced.png"
+    "assets/Puzzle/nes/wrecking_crew_beginner.png",
+    "assets/Puzzle/nes/wrecking_crew_intermediate.png",
+    "assets/Puzzle/nes/wrecking_crew_advanced.png"
+   ]
+  },
+  {
+   "game": "Lode Runner",
+   "genre": "Puzzle",
+   "system": "nes",
+   "slug": "lode_runner",
+   "asset_base": "assets/Puzzle/nes/lode_runner",
+   "assets": [
+    "assets/Puzzle/nes/lode_runner_beginner.png",
+    "assets/Puzzle/nes/lode_runner_intermediate.png",
+    "assets/Puzzle/nes/lode_runner_advanced.png"
+   ]
+  },
+  {
+   "game": "Adventures in the Magic Kingdom",
+   "genre": "Puzzle",
+   "system": "nes",
+   "slug": "adventures_in_the_magic_kingdom",
+   "asset_base": "assets/Puzzle/nes/adventures_in_the_magic_kingdom",
+   "assets": [
+    "assets/Puzzle/nes/adventures_in_the_magic_kingdom_beginner.png",
+    "assets/Puzzle/nes/adventures_in_the_magic_kingdom_intermediate.png",
+    "assets/Puzzle/nes/adventures_in_the_magic_kingdom_advanced.png"
    ]
   },
   {
@@ -4743,15 +5463,15 @@
    ]
   },
   {
-   "game": "Block Out",
+   "game": "Hatris",
    "genre": "Puzzle",
    "system": "tg16",
-   "slug": "block_out",
-   "asset_base": "assets/Puzzle/tg16/block_out",
+   "slug": "hatris",
+   "asset_base": "assets/Puzzle/tg16/hatris",
    "assets": [
-    "assets/Puzzle/tg16/block_out_beginner.png",
-    "assets/Puzzle/tg16/block_out_intermediate.png",
-    "assets/Puzzle/tg16/block_out_advanced.png"
+    "assets/Puzzle/tg16/hatris_beginner.png",
+    "assets/Puzzle/tg16/hatris_intermediate.png",
+    "assets/Puzzle/tg16/hatris_advanced.png"
    ]
   },
   {
@@ -4803,27 +5523,27 @@
    ]
   },
   {
-   "game": "Pushover",
+   "game": "Puyo Puyo CD",
    "genre": "Puzzle",
    "system": "tg16",
-   "slug": "pushover",
-   "asset_base": "assets/Puzzle/tg16/pushover",
+   "slug": "puyo_puyo_cd",
+   "asset_base": "assets/Puzzle/tg16/puyo_puyo_cd",
    "assets": [
-    "assets/Puzzle/tg16/pushover_beginner.png",
-    "assets/Puzzle/tg16/pushover_intermediate.png",
-    "assets/Puzzle/tg16/pushover_advanced.png"
+    "assets/Puzzle/tg16/puyo_puyo_cd_beginner.png",
+    "assets/Puzzle/tg16/puyo_puyo_cd_intermediate.png",
+    "assets/Puzzle/tg16/puyo_puyo_cd_advanced.png"
    ]
   },
   {
-   "game": "Columns",
+   "game": "Columns III",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "columns",
-   "asset_base": "assets/Puzzle/genesis/columns",
+   "slug": "columns_iii",
+   "asset_base": "assets/Puzzle/genesis/columns_iii",
    "assets": [
-    "assets/Puzzle/genesis/columns_beginner.png",
-    "assets/Puzzle/genesis/columns_intermediate.png",
-    "assets/Puzzle/genesis/columns_advanced.png"
+    "assets/Puzzle/genesis/columns_iii_beginner.png",
+    "assets/Puzzle/genesis/columns_iii_intermediate.png",
+    "assets/Puzzle/genesis/columns_iii_advanced.png"
    ]
   },
   {
@@ -4899,15 +5619,15 @@
    ]
   },
   {
-   "game": "Zoom!",
+   "game": "Blockout",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "zoom",
-   "asset_base": "assets/Puzzle/genesis/zoom",
+   "slug": "blockout",
+   "asset_base": "assets/Puzzle/genesis/blockout",
    "assets": [
-    "assets/Puzzle/genesis/zoom_beginner.png",
-    "assets/Puzzle/genesis/zoom_intermediate.png",
-    "assets/Puzzle/genesis/zoom_advanced.png"
+    "assets/Puzzle/genesis/blockout_beginner.png",
+    "assets/Puzzle/genesis/blockout_intermediate.png",
+    "assets/Puzzle/genesis/blockout_advanced.png"
    ]
   },
   {
@@ -4947,15 +5667,15 @@
    ]
   },
   {
-   "game": "Blockout",
+   "game": "Columns",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "blockout",
-   "asset_base": "assets/Puzzle/genesis/blockout",
+   "slug": "columns",
+   "asset_base": "assets/Puzzle/genesis/columns",
    "assets": [
-    "assets/Puzzle/genesis/blockout_beginner.png",
-    "assets/Puzzle/genesis/blockout_intermediate.png",
-    "assets/Puzzle/genesis/blockout_advanced.png"
+    "assets/Puzzle/genesis/columns_beginner.png",
+    "assets/Puzzle/genesis/columns_intermediate.png",
+    "assets/Puzzle/genesis/columns_advanced.png"
    ]
   },
   {
@@ -4983,15 +5703,15 @@
    ]
   },
   {
-   "game": "Columns III",
+   "game": "Zoom!",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "columns_iii",
-   "asset_base": "assets/Puzzle/genesis/columns_iii",
+   "slug": "zoom",
+   "asset_base": "assets/Puzzle/genesis/zoom",
    "assets": [
-    "assets/Puzzle/genesis/columns_iii_beginner.png",
-    "assets/Puzzle/genesis/columns_iii_intermediate.png",
-    "assets/Puzzle/genesis/columns_iii_advanced.png"
+    "assets/Puzzle/genesis/zoom_beginner.png",
+    "assets/Puzzle/genesis/zoom_intermediate.png",
+    "assets/Puzzle/genesis/zoom_advanced.png"
    ]
   },
   {
@@ -5007,15 +5727,15 @@
    ]
   },
   {
-   "game": "Krush Kill 'n Destroy",
+   "game": "Dune II: Battle for Arrakis",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "krush_kill_n_destroy",
-   "asset_base": "assets/Puzzle/genesis/krush_kill_n_destroy",
+   "slug": "dune_ii_battle_for_arrakis",
+   "asset_base": "assets/Puzzle/genesis/dune_ii_battle_for_arrakis",
    "assets": [
-    "assets/Puzzle/genesis/krush_kill_n_destroy_beginner.png",
-    "assets/Puzzle/genesis/krush_kill_n_destroy_intermediate.png",
-    "assets/Puzzle/genesis/krush_kill_n_destroy_advanced.png"
+    "assets/Puzzle/genesis/dune_ii_battle_for_arrakis_beginner.png",
+    "assets/Puzzle/genesis/dune_ii_battle_for_arrakis_intermediate.png",
+    "assets/Puzzle/genesis/dune_ii_battle_for_arrakis_advanced.png"
    ]
   },
   {
@@ -5031,27 +5751,267 @@
    ]
   },
   {
-   "game": "Ultimate Q*bert",
+   "game": "Mickey's Ultimate Challenge",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "ultimate_qbert",
-   "asset_base": "assets/Puzzle/genesis/ultimate_qbert",
+   "slug": "mickeys_ultimate_challenge",
+   "asset_base": "assets/Puzzle/genesis/mickeys_ultimate_challenge",
    "assets": [
-    "assets/Puzzle/genesis/ultimate_qbert_beginner.png",
-    "assets/Puzzle/genesis/ultimate_qbert_intermediate.png",
-    "assets/Puzzle/genesis/ultimate_qbert_advanced.png"
+    "assets/Puzzle/genesis/mickeys_ultimate_challenge_beginner.png",
+    "assets/Puzzle/genesis/mickeys_ultimate_challenge_intermediate.png",
+    "assets/Puzzle/genesis/mickeys_ultimate_challenge_advanced.png"
    ]
   },
   {
-   "game": "Gear Works",
+   "game": "Shanghai II: Dragon's Eye",
    "genre": "Puzzle",
    "system": "genesis",
-   "slug": "gear_works",
-   "asset_base": "assets/Puzzle/genesis/gear_works",
+   "slug": "shanghai_ii_dragons_eye",
+   "asset_base": "assets/Puzzle/genesis/shanghai_ii_dragons_eye",
    "assets": [
-    "assets/Puzzle/genesis/gear_works_beginner.png",
-    "assets/Puzzle/genesis/gear_works_intermediate.png",
-    "assets/Puzzle/genesis/gear_works_advanced.png"
+    "assets/Puzzle/genesis/shanghai_ii_dragons_eye_beginner.png",
+    "assets/Puzzle/genesis/shanghai_ii_dragons_eye_intermediate.png",
+    "assets/Puzzle/genesis/shanghai_ii_dragons_eye_advanced.png"
+   ]
+  },
+  {
+   "game": "Lemmings",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "lemmings",
+   "asset_base": "assets/Puzzle/sms/lemmings",
+   "assets": [
+    "assets/Puzzle/sms/lemmings_beginner.png",
+    "assets/Puzzle/sms/lemmings_intermediate.png",
+    "assets/Puzzle/sms/lemmings_advanced.png"
+   ]
+  },
+  {
+   "game": "Maze Hunter 3-D",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "maze_hunter_3d",
+   "asset_base": "assets/Puzzle/sms/maze_hunter_3d",
+   "assets": [
+    "assets/Puzzle/sms/maze_hunter_3d_beginner.png",
+    "assets/Puzzle/sms/maze_hunter_3d_intermediate.png",
+    "assets/Puzzle/sms/maze_hunter_3d_advanced.png"
+   ]
+  },
+  {
+   "game": "Monopoly",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "monopoly",
+   "asset_base": "assets/Puzzle/sms/monopoly",
+   "assets": [
+    "assets/Puzzle/sms/monopoly_beginner.png",
+    "assets/Puzzle/sms/monopoly_intermediate.png",
+    "assets/Puzzle/sms/monopoly_advanced.png"
+   ]
+  },
+  {
+   "game": "Putt & Putter",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "putt__putter",
+   "asset_base": "assets/Puzzle/sms/putt__putter",
+   "assets": [
+    "assets/Puzzle/sms/putt__putter_beginner.png",
+    "assets/Puzzle/sms/putt__putter_intermediate.png",
+    "assets/Puzzle/sms/putt__putter_advanced.png"
+   ]
+  },
+  {
+   "game": "Solomon no Kagi: Oujo Rihita no Namida",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "solomon_no_kagi_oujo_rihita_no_namida",
+   "asset_base": "assets/Puzzle/sms/solomon_no_kagi_oujo_rihita_no_namida",
+   "assets": [
+    "assets/Puzzle/sms/solomon_no_kagi_oujo_rihita_no_namida_beginner.png",
+    "assets/Puzzle/sms/solomon_no_kagi_oujo_rihita_no_namida_intermediate.png",
+    "assets/Puzzle/sms/solomon_no_kagi_oujo_rihita_no_namida_advanced.png"
+   ]
+  },
+  {
+   "game": "Sega Chess",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "sega_chess",
+   "asset_base": "assets/Puzzle/sms/sega_chess",
+   "assets": [
+    "assets/Puzzle/sms/sega_chess_beginner.png",
+    "assets/Puzzle/sms/sega_chess_intermediate.png",
+    "assets/Puzzle/sms/sega_chess_advanced.png"
+   ]
+  },
+  {
+   "game": "Dr. Robotnik's Mean Bean Machine",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "dr_robotniks_mean_bean_machine",
+   "asset_base": "assets/Puzzle/sms/dr_robotniks_mean_bean_machine",
+   "assets": [
+    "assets/Puzzle/sms/dr_robotniks_mean_bean_machine_beginner.png",
+    "assets/Puzzle/sms/dr_robotniks_mean_bean_machine_intermediate.png",
+    "assets/Puzzle/sms/dr_robotniks_mean_bean_machine_advanced.png"
+   ]
+  },
+  {
+   "game": "Trivial Pursuit",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "trivial_pursuit",
+   "asset_base": "assets/Puzzle/sms/trivial_pursuit",
+   "assets": [
+    "assets/Puzzle/sms/trivial_pursuit_beginner.png",
+    "assets/Puzzle/sms/trivial_pursuit_intermediate.png",
+    "assets/Puzzle/sms/trivial_pursuit_advanced.png"
+   ]
+  },
+  {
+   "game": "Baku Baku Animal",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "baku_baku_animal",
+   "asset_base": "assets/Puzzle/sms/baku_baku_animal",
+   "assets": [
+    "assets/Puzzle/sms/baku_baku_animal_beginner.png",
+    "assets/Puzzle/sms/baku_baku_animal_intermediate.png",
+    "assets/Puzzle/sms/baku_baku_animal_advanced.png"
+   ]
+  },
+  {
+   "game": "Fantasy Zone: The Maze",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "fantasy_zone_the_maze",
+   "asset_base": "assets/Puzzle/sms/fantasy_zone_the_maze",
+   "assets": [
+    "assets/Puzzle/sms/fantasy_zone_the_maze_beginner.png",
+    "assets/Puzzle/sms/fantasy_zone_the_maze_intermediate.png",
+    "assets/Puzzle/sms/fantasy_zone_the_maze_advanced.png"
+   ]
+  },
+  {
+   "game": "Final Bubble Bobble",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "final_bubble_bobble",
+   "asset_base": "assets/Puzzle/sms/final_bubble_bobble",
+   "assets": [
+    "assets/Puzzle/sms/final_bubble_bobble_beginner.png",
+    "assets/Puzzle/sms/final_bubble_bobble_intermediate.png",
+    "assets/Puzzle/sms/final_bubble_bobble_advanced.png"
+   ]
+  },
+  {
+   "game": "Montezuma's Revenge",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "montezumas_revenge",
+   "asset_base": "assets/Puzzle/sms/montezumas_revenge",
+   "assets": [
+    "assets/Puzzle/sms/montezumas_revenge_beginner.png",
+    "assets/Puzzle/sms/montezumas_revenge_intermediate.png",
+    "assets/Puzzle/sms/montezumas_revenge_advanced.png"
+   ]
+  },
+  {
+   "game": "Krusty's Fun House",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "krustys_fun_house",
+   "asset_base": "assets/Puzzle/sms/krustys_fun_house",
+   "assets": [
+    "assets/Puzzle/sms/krustys_fun_house_beginner.png",
+    "assets/Puzzle/sms/krustys_fun_house_intermediate.png",
+    "assets/Puzzle/sms/krustys_fun_house_advanced.png"
+   ]
+  },
+  {
+   "game": "Teddy Boy",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "teddy_boy",
+   "asset_base": "assets/Puzzle/sms/teddy_boy",
+   "assets": [
+    "assets/Puzzle/sms/teddy_boy_beginner.png",
+    "assets/Puzzle/sms/teddy_boy_intermediate.png",
+    "assets/Puzzle/sms/teddy_boy_advanced.png"
+   ]
+  },
+  {
+   "game": "Penguin Land",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "penguin_land",
+   "asset_base": "assets/Puzzle/sms/penguin_land",
+   "assets": [
+    "assets/Puzzle/sms/penguin_land_beginner.png",
+    "assets/Puzzle/sms/penguin_land_intermediate.png",
+    "assets/Puzzle/sms/penguin_land_advanced.png"
+   ]
+  },
+  {
+   "game": "Columns",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "columns",
+   "asset_base": "assets/Puzzle/sms/columns",
+   "assets": [
+    "assets/Puzzle/sms/columns_beginner.png",
+    "assets/Puzzle/sms/columns_intermediate.png",
+    "assets/Puzzle/sms/columns_advanced.png"
+   ]
+  },
+  {
+   "game": "Klax",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "klax",
+   "asset_base": "assets/Puzzle/sms/klax",
+   "assets": [
+    "assets/Puzzle/sms/klax_beginner.png",
+    "assets/Puzzle/sms/klax_intermediate.png",
+    "assets/Puzzle/sms/klax_advanced.png"
+   ]
+  },
+  {
+   "game": "Marble Madness",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "marble_madness",
+   "asset_base": "assets/Puzzle/sms/marble_madness",
+   "assets": [
+    "assets/Puzzle/sms/marble_madness_beginner.png",
+    "assets/Puzzle/sms/marble_madness_intermediate.png",
+    "assets/Puzzle/sms/marble_madness_advanced.png"
+   ]
+  },
+  {
+   "game": "Woody Pop",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "woody_pop",
+   "asset_base": "assets/Puzzle/sms/woody_pop",
+   "assets": [
+    "assets/Puzzle/sms/woody_pop_beginner.png",
+    "assets/Puzzle/sms/woody_pop_intermediate.png",
+    "assets/Puzzle/sms/woody_pop_advanced.png"
+   ]
+  },
+  {
+   "game": "Shanghai",
+   "genre": "Puzzle",
+   "system": "sms",
+   "slug": "shanghai",
+   "asset_base": "assets/Puzzle/sms/shanghai",
+   "assets": [
+    "assets/Puzzle/sms/shanghai_beginner.png",
+    "assets/Puzzle/sms/shanghai_intermediate.png",
+    "assets/Puzzle/sms/shanghai_advanced.png"
    ]
   },
   {
@@ -5067,15 +6027,15 @@
    ]
   },
   {
-   "game": "Super Puyo Puyo 2",
+   "game": "Super Puyo Puyo Tsuu Remix",
    "genre": "Puzzle",
    "system": "snes",
-   "slug": "super_puyo_puyo_2",
-   "asset_base": "assets/Puzzle/snes/super_puyo_puyo_2",
+   "slug": "super_puyo_puyo_tsuu_remix",
+   "asset_base": "assets/Puzzle/snes/super_puyo_puyo_tsuu_remix",
    "assets": [
-    "assets/Puzzle/snes/super_puyo_puyo_2_beginner.png",
-    "assets/Puzzle/snes/super_puyo_puyo_2_intermediate.png",
-    "assets/Puzzle/snes/super_puyo_puyo_2_advanced.png"
+    "assets/Puzzle/snes/super_puyo_puyo_tsuu_remix_beginner.png",
+    "assets/Puzzle/snes/super_puyo_puyo_tsuu_remix_intermediate.png",
+    "assets/Puzzle/snes/super_puyo_puyo_tsuu_remix_advanced.png"
    ]
   },
   {
@@ -5127,15 +6087,15 @@
    ]
   },
   {
-   "game": "The Lost Vikings 2",
+   "game": "The Lost Vikings II",
    "genre": "Puzzle",
    "system": "snes",
-   "slug": "the_lost_vikings_2",
-   "asset_base": "assets/Puzzle/snes/the_lost_vikings_2",
+   "slug": "the_lost_vikings_ii",
+   "asset_base": "assets/Puzzle/snes/the_lost_vikings_ii",
    "assets": [
-    "assets/Puzzle/snes/the_lost_vikings_2_beginner.png",
-    "assets/Puzzle/snes/the_lost_vikings_2_intermediate.png",
-    "assets/Puzzle/snes/the_lost_vikings_2_advanced.png"
+    "assets/Puzzle/snes/the_lost_vikings_ii_beginner.png",
+    "assets/Puzzle/snes/the_lost_vikings_ii_intermediate.png",
+    "assets/Puzzle/snes/the_lost_vikings_ii_advanced.png"
    ]
   },
   {
@@ -5175,39 +6135,15 @@
    ]
   },
   {
-   "game": "Troddlers",
+   "game": "Arkanoid: Doh It Again",
    "genre": "Puzzle",
    "system": "snes",
-   "slug": "troddlers",
-   "asset_base": "assets/Puzzle/snes/troddlers",
+   "slug": "arkanoid_doh_it_again",
+   "asset_base": "assets/Puzzle/snes/arkanoid_doh_it_again",
    "assets": [
-    "assets/Puzzle/snes/troddlers_beginner.png",
-    "assets/Puzzle/snes/troddlers_intermediate.png",
-    "assets/Puzzle/snes/troddlers_advanced.png"
-   ]
-  },
-  {
-   "game": "Wild Snakes",
-   "genre": "Puzzle",
-   "system": "snes",
-   "slug": "wild_snakes",
-   "asset_base": "assets/Puzzle/snes/wild_snakes",
-   "assets": [
-    "assets/Puzzle/snes/wild_snakes_beginner.png",
-    "assets/Puzzle/snes/wild_snakes_intermediate.png",
-    "assets/Puzzle/snes/wild_snakes_advanced.png"
-   ]
-  },
-  {
-   "game": "Pieces",
-   "genre": "Puzzle",
-   "system": "snes",
-   "slug": "pieces",
-   "asset_base": "assets/Puzzle/snes/pieces",
-   "assets": [
-    "assets/Puzzle/snes/pieces_beginner.png",
-    "assets/Puzzle/snes/pieces_intermediate.png",
-    "assets/Puzzle/snes/pieces_advanced.png"
+    "assets/Puzzle/snes/arkanoid_doh_it_again_beginner.png",
+    "assets/Puzzle/snes/arkanoid_doh_it_again_intermediate.png",
+    "assets/Puzzle/snes/arkanoid_doh_it_again_advanced.png"
    ]
   },
   {
@@ -5223,15 +6159,15 @@
    ]
   },
   {
-   "game": "Super Bomberman 5",
+   "game": "Super Bomberman 4",
    "genre": "Puzzle",
    "system": "snes",
-   "slug": "super_bomberman_5",
-   "asset_base": "assets/Puzzle/snes/super_bomberman_5",
+   "slug": "super_bomberman_4",
+   "asset_base": "assets/Puzzle/snes/super_bomberman_4",
    "assets": [
-    "assets/Puzzle/snes/super_bomberman_5_beginner.png",
-    "assets/Puzzle/snes/super_bomberman_5_intermediate.png",
-    "assets/Puzzle/snes/super_bomberman_5_advanced.png"
+    "assets/Puzzle/snes/super_bomberman_4_beginner.png",
+    "assets/Puzzle/snes/super_bomberman_4_intermediate.png",
+    "assets/Puzzle/snes/super_bomberman_4_advanced.png"
    ]
   },
   {
@@ -5247,31 +6183,19 @@
    ]
   },
   {
-   "game": "Krasty's Super Fun House",
+   "game": "Krusty's Super Fun House",
    "genre": "Puzzle",
    "system": "snes",
-   "slug": "krastys_super_fun_house",
-   "asset_base": "assets/Puzzle/snes/krastys_super_fun_house",
+   "slug": "krustys_super_fun_house",
+   "asset_base": "assets/Puzzle/snes/krustys_super_fun_house",
    "assets": [
-    "assets/Puzzle/snes/krastys_super_fun_house_beginner.png",
-    "assets/Puzzle/snes/krastys_super_fun_house_intermediate.png",
-    "assets/Puzzle/snes/krastys_super_fun_house_advanced.png"
+    "assets/Puzzle/snes/krustys_super_fun_house_beginner.png",
+    "assets/Puzzle/snes/krustys_super_fun_house_intermediate.png",
+    "assets/Puzzle/snes/krustys_super_fun_house_advanced.png"
    ]
   },
   {
-   "game": "BreakThru!",
-   "genre": "Puzzle",
-   "system": "snes",
-   "slug": "breakthru",
-   "asset_base": "assets/Puzzle/snes/breakthru",
-   "assets": [
-    "assets/Puzzle/snes/breakthru_beginner.png",
-    "assets/Puzzle/snes/breakthru_intermediate.png",
-    "assets/Puzzle/snes/breakthru_advanced.png"
-   ]
-  },
-  {
-   "game": "On The Ball",
+   "game": "On the Ball",
    "genre": "Puzzle",
    "system": "snes",
    "slug": "on_the_ball",
@@ -5283,15 +6207,51 @@
    ]
   },
   {
-   "game": "Sparkster Puzzle",
+   "game": "Yoshi's Cookie",
    "genre": "Puzzle",
    "system": "snes",
-   "slug": "sparkster_puzzle",
-   "asset_base": "assets/Puzzle/snes/sparkster_puzzle",
+   "slug": "yoshis_cookie",
+   "asset_base": "assets/Puzzle/snes/yoshis_cookie",
    "assets": [
-    "assets/Puzzle/snes/sparkster_puzzle_beginner.png",
-    "assets/Puzzle/snes/sparkster_puzzle_intermediate.png",
-    "assets/Puzzle/snes/sparkster_puzzle_advanced.png"
+    "assets/Puzzle/snes/yoshis_cookie_beginner.png",
+    "assets/Puzzle/snes/yoshis_cookie_intermediate.png",
+    "assets/Puzzle/snes/yoshis_cookie_advanced.png"
+   ]
+  },
+  {
+   "game": "Zoop",
+   "genre": "Puzzle",
+   "system": "snes",
+   "slug": "zoop",
+   "asset_base": "assets/Puzzle/snes/zoop",
+   "assets": [
+    "assets/Puzzle/snes/zoop_beginner.png",
+    "assets/Puzzle/snes/zoop_intermediate.png",
+    "assets/Puzzle/snes/zoop_advanced.png"
+   ]
+  },
+  {
+   "game": "Super Solitaire",
+   "genre": "Puzzle",
+   "system": "snes",
+   "slug": "super_solitaire",
+   "asset_base": "assets/Puzzle/snes/super_solitaire",
+   "assets": [
+    "assets/Puzzle/snes/super_solitaire_beginner.png",
+    "assets/Puzzle/snes/super_solitaire_intermediate.png",
+    "assets/Puzzle/snes/super_solitaire_advanced.png"
+   ]
+  },
+  {
+   "game": "Pieces",
+   "genre": "Puzzle",
+   "system": "snes",
+   "slug": "pieces",
+   "asset_base": "assets/Puzzle/snes/pieces",
+   "assets": [
+    "assets/Puzzle/snes/pieces_beginner.png",
+    "assets/Puzzle/snes/pieces_intermediate.png",
+    "assets/Puzzle/snes/pieces_advanced.png"
    ]
   },
   {
@@ -6027,15 +6987,15 @@
    ]
   },
   {
-   "game": "Snatcher",
+   "game": "It Came from the Desert",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "snatcher",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/snatcher",
+   "slug": "it_came_from_the_desert",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/snatcher_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/snatcher_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/snatcher_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert_advanced.png"
    ]
   },
   {
@@ -6051,7 +7011,7 @@
    ]
   },
   {
-   "game": "Sherlock Holmes Consulting Detective",
+   "game": "Sherlock Holmes: Consulting Detective",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
    "slug": "sherlock_holmes_consulting_detective",
@@ -6063,15 +7023,15 @@
    ]
   },
   {
-   "game": "Sherlock Holmes Vol II",
+   "game": "Sherlock Holmes: Consulting Detective Vol. II",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "sherlock_holmes_vol_ii",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_vol_ii",
+   "slug": "sherlock_holmes_consulting_detective_vol_ii",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_vol_ii_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_vol_ii_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_vol_ii_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii_advanced.png"
    ]
   },
   {
@@ -6087,39 +7047,39 @@
    ]
   },
   {
-   "game": "Maniac Mansion",
+   "game": "Xak III: The Eternal Recurrence",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "maniac_mansion",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/maniac_mansion",
+   "slug": "xak_iii_the_eternal_recurrence",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/maniac_mansion_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/maniac_mansion_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/maniac_mansion_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence_advanced.png"
    ]
   },
   {
-   "game": "Gulliver Boy",
+   "game": "Shape Shifter",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "gulliver_boy",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/gulliver_boy",
+   "slug": "shape_shifter",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/shape_shifter",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/gulliver_boy_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/gulliver_boy_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/gulliver_boy_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/shape_shifter_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/shape_shifter_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/shape_shifter_advanced.png"
    ]
   },
   {
-   "game": "Graduation",
+   "game": "Gate of Thunder",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "graduation",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/graduation",
+   "slug": "gate_of_thunder",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/gate_of_thunder",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/graduation_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/graduation_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/graduation_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/gate_of_thunder_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/gate_of_thunder_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/gate_of_thunder_advanced.png"
    ]
   },
   {
@@ -6135,135 +7095,135 @@
    ]
   },
   {
-   "game": "Mirai Shounen Conan",
+   "game": "Lords of Thunder",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "mirai_shounen_conan",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/mirai_shounen_conan",
+   "slug": "lords_of_thunder",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/lords_of_thunder",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/mirai_shounen_conan_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/mirai_shounen_conan_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/mirai_shounen_conan_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/lords_of_thunder_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/lords_of_thunder_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/lords_of_thunder_advanced.png"
    ]
   },
   {
-   "game": "Ryuuko no Ken",
+   "game": "Bonk's Revenge",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "ryuuko_no_ken",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/ryuuko_no_ken",
+   "slug": "bonks_revenge",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/bonks_revenge",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/ryuuko_no_ken_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/ryuuko_no_ken_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/ryuuko_no_ken_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/bonks_revenge_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/bonks_revenge_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/bonks_revenge_advanced.png"
    ]
   },
   {
-   "game": "Tenchi Muyo!",
+   "game": "Bonk 3: Bonk's Big Adventure",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "tenchi_muyo",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/tenchi_muyo",
+   "slug": "bonk_3_bonks_big_adventure",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/bonk_3_bonks_big_adventure",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/tenchi_muyo_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/tenchi_muyo_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/tenchi_muyo_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/bonk_3_bonks_big_adventure_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/bonk_3_bonks_big_adventure_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/bonk_3_bonks_big_adventure_advanced.png"
    ]
   },
   {
-   "game": "Urusei Yatsura",
+   "game": "Dead Moon",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "urusei_yatsura",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/urusei_yatsura",
+   "slug": "dead_moon",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/dead_moon",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/urusei_yatsura_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/urusei_yatsura_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/urusei_yatsura_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/dead_moon_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/dead_moon_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/dead_moon_advanced.png"
    ]
   },
   {
-   "game": "Digital Comic Monsters",
+   "game": "Silent Debuggers",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "digital_comic_monsters",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/digital_comic_monsters",
+   "slug": "silent_debuggers",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/silent_debuggers",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/digital_comic_monsters_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/digital_comic_monsters_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/digital_comic_monsters_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/silent_debuggers_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/silent_debuggers_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/silent_debuggers_advanced.png"
    ]
   },
   {
-   "game": "Gradius Story",
+   "game": "Keith Courage in Alpha Zones",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "gradius_story",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/gradius_story",
+   "slug": "keith_courage_in_alpha_zones",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/keith_courage_in_alpha_zones",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/gradius_story_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/gradius_story_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/gradius_story_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/keith_courage_in_alpha_zones_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/keith_courage_in_alpha_zones_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/keith_courage_in_alpha_zones_advanced.png"
    ]
   },
   {
-   "game": "Valis Visuals",
+   "game": "Valis II",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "valis_visuals",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/valis_visuals",
+   "slug": "valis_ii",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/valis_ii",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/valis_visuals_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/valis_visuals_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/valis_visuals_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/valis_ii_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/valis_ii_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/valis_ii_advanced.png"
    ]
   },
   {
-   "game": "Yserbius",
+   "game": "J.J. & Jeff",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "yserbius",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/yserbius",
+   "slug": "jj__jeff",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/jj__jeff",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/yserbius_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/yserbius_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/yserbius_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/jj__jeff_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/jj__jeff_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/jj__jeff_advanced.png"
    ]
   },
   {
-   "game": "Wonder Boy Visual",
+   "game": "Prince of Persia",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "wonder_boy_visual",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/wonder_boy_visual",
+   "slug": "prince_of_persia",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/prince_of_persia",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/wonder_boy_visual_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/wonder_boy_visual_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/wonder_boy_visual_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/prince_of_persia_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/prince_of_persia_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/prince_of_persia_advanced.png"
    ]
   },
   {
-   "game": "Nadia: Secret of Blue Water",
+   "game": "Impossamole",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
-   "slug": "nadia_secret_of_blue_water",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/nadia_secret_of_blue_water",
+   "slug": "impossamole",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/impossamole",
    "assets": [
-    "assets/Visual Novels/Point & Click/tg16/nadia_secret_of_blue_water_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/nadia_secret_of_blue_water_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/nadia_secret_of_blue_water_advanced.png"
+    "assets/Visual Novels/Point & Click/tg16/impossamole_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/impossamole_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/impossamole_advanced.png"
    ]
   },
   {
-   "game": "Snatcher",
+   "game": "The Terminator",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "snatcher",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/snatcher",
+   "slug": "the_terminator",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/the_terminator",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/snatcher_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/snatcher_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/snatcher_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/the_terminator_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/the_terminator_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/the_terminator_advanced.png"
    ]
   },
   {
@@ -6291,39 +7251,39 @@
    ]
   },
   {
-   "game": "The King's Quest V",
+   "game": "King's Bounty: The Conqueror's Quest",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "the_kings_quest_v",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/the_kings_quest_v",
+   "slug": "kings_bounty_the_conquerors_quest",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/kings_bounty_the_conquerors_quest",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/the_kings_quest_v_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/the_kings_quest_v_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/the_kings_quest_v_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/kings_bounty_the_conquerors_quest_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/kings_bounty_the_conquerors_quest_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/kings_bounty_the_conquerors_quest_advanced.png"
    ]
   },
   {
-   "game": "Phantasy Star Text Adventures",
+   "game": "Gauntlet IV",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "phantasy_star_text_adventures",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/phantasy_star_text_adventures",
+   "slug": "gauntlet_iv",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/gauntlet_iv",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/phantasy_star_text_adventures_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/phantasy_star_text_adventures_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/phantasy_star_text_adventures_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/gauntlet_iv_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/gauntlet_iv_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/gauntlet_iv_advanced.png"
    ]
   },
   {
-   "game": "Maniac Mansion",
+   "game": "The Addams Family",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "maniac_mansion",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/maniac_mansion",
+   "slug": "the_addams_family",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/the_addams_family",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/maniac_mansion_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/maniac_mansion_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/maniac_mansion_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/the_addams_family_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/the_addams_family_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/the_addams_family_advanced.png"
    ]
   },
   {
@@ -6375,123 +7335,363 @@
    ]
   },
   {
-   "game": "Willy Beamish",
+   "game": "Tiny Toon Adventures: Buster's Hidden Treasure",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "willy_beamish",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/willy_beamish",
+   "slug": "tiny_toon_adventures_busters_hidden_treasure",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/tiny_toon_adventures_busters_hidden_treasure",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/willy_beamish_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/willy_beamish_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/willy_beamish_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/tiny_toon_adventures_busters_hidden_treasure_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/tiny_toon_adventures_busters_hidden_treasure_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/tiny_toon_adventures_busters_hidden_treasure_advanced.png"
    ]
   },
   {
-   "game": "Rise of the Dragon",
+   "game": "Splatterhouse 2",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "rise_of_the_dragon",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/rise_of_the_dragon",
+   "slug": "splatterhouse_2",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/splatterhouse_2",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/rise_of_the_dragon_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/rise_of_the_dragon_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/rise_of_the_dragon_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/splatterhouse_2_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/splatterhouse_2_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/splatterhouse_2_advanced.png"
    ]
   },
   {
-   "game": "Monkey Island",
+   "game": "Zombies Ate My Neighbors",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "monkey_island",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/monkey_island",
+   "slug": "zombies_ate_my_neighbors",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/zombies_ate_my_neighbors",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/monkey_island_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/monkey_island_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/monkey_island_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/zombies_ate_my_neighbors_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/zombies_ate_my_neighbors_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/zombies_ate_my_neighbors_advanced.png"
    ]
   },
   {
-   "game": "The Terminator CD",
+   "game": "ToeJam & Earl",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "the_terminator_cd",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/the_terminator_cd",
+   "slug": "toejam__earl",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/toejam__earl",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/the_terminator_cd_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/the_terminator_cd_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/the_terminator_cd_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/toejam__earl_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/toejam__earl_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/toejam__earl_advanced.png"
    ]
   },
   {
-   "game": "Dune",
+   "game": "Dick Tracy",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "dune",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/dune",
+   "slug": "dick_tracy",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/dick_tracy",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/dune_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/dune_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/dune_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/dick_tracy_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/dick_tracy_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/dick_tracy_advanced.png"
    ]
   },
   {
-   "game": "Dracula Unleashed",
+   "game": "The Lawnmower Man",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "dracula_unleashed",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/dracula_unleashed",
+   "slug": "the_lawnmower_man",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/the_lawnmower_man",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/dracula_unleashed_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/dracula_unleashed_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/dracula_unleashed_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/the_lawnmower_man_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/the_lawnmower_man_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/the_lawnmower_man_advanced.png"
    ]
   },
   {
-   "game": "Night Trap",
+   "game": "Pitfall: The Mayan Adventure",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "night_trap",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/night_trap",
+   "slug": "pitfall_the_mayan_adventure",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/pitfall_the_mayan_adventure",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/night_trap_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/night_trap_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/night_trap_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/pitfall_the_mayan_adventure_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/pitfall_the_mayan_adventure_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/pitfall_the_mayan_adventure_advanced.png"
    ]
   },
   {
-   "game": "Sewer Shark",
+   "game": "Gargoyles",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "sewer_shark",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/sewer_shark",
+   "slug": "gargoyles",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/gargoyles",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/sewer_shark_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/sewer_shark_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/sewer_shark_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/gargoyles_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/gargoyles_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/gargoyles_advanced.png"
    ]
   },
   {
-   "game": "Ground Zero Texas",
+   "game": "Alien Storm",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "ground_zero_texas",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/ground_zero_texas",
+   "slug": "alien_storm",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/alien_storm",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/ground_zero_texas_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/ground_zero_texas_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/ground_zero_texas_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/alien_storm_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/alien_storm_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/alien_storm_advanced.png"
    ]
   },
   {
-   "game": "Double Switch",
+   "game": "Earthworm Jim 2",
    "genre": "Visual Novels/Point & Click",
    "system": "genesis",
-   "slug": "double_switch",
-   "asset_base": "assets/Visual Novels/Point & Click/genesis/double_switch",
+   "slug": "earthworm_jim_2",
+   "asset_base": "assets/Visual Novels/Point & Click/genesis/earthworm_jim_2",
    "assets": [
-    "assets/Visual Novels/Point & Click/genesis/double_switch_beginner.png",
-    "assets/Visual Novels/Point & Click/genesis/double_switch_intermediate.png",
-    "assets/Visual Novels/Point & Click/genesis/double_switch_advanced.png"
+    "assets/Visual Novels/Point & Click/genesis/earthworm_jim_2_beginner.png",
+    "assets/Visual Novels/Point & Click/genesis/earthworm_jim_2_intermediate.png",
+    "assets/Visual Novels/Point & Click/genesis/earthworm_jim_2_advanced.png"
+   ]
+  },
+  {
+   "game": "King's Quest: Quest for the Crown",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "kings_quest_quest_for_the_crown",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/kings_quest_quest_for_the_crown",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/kings_quest_quest_for_the_crown_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/kings_quest_quest_for_the_crown_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/kings_quest_quest_for_the_crown_advanced.png"
+   ]
+  },
+  {
+   "game": "Fantastic Dizzy",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "fantastic_dizzy",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/fantastic_dizzy",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/fantastic_dizzy_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/fantastic_dizzy_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/fantastic_dizzy_advanced.png"
+   ]
+  },
+  {
+   "game": "Mickey's Ultimate Challenge",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "mickeys_ultimate_challenge",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/mickeys_ultimate_challenge",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/mickeys_ultimate_challenge_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/mickeys_ultimate_challenge_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/mickeys_ultimate_challenge_advanced.png"
+   ]
+  },
+  {
+   "game": "Where in the World is Carmen Sandiego?",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "where_in_the_world_is_carmen_sandiego",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/where_in_the_world_is_carmen_sandiego",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/where_in_the_world_is_carmen_sandiego_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/where_in_the_world_is_carmen_sandiego_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/where_in_the_world_is_carmen_sandiego_advanced.png"
+   ]
+  },
+  {
+   "game": "Aztec Adventure: The Golden Road to Paradise",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "aztec_adventure_the_golden_road_to_paradise",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/aztec_adventure_the_golden_road_to_paradise",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/aztec_adventure_the_golden_road_to_paradise_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/aztec_adventure_the_golden_road_to_paradise_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/aztec_adventure_the_golden_road_to_paradise_advanced.png"
+   ]
+  },
+  {
+   "game": "Castelo Ra-Tim-Bum",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "castelo_ratimbum",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/castelo_ratimbum",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/castelo_ratimbum_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/castelo_ratimbum_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/castelo_ratimbum_advanced.png"
+   ]
+  },
+  {
+   "game": "Sitio do Picapau Amarelo",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "sitio_do_picapau_amarelo",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/sitio_do_picapau_amarelo",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/sitio_do_picapau_amarelo_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/sitio_do_picapau_amarelo_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/sitio_do_picapau_amarelo_advanced.png"
+   ]
+  },
+  {
+   "game": "Chapolim x Dracula: Um Duelo Assustador",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "chapolim_x_dracula_um_duelo_assustador",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/chapolim_x_dracula_um_duelo_assustador",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/chapolim_x_dracula_um_duelo_assustador_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/chapolim_x_dracula_um_duelo_assustador_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/chapolim_x_dracula_um_duelo_assustador_advanced.png"
+   ]
+  },
+  {
+   "game": "Hoshi wo Sagashite",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "hoshi_wo_sagashite",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/hoshi_wo_sagashite",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/hoshi_wo_sagashite_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/hoshi_wo_sagashite_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/hoshi_wo_sagashite_advanced.png"
+   ]
+  },
+  {
+   "game": "Sukeban Deka II: Shoujo Tekkamen Densetsu",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "sukeban_deka_ii_shoujo_tekkamen_densetsu",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/sukeban_deka_ii_shoujo_tekkamen_densetsu",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/sukeban_deka_ii_shoujo_tekkamen_densetsu_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/sukeban_deka_ii_shoujo_tekkamen_densetsu_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/sukeban_deka_ii_shoujo_tekkamen_densetsu_advanced.png"
+   ]
+  },
+  {
+   "game": "High School! Kimengumi",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "high_school_kimengumi",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/high_school_kimengumi",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/high_school_kimengumi_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/high_school_kimengumi_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/high_school_kimengumi_advanced.png"
+   ]
+  },
+  {
+   "game": "Tensai Bakabon",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "tensai_bakabon",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/tensai_bakabon",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/tensai_bakabon_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/tensai_bakabon_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/tensai_bakabon_advanced.png"
+   ]
+  },
+  {
+   "game": "Loretta no Shouzou: Sherlock Holmes",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "loretta_no_shouzou_sherlock_holmes",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/loretta_no_shouzou_sherlock_holmes",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/loretta_no_shouzou_sherlock_holmes_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/loretta_no_shouzou_sherlock_holmes_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/loretta_no_shouzou_sherlock_holmes_advanced.png"
+   ]
+  },
+  {
+   "game": "Back to the Future Part II",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "back_to_the_future_part_ii",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/back_to_the_future_part_ii",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/back_to_the_future_part_ii_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/back_to_the_future_part_ii_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/back_to_the_future_part_ii_advanced.png"
+   ]
+  },
+  {
+   "game": "Anmitsu Hime",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "anmitsu_hime",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/anmitsu_hime",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/anmitsu_hime_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/anmitsu_hime_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/anmitsu_hime_advanced.png"
+   ]
+  },
+  {
+   "game": "Dick Tracy",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "dick_tracy",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/dick_tracy",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/dick_tracy_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/dick_tracy_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/dick_tracy_advanced.png"
+   ]
+  },
+  {
+   "game": "Spy vs. Spy",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "spy_vs_spy",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/spy_vs_spy",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/spy_vs_spy_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/spy_vs_spy_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/spy_vs_spy_advanced.png"
+   ]
+  },
+  {
+   "game": "Impossible Mission",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "impossible_mission",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/impossible_mission",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/impossible_mission_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/impossible_mission_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/impossible_mission_advanced.png"
+   ]
+  },
+  {
+   "game": "Prince of Persia",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "prince_of_persia",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/prince_of_persia",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/prince_of_persia_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/prince_of_persia_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/prince_of_persia_advanced.png"
+   ]
+  },
+  {
+   "game": "Satellite 7",
+   "genre": "Visual Novels/Point & Click",
+   "system": "sms",
+   "slug": "satellite_7",
+   "asset_base": "assets/Visual Novels/Point & Click/sms/satellite_7",
+   "assets": [
+    "assets/Visual Novels/Point & Click/sms/satellite_7_beginner.png",
+    "assets/Visual Novels/Point & Click/sms/satellite_7_intermediate.png",
+    "assets/Visual Novels/Point & Click/sms/satellite_7_advanced.png"
    ]
   },
   {
@@ -6507,54 +7707,6 @@
    ]
   },
   {
-   "game": "Famicom Detective Club Part II",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "famicom_detective_club_part_ii",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/famicom_detective_club_part_ii",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/famicom_detective_club_part_ii_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/famicom_detective_club_part_ii_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/famicom_detective_club_part_ii_advanced.png"
-   ]
-  },
-  {
-   "game": "The Firemen",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "the_firemen",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/the_firemen",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/the_firemen_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/the_firemen_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/the_firemen_advanced.png"
-   ]
-  },
-  {
-   "game": "Shadowrun",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "shadowrun",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/shadowrun",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/shadowrun_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/shadowrun_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/shadowrun_advanced.png"
-   ]
-  },
-  {
-   "game": "Maniac Mansion",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "maniac_mansion",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/maniac_mansion",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/maniac_mansion_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/maniac_mansion_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/maniac_mansion_advanced.png"
-   ]
-  },
-  {
    "game": "Scooby-Doo Mystery",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
@@ -6564,30 +7716,6 @@
     "assets/Visual Novels/Point & Click/snes/scoobydoo_mystery_beginner.png",
     "assets/Visual Novels/Point & Click/snes/scoobydoo_mystery_intermediate.png",
     "assets/Visual Novels/Point & Click/snes/scoobydoo_mystery_advanced.png"
-   ]
-  },
-  {
-   "game": "Super Famicom Wars",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "super_famicom_wars",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/super_famicom_wars",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/super_famicom_wars_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/super_famicom_wars_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/super_famicom_wars_advanced.png"
-   ]
-  },
-  {
-   "game": "Bishoujo Senshi Sailor Moon Another Story",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "bishoujo_senshi_sailor_moon_another_story",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/bishoujo_senshi_sailor_moon_another_story",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/bishoujo_senshi_sailor_moon_another_story_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/bishoujo_senshi_sailor_moon_another_story_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/bishoujo_senshi_sailor_moon_another_story_advanced.png"
    ]
   },
   {
@@ -6615,87 +7743,99 @@
    ]
   },
   {
-   "game": "School Horror Story",
+   "game": "Dragon's Lair",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "school_horror_story",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/school_horror_story",
+   "slug": "dragons_lair",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/dragons_lair",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/school_horror_story_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/school_horror_story_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/school_horror_story_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/dragons_lair_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/dragons_lair_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/dragons_lair_advanced.png"
    ]
   },
   {
-   "game": "Tsukikomori",
+   "game": "SOS",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "tsukikomori",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/tsukikomori",
+   "slug": "sos",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/sos",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/tsukikomori_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/tsukikomori_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/tsukikomori_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/sos_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/sos_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/sos_advanced.png"
    ]
   },
   {
-   "game": "Tactics Ogre",
+   "game": "Uncharted Waters: New Horizons",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "tactics_ogre",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/tactics_ogre",
+   "slug": "uncharted_waters_new_horizons",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/uncharted_waters_new_horizons",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/tactics_ogre_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/tactics_ogre_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/tactics_ogre_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/uncharted_waters_new_horizons_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/uncharted_waters_new_horizons_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/uncharted_waters_new_horizons_advanced.png"
    ]
   },
   {
-   "game": "Front Mission",
+   "game": "The Firemen",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "front_mission",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/front_mission",
+   "slug": "the_firemen",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/the_firemen",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/front_mission_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/front_mission_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/front_mission_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/the_firemen_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/the_firemen_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/the_firemen_advanced.png"
    ]
   },
   {
-   "game": "Live A Live",
+   "game": "Shadowrun",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "live_a_live",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/live_a_live",
+   "slug": "shadowrun",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/shadowrun",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/live_a_live_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/live_a_live_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/live_a_live_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/shadowrun_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/shadowrun_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/shadowrun_advanced.png"
    ]
   },
   {
-   "game": "Radical Dreamers",
+   "game": "Dark Half",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "radical_dreamers",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/radical_dreamers",
+   "slug": "dark_half",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/dark_half",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/radical_dreamers_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/radical_dreamers_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/radical_dreamers_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/dark_half_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/dark_half_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/dark_half_advanced.png"
    ]
   },
   {
-   "game": "Bahamut Lagoon",
+   "game": "Ganpuru: Gunman's Proof",
    "genre": "Visual Novels/Point & Click",
    "system": "snes",
-   "slug": "bahamut_lagoon",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/bahamut_lagoon",
+   "slug": "ganpuru_gunmans_proof",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/ganpuru_gunmans_proof",
    "assets": [
-    "assets/Visual Novels/Point & Click/snes/bahamut_lagoon_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/bahamut_lagoon_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/bahamut_lagoon_advanced.png"
+    "assets/Visual Novels/Point & Click/snes/ganpuru_gunmans_proof_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/ganpuru_gunmans_proof_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/ganpuru_gunmans_proof_advanced.png"
+   ]
+  },
+  {
+   "game": "Harvest Moon",
+   "genre": "Visual Novels/Point & Click",
+   "system": "snes",
+   "slug": "harvest_moon",
+   "asset_base": "assets/Visual Novels/Point & Click/snes/harvest_moon",
+   "assets": [
+    "assets/Visual Novels/Point & Click/snes/harvest_moon_beginner.png",
+    "assets/Visual Novels/Point & Click/snes/harvest_moon_intermediate.png",
+    "assets/Visual Novels/Point & Click/snes/harvest_moon_advanced.png"
    ]
   },
   {
@@ -6708,30 +7848,6 @@
     "assets/Visual Novels/Point & Click/snes/metal_max_2_beginner.png",
     "assets/Visual Novels/Point & Click/snes/metal_max_2_intermediate.png",
     "assets/Visual Novels/Point & Click/snes/metal_max_2_advanced.png"
-   ]
-  },
-  {
-   "game": "Gunman's Proof",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "gunmans_proof",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/gunmans_proof",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/gunmans_proof_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/gunmans_proof_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/gunmans_proof_advanced.png"
-   ]
-  },
-  {
-   "game": "Yoshi's Safari Adventure",
-   "genre": "Visual Novels/Point & Click",
-   "system": "snes",
-   "slug": "yoshis_safari_adventure",
-   "asset_base": "assets/Visual Novels/Point & Click/snes/yoshis_safari_adventure",
-   "assets": [
-    "assets/Visual Novels/Point & Click/snes/yoshis_safari_adventure_beginner.png",
-    "assets/Visual Novels/Point & Click/snes/yoshis_safari_adventure_intermediate.png",
-    "assets/Visual Novels/Point & Click/snes/yoshis_safari_adventure_advanced.png"
    ]
   },
   {

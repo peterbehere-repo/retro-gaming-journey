@@ -230,7 +230,7 @@ js/app.js                  dashboard / library / achievements / sync console
 js/savesync.js             save archive: pull .srm/.state into the `saves` branch
 js/supabase-config.js      backend config (empty = offline demo mode)
 supabase/schema.sql        BaaS tables + row level security
-tools/build_library.py     asset ingestion pipeline (1,800 badge routes + index)
+tools/build_library.py     asset ingestion pipeline (2,079 badge routes + index)
 sync/device/rgj-sync      on-card queue tool (POSIX sh, five firmwares)
 sync/retroarch/...lua      capture layer (RAM watch → spool file)
 docs/architecture.md       spec mapping + design notes
@@ -266,8 +266,8 @@ The archive is plain files on GitHub — browse it at
 ## Asset ingestion pipeline (tools/build_library.py)
 
 The enhancement spec offloads badge art to an external fetch at runtime instead of
-inlining payloads. `tools/build_library.py` structures **1,800 asset locations**
-(600 games × 3 difficulty tiers) into `Retro_Achievements_Asset_Library.zip` and emits
+inlining payloads. `tools/build_library.py` structures **2,079 asset locations**
+(693 games × 3 difficulty tiers) into `Retro_Achievements_Asset_Library.zip` and emits
 `master_library_index.json` for serverless frontend mapping:
 
 | Tier | Validation target | Asset |
@@ -282,8 +282,8 @@ python3 tools/build_library.py --url <master-matrix-json-url>   # fetch the mast
 python3 tools/build_library.py --unzip assets/    # also explode the tree locally
 ```
 
-The dashboard fetches `master_library_index.json` lazily — only when the Sync console
-is opened — so the 1,800-tile payload never touches the page load. Tiles ship as
+`master_library_index.json` is a build artifact — the dashboard does not load it at
+runtime, so the 2,079-tile payload never touches the page load. Tiles ship as
 transparent 1×1 placeholders; drop real badge PNGs in via `--art-dir`.
 
 ---

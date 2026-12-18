@@ -103,12 +103,19 @@ def main():
     ap.add_argument("--url", help="master game matrix JSON URL (default: repo js/data.js)")
     ap.add_argument("--art-dir", type=Path, help="override placeholder tiles with real PNGs under this dir")
     ap.add_argument("--unzip", type=Path, help="also extract the asset tree to this directory")
+    ap.add_argument("--expect", type=int, help="abort unless the matrix holds exactly this many titles")
     args = ap.parse_args()
 
     matrix = load_matrix(args.url) if args.url else load_matrix_from_repo()
+    # Sanity: every genre must cover the same platforms (a partial/mis-parsed matrix
+    # would otherwise silently write a short index).
+    shapes = {tuple(sorted(sd)) for sd in matrix.values()}
+    if len(shapes) != 1:
+        sys.exit(f"genres disagree on platforms: {sorted(shapes)} — aborting")
     games = sum(len(g) for sd in matrix.values() for g in sd.values())
-    if games != 600:
-        sys.exit(f"master matrix holds {games} titles — expected exactly 600; aborting")
+    print(f"matrix: {games} titles, {len(shapes.pop())} platforms, {len(matrix)} genres")
+    if args.expect is not None and games != args.expect:
+        sys.exit(f"master matrix holds {games} titles — expected {args.expect}; aborting")
     build(matrix, args.art_dir, args.unzip)
 
 
