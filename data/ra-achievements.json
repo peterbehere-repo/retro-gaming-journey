@@ -3110,3078 +3110,6 @@
    ],
    "unmatched": false
   },
-  "snes|super mario world": {
-   "raId": 228,
-   "raTitle": "Super Mario World",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 342,
-     "title": "Giddy Up!",
-     "desc": "Catch a ride with a friend",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 383339,
-     "title": "Secrets of Larry",
-     "desc": "Trigger the hidden 1-Up in #7 Larry's Castle.",
-     "points": 3,
-     "ratio": 21,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 524928,
-     "title": "Mini Mario vs. Special World",
-     "desc": "Without returning to the main menu, clear each of the 8 stages in Special World entirely as small Mario without using checkpoints, Starmen, or Yoshis.",
-     "points": 50,
-     "ratio": 422,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super metroid": {
-   "raId": 236,
-   "raTitle": "Super Metroid",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 344,
-     "title": "Packing a Punch",
-     "desc": "Obtain a missile pack",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 605762,
-     "title": "Super Punch",
-     "desc": "Obtain all Super Missiles in the game",
-     "points": 10,
-     "ratio": 27,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 607515,
-     "title": "Steadfast Collector",
-     "desc": "Finish the game with the best ending and obtaining 100% of the items",
-     "points": 50,
-     "ratio": 314,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|mega man x": {
-   "raId": 637,
-   "raTitle": "Mega Man X",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 2225,
-     "title": "Gotta Go Fast",
-     "desc": "Get the ability to dash with the boots upgrade!",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2212,
-     "title": "Shock the Tank",
-     "desc": "Defeat Armored Armadillo without taking damage [No Secret Technique]",
-     "points": 10,
-     "ratio": 20,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 2241,
-     "title": "ZERO Mode",
-     "desc": "Beat the game without any Sub Tanks, Heart Containers, or the body upgrade. Passwords are allowed",
-     "points": 50,
-     "ratio": 230,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|mega man x2": {
-   "raId": 629,
-   "raTitle": "Mega Man X2",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 248960,
-     "title": "Staying for the Night",
-     "desc": "Enjoy the city view while at full night in Wheel Gator Stage",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 14345,
-     "title": "Magna Man",
-     "desc": "Defeat Magna Centipede using only the X-Buster",
-     "points": 10,
-     "ratio": 14,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 183953,
-     "title": "Maverick Power",
-     "desc": "Beat the game without dying",
-     "points": 50,
-     "ratio": 196,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super castlevania iv": {
-   "raId": 562,
-   "raTitle": "Super Castlevania IV",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4770,
-     "title": "Whip It Good",
-     "desc": "It's not too late...",
-     "points": 3,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 4750,
-     "title": "You're the Real Monster",
-     "desc": "Defeated the Monster without taking damage",
-     "points": 10,
-     "ratio": 68,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 21488,
-     "title": "Centuries-Old Knowledge",
-     "desc": "Complete a quest without dying",
-     "points": 100,
-     "ratio": 1497,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|contra iii alien wars": {
-   "raId": 344,
-   "raTitle": "Contra III: The Alien Wars",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1965,
-     "title": "Neo City Streets",
-     "desc": "Complete Stage 1 on any difficulty",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2007,
-     "title": "Battle of the Blazing Sky Pro",
-     "desc": "Complete Stage 4 without getting hit on any difficulty",
-     "points": 10,
-     "ratio": 67,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 2022,
-     "title": "Neo City God",
-     "desc": "Complete the game without getting hit on any difficulty",
-     "points": 100,
-     "ratio": 1001,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|donkey kong country": {
-   "raId": 337,
-   "raTitle": "Donkey Kong Country",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 189332,
-     "title": "Banana Hoard Checkup",
-     "desc": "Return to your banana hoard in Jungle Hijinxs after completing the game",
-     "points": 1,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2471,
-     "title": "The Pleasure's All Mine",
-     "desc": "Find all of the Bonus Rooms in Monkey Mines",
-     "points": 10,
-     "ratio": 29,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 189365,
-     "title": "Baby Cranky Challenge",
-     "desc": "Finish every level and beat the game in less than 1 hour and 10 minutes of in-game time; saving is allowed",
-     "points": 50,
-     "ratio": 291,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|donkey kong country 2 diddy s kong quest": {
-   "raId": 466,
-   "raTitle": "Donkey Kong Country 2: Diddy's Kong Quest",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 163293,
-     "title": "Plundered Pirate Pennies",
-     "desc": "Receive 75 Kremkoins in Pirate Panic",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 163319,
-     "title": "Chamber Chitin Crusher",
-     "desc": "Using only Dixie, defeat ten Zingers while you are invincible in Chain Link Chamber",
-     "points": 5,
-     "ratio": 21,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 163292,
-     "title": "Diddy's Konquest",
-     "desc": "Reach 102% completion in Hard Mode",
-     "points": 50,
-     "ratio": 228,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|donkey kong country 3 dixie kong s double trouble": {
-   "raId": 473,
-   "raTitle": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 347772,
-     "title": "Kolorful Kongs",
-     "desc": "Beat any level with alternative colors as Player 1",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 1079,
-     "title": "Ridge Racer",
-     "desc": "Complete every level in Razor Ridge",
-     "points": 10,
-     "ratio": 16,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 17458,
-     "title": "Kritical Klock",
-     "desc": "Defeat Baron K. Roolenstein in Kaos Kore in less than two hours of in-game time after the start of the game; saving is allowed",
-     "points": 50,
-     "ratio": 134,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|wild guns": {
-   "raId": 340,
-   "raTitle": "Wild Guns",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 41111,
-     "title": "No Time for Children's Toys",
-     "desc": "Obtain the Pop Gun and spend all of its ammo on Normal difficulty or higher",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 41128,
-     "title": "Final Deathless Desperado - Vault",
-     "desc": "Reach the Vault Hitmen in the second area of the Final Fight on Normal difficulty or higher without dying",
-     "points": 5,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 41187,
-     "title": "No Powder for You, Monkey!",
-     "desc": "Beat the game on Normal difficulty or higher without using any bombs and without using any continues",
-     "points": 25,
-     "ratio": 223,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|hagane final conflict": {
-   "raId": 409,
-   "raTitle": "Hagane: The Final Conflict",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 58895,
-     "title": "Max Shurikens",
-     "desc": "Collect 99 Shurikens",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 113784,
-     "title": "Not So Disaster ",
-     "desc": "Clear 1st stage deathless",
-     "points": 10,
-     "ratio": 71,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 113762,
-     "title": "Now This is the End for Real",
-     "desc": "Finish 2nd loop.",
-     "points": 50,
-     "ratio": 942,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|sunset riders": {
-   "raId": 333,
-   "raTitle": "Sunset Riders",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 106546,
-     "title": "Where There's Smoke...",
-     "desc": "Watch Billy's idle animation",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 1109,
-     "title": "You Got Me!",
-     "desc": "Defeat Hawkeye Hank Hatfield on Hard difficulty",
-     "points": 5,
-     "ratio": 20,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 1119,
-     "title": "I Say, Bit of Bad Luck!",
-     "desc": "Defeat Sir Richard Rose on Hard difficulty",
-     "points": 50,
-     "ratio": 354,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super punch out": {
-   "raId": 539,
-   "raTitle": "Super Punch-Out!!",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4320,
-     "title": "Gabby Jay",
-     "desc": "Defeat Gabby Jay.",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 248854,
-     "title": "Pulled It Together",
-     "desc": "Put Nick Bruiser into his dizzy state.",
-     "points": 5,
-     "ratio": 46,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 248834,
-     "title": "Fighting Pai Mei",
-     "desc": "Defeat Hoy Quarlow in under 19 seconds without pausing.",
-     "points": 25,
-     "ratio": 396,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|teenage mutant ninja turtles iv turtles in time": {
-   "raId": 350,
-   "raTitle": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 832,
-     "title": "Big Apple, 3 AM",
-     "desc": "Clear Scene 1",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 839,
-     "title": "Where No Turtle Has Gone Before",
-     "desc": "Clear Scene 9",
-     "points": 25,
-     "ratio": 49,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 11741,
-     "title": "So Many Turtles!!",
-     "desc": "Complete the game with 7 or more lives in reserve on Hard [No Codes]",
-     "points": 50,
-     "ratio": 448,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|star fox": {
-   "raId": 351,
-   "raTitle": "Star Fox",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 5138,
-     "title": "The Peppy Special",
-     "desc": "Do a barrel roll!",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 857,
-     "title": "Lean, Mean, Lernaean Machine",
-     "desc": "Complete Stage-4: Sector Y on the Level 2 route",
-     "points": 10,
-     "ratio": 37,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 5166,
-     "title": "Liberator of Lylat",
-     "desc": "Complete any route with a score of 95% or higher on all stages without using the Black Hole",
-     "points": 50,
-     "ratio": 265,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|actraiser": {
-   "raId": 270,
-   "raTitle": "ActRaiser",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 394360,
-     "title": "Above the Murck",
-     "desc": "Obtain the 1-up in Bloodpool Act-1 in Normal mode.",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 9444,
-     "title": "Dark Depths",
-     "desc": "Clear Fillmore Act-2 in Professional mode.",
-     "points": 10,
-     "ratio": 26,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 9455,
-     "title": "Peaceful World",
-     "desc": "Defeat Tanzra in Professional mode.",
-     "points": 50,
-     "ratio": 229,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|demon s crest": {
-   "raId": 628,
-   "raTitle": "Demon's Crest",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 32646,
-     "title": "Ready to Bust Your Skull?",
-     "desc": "Enter the hard difficulty Trio the Pago minigame",
-     "points": 2,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 36287,
-     "title": "Belth Butcher",
-     "desc": "Slay Belth without using potions or spells and without taking damage",
-     "points": 10,
-     "ratio": 41,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 41747,
-     "title": "Professional Arremer",
-     "desc": "Defeat Dark Demon without using any Ginseng or Elixir potions",
-     "points": 50,
-     "ratio": 451,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super ghouls n ghosts": {
-   "raId": 1216,
-   "raTitle": "Super Ghouls 'n Ghosts",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 2787,
-     "title": "Thou Needeth a Wet Nurse",
-     "desc": "Get transformed into a baby",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2783,
-     "title": "Noble Knight",
-     "desc": "Beat the game on Normal difficulty or harder without using the level select cheat",
-     "points": 10,
-     "ratio": 47,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 2802,
-     "title": "Holy Crusader",
-     "desc": "Beat the game without using any continues or the level select cheat - lives must be kept at default or lower",
-     "points": 50,
-     "ratio": 442,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|sparkster": {
-   "raId": 1174,
-   "raTitle": "Sparkster",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 13802,
-     "title": "Level Up!",
-     "desc": "Collect 100 crystals and get an extra life",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 260167,
-     "title": "Slash 'em Up",
-     "desc": "Finish Stage 7",
-     "points": 10,
-     "ratio": 48,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 15769,
-     "title": "Long Live the King",
-     "desc": "Defeat Generalissimo Lioness without taking damage",
-     "points": 50,
-     "ratio": 1036,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|zombies ate my neighbors": {
-   "raId": 405,
-   "raTitle": "Zombies Ate My Neighbors",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 2931,
-     "title": "Wet Zombie Party",
-     "desc": "Fire the Squirt Gun 100 times.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2838,
-     "title": "Squeaking Planks",
-     "desc": "Complete Level 35: Boardwalk of Terrors.",
-     "points": 10,
-     "ratio": 91,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 324318,
-     "title": "Terror of Dr. Tongue!",
-     "desc": "Complete all standard and bonus levels in one run without using passwords! (Bonus Level 1 not included.)",
-     "points": 100,
-     "ratio": 4259,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|legend of zelda link to past": {
-   "raId": 355,
-   "raTitle": "The Legend of Zelda: A Link to the Past",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 943,
-     "title": "Illuminating",
-     "desc": "Obtain the Lamp from the cell block.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2361,
-     "title": "Crystal in the Statue",
-     "desc": "Free the maiden from Thieves' Town.",
-     "points": 10,
-     "ratio": 20,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 314433,
-     "title": "Link's Not Old Enough To Drink",
-     "desc": "Defeat Ganon with a silver arrow and reach the Triforce without having collected any bottles during the game.",
-     "points": 25,
-     "ratio": 193,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|terranigma": {
-   "raId": 242,
-   "raTitle": "Terranigma",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 14071,
-     "title": "Nice to Yo-Meet You!",
-     "desc": "Open Pandora's Box",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 14391,
-     "title": "Goodbye to Grief",
-     "desc": "Save Meilin in the Louran Ruins",
-     "points": 5,
-     "ratio": 8,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 15241,
-     "title": "Geology Rocks!",
-     "desc": "Collect every Magirock in the game",
-     "points": 25,
-     "ratio": 67,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|illusion of gaia": {
-   "raId": 945,
-   "raTitle": "Illusion of Gaia",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 21740,
-     "title": "Grass Spliff",
-     "desc": "Receive an Herb from Gem the Jeweler",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 21750,
-     "title": "Whack-a-Mole",
-     "desc": "Defeat Castoth on Larai Cliff and find the Incan Gold Ship",
-     "points": 10,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 21776,
-     "title": "Seven Wonders of the Ancient World",
-     "desc": "Defeat the Mummy Queen in the Great Pyramid without getting hit",
-     "points": 50,
-     "ratio": 207,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|soul blazer": {
-   "raId": 1168,
-   "raTitle": "Soul Blazer",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4761,
-     "title": "Now Go and Save the World",
-     "desc": "Get the Sword of Life - you're on a mission from God!",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 31335,
-     "title": "Cherub",
-     "desc": "Reach level 30 and drive the forces of Deathtoll from this world.",
-     "points": 10,
-     "ratio": 20,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 31552,
-     "title": "Defeating the Demon Falcon",
-     "desc": "Defeat the Demon Falcon without taking damage.",
-     "points": 50,
-     "ratio": 135,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|secret of evermore": {
-   "raId": 821,
-   "raTitle": "Secret of Evermore",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 10193,
-     "title": "Not in Kansas Anymore",
-     "desc": "Welcome to Prehistoria",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 10195,
-     "title": "It's Tough to be a Bug",
-     "desc": "Defeat Thraxx",
-     "points": 10,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 10235,
-     "title": "Dance, Magic, Dance!",
-     "desc": "Raise every alchemy formula, excluding Call Up and Levitate, to level 3",
-     "points": 25,
-     "ratio": 103,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|lost vikings": {
-   "raId": 1003,
-   "raTitle": "The Lost Vikings",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 255473,
-     "title": "I Know How to Aim",
-     "desc": "As Baleog, keep an arrow ready for several seconds",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 256606,
-     "title": "Cache of Cairo",
-     "desc": "Complete level 14 after collecting four items",
-     "points": 5,
-     "ratio": 21,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 258691,
-     "title": "Unwhackable",
-     "desc": "Complete all of the Wacky levels without restarting or dying",
-     "points": 50,
-     "ratio": 457,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|lost vikings ii": {
-   "raId": 1002,
-   "raTitle": "The Lost Vikings II",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 23584,
-     "title": "Transylvania Mania",
-     "desc": "Complete Level 7",
-     "points": 5,
-     "ratio": 7,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 23594,
-     "title": "The Deadliest Warriors Around",
-     "desc": "Complete Level 19 without \"help\"",
-     "points": 10,
-     "ratio": 28,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 23631,
-     "title": "Mr. Loki, You've Got a Lovely Daughter",
-     "desc": "Complete Level 28 without any characters taking damage and without \"help\"",
-     "points": 25,
-     "ratio": 129,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|flashback quest for identity": {
-   "raId": 245,
-   "raTitle": "Flashback: The Quest for Identity",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 140185,
-     "title": "Well Me, It's Been Nice Talking to Myself",
-     "desc": "Watch the message left behind for you on the holocube",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 140199,
-     "title": "New Civilizations",
-     "desc": "Teleport to the alien homeworld",
-     "points": 5,
-     "ratio": 31,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 140214,
-     "title": "Remember Me",
-     "desc": "Complete the game on expert difficulty in one session",
-     "points": 50,
-     "ratio": 1002,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|out of this world": {
-   "raId": 1081,
-   "raTitle": "Out of This World",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 29166,
-     "title": "Hostile Environment",
-     "desc": "Out of the frying pan, into the fire.",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 29167,
-     "title": "Left Behind",
-     "desc": "A short, but fruitful, co-operative effort.",
-     "points": 10,
-     "ratio": 14,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 29173,
-     "title": "Where To Now?",
-     "desc": "Think about the future later. Today, you stand triumphant.",
-     "points": 25,
-     "ratio": 46,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|prince of persia": {
-   "raId": 1113,
-   "raTitle": "Prince of Persia",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 8680,
-     "title": "Greenhorn Guard",
-     "desc": "Defeat a green Soldier",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 8678,
-     "title": "Terror Before the Throne",
-     "desc": "Clear Level 19",
-     "points": 10,
-     "ratio": 38,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 8698,
-     "title": "Best Not Keep Her Waiting!",
-     "desc": "Beat the game with at least 60 minutes remaining and without using any passwords",
-     "points": 50,
-     "ratio": 518,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|blackthorne": {
-   "raId": 436,
-   "raTitle": "Blackthorne",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 47329,
-     "title": "Xandralite Mines",
-     "desc": "Complete the first area of the Mines of Galadril",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 47475,
-     "title": "Statue of Thoros",
-     "desc": "Complete the fourth area of the Wastelands of Thoros",
-     "points": 10,
-     "ratio": 36,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 47719,
-     "title": "Your Reign Is Over!",
-     "desc": "Defeat Sarlac without taking damage",
-     "points": 50,
-     "ratio": 257,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|goof troop": {
-   "raId": 238,
-   "raTitle": "Goof Troop",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1437,
-     "title": "Extra Goof",
-     "desc": "Collect your first 6 Hearts in Game (1P-2P)",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 19672,
-     "title": "The Cooler Pirate Ship",
-     "desc": "Reach Level 5 - The Pirate Ship with Max (1P-2P)",
-     "points": 10,
-     "ratio": 23,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 22402,
-     "title": "No Fruits Allowed 5",
-     "desc": "Finish Stage 5 without eating any fruits and never have more than 2 lives (1P)",
-     "points": 25,
-     "ratio": 98,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|equinox": {
-   "raId": 465,
-   "raTitle": "Equinox",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 941,
-     "title": "Time to Fight Back",
-     "desc": "Knife weapon collected",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 153616,
-     "title": "Troll Hunter IV",
-     "desc": "Defeat an overworld troll using the twin knife",
-     "points": 5,
-     "ratio": 29,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 153612,
-     "title": "Ice Palace Token Dash",
-     "desc": "Area 8 - Obtain all twelve tokens in one session (No Game Overs)",
-     "points": 25,
-     "ratio": 190,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|brain lord": {
-   "raId": 443,
-   "raTitle": "Brain Lord",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 32446,
-     "title": "Pest Control",
-     "desc": "Kill all the mice in the attic (Arcs)",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 32468,
-     "title": "Kass",
-     "desc": "Buy the deceased jade fairy from Meister",
-     "points": 10,
-     "ratio": 18,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 32495,
-     "title": "Tough Warrior",
-     "desc": "Reach the maximum HP (19)",
-     "points": 25,
-     "ratio": 75,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|young merlin": {
-   "raId": 1348,
-   "raTitle": "Young Merlin",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 204470,
-     "title": "Tiger's Eye",
-     "desc": "Bring the Indigo and Orange gems to the Lady of the Lake.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 204478,
-     "title": "Daffodil",
-     "desc": "Plant a Daffodil next to a Wooden Heart.",
-     "points": 5,
-     "ratio": 27,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 204488,
-     "title": "[Heartless] Dark Lord",
-     "desc": "Start a new game and, without collecting heart containers, defeat the Shadow King's final form.",
-     "points": 50,
-     "ratio": 508,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|nosferatu": {
-   "raId": 283,
-   "raTitle": "Nosferatu",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 659,
-     "title": "First Floor",
-     "desc": "Beat Stage 1",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 661,
-     "title": "Third Floor",
-     "desc": "Beat Stage 3",
-     "points": 10,
-     "ratio": 37,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 665,
-     "title": "The Good Reunion",
-     "desc": "Get the good ending on hard difficulty",
-     "points": 25,
-     "ratio": 172,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|legend of mystical ninja": {
-   "raId": 990,
-   "raTitle": "The Legend of the Mystical Ninja",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 178106,
-     "title": "Checkpoint",
-     "desc": "Collect an Elephant",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 178136,
-     "title": "Overwhelm the Ninja Castle",
-     "desc": "Complete Warlock Zone V: Ninja Castle",
-     "points": 10,
-     "ratio": 29,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 178167,
-     "title": "The Real Mystical Ninja",
-     "desc": "Beat the Game without any Golden Cat and without losing a Life (no password)",
-     "points": 50,
-     "ratio": 864,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super adventure island ii": {
-   "raId": 1197,
-   "raTitle": "Super Adventure Island II",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 36971,
-     "title": "Silver Sword",
-     "desc": "Obtain the Silver Sword",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 37003,
-     "title": "Bad Tentacle Day",
-     "desc": "Defeat the Octopus and obtain the Moon Stone",
-     "points": 10,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 37019,
-     "title": "Save the Girl!",
-     "desc": "Defeat the final boss and save Tina and the King!",
-     "points": 25,
-     "ratio": 44,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|alcahest": {
-   "raId": 2639,
-   "raTitle": "Alcahest",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 289176,
-     "title": "Dog Cooker",
-     "desc": "Recruit Garstein the mage on normal or higher difficulty.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 289202,
-     "title": "[Stage 4] Utah, Get Me Two!",
-     "desc": "Ride the Magic Board to the Sky Fortress without being damaged or summoning a Guardian.",
-     "points": 5,
-     "ratio": 60,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 289274,
-     "title": "AlcaBEST",
-     "desc": "Complete the entire game without dying on hard or higher difficulty without using a password.",
-     "points": 50,
-     "ratio": 1689,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|jurassic park": {
-   "raId": 971,
-   "raTitle": "Jurassic Park",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 37814,
-     "title": "Pachycephalosaurs",
-     "desc": "Score 2,000 points.",
-     "points": 5,
-     "ratio": 8,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 37795,
-     "title": "The Boat for the Mainland Will Be Leaving at 19:00",
-     "desc": "Kill all of the dinosaurs on the ship.",
-     "points": 10,
-     "ratio": 19,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 37797,
-     "title": "When the Dinosaurs Ruled the Earth",
-     "desc": "Finish the game.",
-     "points": 50,
-     "ratio": 98,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|chrono trigger": {
-   "raId": 319,
-   "raTitle": "Chrono Trigger",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 2091,
-     "title": "But the Future Refused to Change...",
-     "desc": "Defeated by Lavos (Ending #13)",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 4709,
-     "title": "Frog of War",
-     "desc": "Defeat Spekkio's weakest form",
-     "points": 5,
-     "ratio": 23,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 2247,
-     "title": "Master of War",
-     "desc": "Defeat Spekkio's ultimate form",
-     "points": 50,
-     "ratio": 315,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|final fantasy iv": {
-   "raId": 3528,
-   "raTitle": "Final Fantasy IV",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 108622,
-     "title": "The Departure",
-     "desc": "\"So many times a man's thoughts will waver, that it turns him back from honored paths...\"",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 108652,
-     "title": "Clockwork Destruction",
-     "desc": "Defeat Barnab-Z without allowing it to self-destruct",
-     "points": 5,
-     "ratio": 8,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 108720,
-     "title": "One of a Kind",
-     "desc": "Obtain the elusive Adamant Armor - congratulations, you deserve it!",
-     "points": 50,
-     "ratio": 88,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|final fantasy v": {
-   "raId": 1386,
-   "raTitle": "Final Fantasy V",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 16942,
-     "title": "The Chosen Warriors",
-     "desc": "Obtain the crystals from wind temple",
-     "points": 3,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 16997,
-     "title": "Gil Turtle",
-     "desc": "Defeat Gil Turtle with a party of lvl 40 or less",
-     "points": 10,
-     "ratio": 18,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 17037,
-     "title": "Master Treasurer",
-     "desc": "Obtain every treasure in the game",
-     "points": 50,
-     "ratio": 109,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|final fantasy vi": {
-   "raId": 341,
-   "raTitle": "Final Fantasy VI",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4962,
-     "title": "Elixir-in-a-Clock",
-     "desc": "The first of many",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 7299,
-     "title": "Illuminated!",
-     "desc": "Win an Illumina at the colosseum",
-     "points": 4,
-     "ratio": 19,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 7296,
-     "title": "Low-Level Game Enthusiast",
-     "desc": "Clear the game with no character exceeding level 30",
-     "points": 50,
-     "ratio": 374,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|earthbound": {
-   "raId": 264,
-   "raTitle": "EarthBound",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 7808,
-     "title": "You'll Catch Cold Dressed Like That!",
-     "desc": "Head out in your PJs",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 13678,
-     "title": "Truffle Uppagus",
-     "desc": "Find a Magic Truffle in Deep Darkness.",
-     "points": 5,
-     "ratio": 15,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 14777,
-     "title": "Bionic Slugger",
-     "desc": "Obtain the Gutsy Bat",
-     "points": 50,
-     "ratio": 222,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super mario rpg legend of seven stars": {
-   "raId": 471,
-   "raTitle": "Super Mario RPG: Legend of the Seven Stars",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 5816,
-     "title": "The Mario Behind the Curtain",
-     "desc": "Find the magical curtain in Booster's Tower that makes you feel young again",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 147248,
-     "title": "Mario Sensei",
-     "desc": "Defeat Jinx three times and take over the Dojo",
-     "points": 10,
-     "ratio": 38,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 120118,
-     "title": "Where's My Super Suit",
-     "desc": "Perform 100 consecutive Super Jumps to deserve a super reward",
-     "points": 100,
-     "ratio": 1495,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|secret of mana": {
-   "raId": 400,
-   "raTitle": "Secret of Mana",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 18017,
-     "title": "Voices in My Head",
-     "desc": "Find and obtain the Sword",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 18026,
-     "title": "Spring Beak",
-     "desc": "Defeat Spring Beak at Forest of Seasons",
-     "points": 5,
-     "ratio": 10,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 18078,
-     "title": "Weapons Master",
-     "desc": "Attain level 8 with every weapon as the Hero",
-     "points": 25,
-     "ratio": 94,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|trials of mana": {
-   "raId": 1391,
-   "raTitle": "Trials of Mana",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 29209,
-     "title": "Meridian Child",
-     "desc": "Be chosen as a host by a Faerie",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 29234,
-     "title": "The Motherlode",
-     "desc": "Defeat Land Umber, the God Beast of Earth",
-     "points": 10,
-     "ratio": 21,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 29252,
-     "title": "It's a Secret to Everybody",
-     "desc": "Kill the Black Rabite",
-     "points": 25,
-     "ratio": 101,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|lufia ii rise of sinistrals": {
-   "raId": 1005,
-   "raTitle": "Lufia II: Rise of the Sinistrals",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 17553,
-     "title": "Training Day",
-     "desc": "Complete the training dungeon",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 17576,
-     "title": "Final Countdown",
-     "desc": "Bring peace to the world",
-     "points": 25,
-     "ratio": 52,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 114734,
-     "title": "R. A. Legend - Lufia II",
-     "desc": "Legitimately defeat the Master Jelly in the Ancient Cave reducing its HP to 0",
-     "points": 100,
-     "ratio": 456,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|dragon quest v": {
-   "raId": 2148,
-   "raTitle": "Dragon Quest V",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 40277,
-     "title": "Reward for the Rescue",
-     "desc": "Acquire the Handwoven Cape",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 61407,
-     "title": "Quicker than Quicksilver",
-     "desc": "Defeat a King Metal",
-     "points": 5,
-     "ratio": 9,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 61413,
-     "title": "Underworld Challenge",
-     "desc": "Defeat Esturk in 25 turns or less (no cheating)",
-     "points": 25,
-     "ratio": 50,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|dragon quest vi": {
-   "raId": 6013,
-   "raTitle": "Dragon Quest VI",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 56418,
-     "title": "Only You...",
-     "desc": "...can prevent forest fires.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 56501,
-     "title": "Where's Rocky When You Need Him?",
-     "desc": "Drago joined the group!",
-     "points": 5,
-     "ratio": 12,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 56516,
-     "title": "The Boss of Bosses",
-     "desc": "Defeat Dark Dream in 20 or less turns to watch him slap around Deathtamoor.",
-     "points": 50,
-     "ratio": 142,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|ogre battle march of black queen": {
-   "raId": 1412,
-   "raTitle": "Ogre Battle: The March of the Black Queen",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 62245,
-     "title": "Beginning",
-     "desc": "Complete \"Castle Of Warren\"",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 62255,
-     "title": "Glass Pumpkin",
-     "desc": "Liberate All Cities and Temples the Complete \"Deneb's Garden\"",
-     "points": 5,
-     "ratio": 18,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 63252,
-     "title": "Big Happy Family",
-     "desc": "Recruit All 18 Special Characters",
-     "points": 25,
-     "ratio": 342,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|fire emblem monsho no nazo": {
-   "raId": 6388,
-   "raTitle": "Fire Emblem: Monsho No Nazo",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 67291,
-     "title": "Marth's Journey",
-     "desc": "Book I - Complete Chapter 1",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 76223,
-     "title": "Dark Emperor",
-     "desc": "Book II: Complete Chapter 20",
-     "points": 10,
-     "ratio": 30,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 78902,
-     "title": "No One Left Behind II",
-     "desc": "Complete Book II with all possible recruits and without any of them dying",
-     "points": 50,
-     "ratio": 160,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|fire emblem thracia 776": {
-   "raId": 2879,
-   "raTitle": "Fire Emblem: Thracia 776",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 131617,
-     "title": "The Warrior of Fiana",
-     "desc": "Finish Chapter 1.",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 131675,
-     "title": "General of Alster",
-     "desc": "Recruit Conomor in Chapter 19.",
-     "points": 10,
-     "ratio": 81,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 160751,
-     "title": "Perfect Tactician",
-     "desc": "Fulfill the requirements for an SSS ranking upon completing the game.",
-     "points": 100,
-     "ratio": 1144,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|bahamut lagoon": {
-   "raId": 2257,
-   "raTitle": "Bahamut Lagoon",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 129196,
-     "title": "Hello Cute",
-     "desc": "Peek into a room of Farnheit and see... [Chapter 15]",
-     "points": 1,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 129251,
-     "title": "Spread Your Wings To The Future",
-     "desc": "Evolve one of your dragons to a class 4.",
-     "points": 10,
-     "ratio": 36,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 129270,
-     "title": "Edge Of Insanity",
-     "desc": "Complete side quest Hard Dungeon.",
-     "points": 50,
-     "ratio": 382,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|breath of fire": {
-   "raId": 449,
-   "raTitle": "Breath of Fire",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 17734,
-     "title": "Wake Up Warrior",
-     "desc": "Complete the intro part of the game",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 17755,
-     "title": "Lost in My Mind",
-     "desc": "Find the cure for Nina's amnesia",
-     "points": 10,
-     "ratio": 19,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 17760,
-     "title": "The Goddess of Destruction",
-     "desc": " Defeat the goddess Tyr and get the best  ending",
-     "points": 50,
-     "ratio": 97,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|breath of fire ii": {
-   "raId": 450,
-   "raTitle": "Breath of Fire II",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 16672,
-     "title": "Taking The Garbage For A Walk",
-     "desc": "Help bow escape",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 16668,
-     "title": "Destined Child",
-     "desc": "Complete the intro",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 16715,
-     "title": "Hero Sacrifice",
-     "desc": "Ending 2 - Complete the game without making TownShip fly",
-     "points": 10,
-     "ratio": 20,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|shadowrun": {
-   "raId": 566,
-   "raTitle": "Shadowrun",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 1964,
-     "title": "Byte Me!",
-     "desc": "Collect 1,024 nuyen at one time",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 556073,
-     "title": "You Were the Chosen One!",
-     "desc": "Get betrayed by one of your team members while in Drake Tower and eliminate the traitor",
-     "points": 5,
-     "ratio": 32,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 556078,
-     "title": "Lone Wolf",
-     "desc": "Complete the game without learning the \"Hiring\" keyword",
-     "points": 50,
-     "ratio": 348,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|robotrek": {
-   "raId": 1135,
-   "raTitle": "Robotrek",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 116937,
-     "title": "Total Dedication To His Work",
-     "desc": "Read the Rococo Mayor's Day Planner. (Before completing Clock Tower)",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 117055,
-     "title": "Easy Life Is What I Want For Myself",
-     "desc": "Create your third robot.",
-     "points": 10,
-     "ratio": 28,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 117023,
-     "title": "Self-Taught Inventor",
-     "desc": "Finish the game without reading any Inventor's Friend.",
-     "points": 50,
-     "ratio": 404,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|live live": {
-   "raId": 1411,
-   "raTitle": "Live-A-Live",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 39427,
-     "title": "Caveman's Game",
-     "desc": "Prehistory: Manage to gather 20 Cavemen inside the room",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 39434,
-     "title": "Rock and Roll, Baby!",
-     "desc": "Prehistory: Find the hidden Basic Rock",
-     "points": 5,
-     "ratio": 11,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 39538,
-     "title": "The Chosen Hero",
-     "desc": "Final Chapter: Defeat Pure Odio with only one character in the party",
-     "points": 25,
-     "ratio": 114,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|tetris attack": {
-   "raId": 815,
-   "raTitle": "Tetris Attack",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 2898,
-     "title": "Off to a Spiny Start",
-     "desc": "Defeat Lakitu and clear Stage 1 of Vs. mode",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 2975,
-     "title": "Just Barging In Like That...",
-     "desc": "Defeat Bowser and clear the Special Stage in Stage Clear mode",
-     "points": 10,
-     "ratio": 32,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 2947,
-     "title": "Endless World of Yoshis",
-     "desc": "Clear Endless mode with a final score of 99,999 points",
-     "points": 50,
-     "ratio": 225,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super puyo puyo tsuu remix": {
-   "raId": 3834,
-   "raTitle": "Super Puyo Puyo Tsuu Remix",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 35560,
-     "title": "Annoyance",
-     "desc": "Perform a 2-chain or higher in a single player mode.",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 35582,
-     "title": "Lovestruck Prince",
-     "desc": "On Normal or higher difficulty, defeat Satan at the end of Tower mode.",
-     "points": 25,
-     "ratio": 60,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 35594,
-     "title": "The End of an Epic Journey",
-     "desc": "Without continuing, defeat opponents 23 through 33 in Rally mode.",
-     "points": 50,
-     "ratio": 693,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|tetris and dr mario": {
-   "raId": 1259,
-   "raTitle": "Tetris & Dr. Mario",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 168843,
-     "title": "How I Met Your Mother",
-     "desc": "Start a game of Mixed Match",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 168846,
-     "title": "Level 5 HIGH Winner",
-     "desc": "Clear virus levels 0 to 5 in one playthrough on High speed",
-     "points": 10,
-     "ratio": 26,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 170492,
-     "title": "Professional Surgeon",
-     "desc": "Clear virus levels 0 to 20 in one playthrough on High speed",
-     "points": 50,
-     "ratio": 682,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|kirby s avalanche": {
-   "raId": 985,
-   "raTitle": "Kirby's Avalanche",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 81190,
-     "title": "Amorphous Accumulation",
-     "desc": "Connect 5 blobs in Competition mode",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 424068,
-     "title": "Save Some for Dyna Blade's Chicks...",
-     "desc": "Defeat Whispy Woods and clear Stage 2 of Competition mode on Hardest difficulty",
-     "points": 5,
-     "ratio": 13,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 424079,
-     "title": "Champion of the Dream Fountain Cup!",
-     "desc": "Defeat King Dedede and clear the Final Stage of Competition mode on Hardest difficulty",
-     "points": 50,
-     "ratio": 168,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|wario s woods": {
-   "raId": 1305,
-   "raTitle": "Wario's Woods",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 8466,
-     "title": "A Walk in the Woods",
-     "desc": "Beat Round 19 in Round Game mode.",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 542663,
-     "title": "A Light Jog",
-     "desc": "Achieve a gold-level sum of best times in the easy Time Race courses.",
-     "points": 5,
-     "ratio": 45,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 8472,
-     "title": "All-Round Master",
-     "desc": "Beat Round 129 in Round Game mode.",
-     "points": 50,
-     "ratio": 354,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|bust move": {
-   "raId": 460,
-   "raTitle": "Bust-A-Move",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 35499,
-     "title": "Bubble Challenge 1",
-     "desc": "Destroy 150 Bubbles in 1P Play or Challenge Record",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 35480,
-     "title": "Under the Sea",
-     "desc": "Starting from Round 37, finish Round 43",
-     "points": 10,
-     "ratio": 21,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 35488,
-     "title": "There's a Boss?",
-     "desc": "Starting from Round 93, Defeat the Boss at Round 100",
-     "points": 50,
-     "ratio": 158,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|lemmings": {
-   "raId": 993,
-   "raTitle": "Lemmings",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 348842,
-     "title": "Level 5 - Fun",
-     "desc": "Complete Levels 1 through 5 on Fun rating",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 366951,
-     "title": "Ohayo Lemming-san!",
-     "desc": "Complete Level 21 on Tricky difficulty and save 100% of Lemmings",
-     "points": 4,
-     "ratio": 41,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 367000,
-     "title": "SUNSOFT SPECIAL 2",
-     "desc": "Complete Level 2 on Sunsoft difficulty and save 100% of Lemmings",
-     "points": 10,
-     "ratio": 1745,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|lemmings 2 tribes": {
-   "raId": 992,
-   "raTitle": "Lemmings 2: The Tribes",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 140597,
-     "title": "You Can Talk!?",
-     "desc": "Click the dot of the \"i\" in \"Lemmings\" on the title screen, start playing the game and watch what happens",
-     "points": 1,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 140563,
-     "title": "Coasting Along",
-     "desc": "Beat Beach Tribe levels 1\u20135 with a Gold Medal",
-     "points": 10,
-     "ratio": 29,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 140595,
-     "title": "SpaceX Could Never",
-     "desc": "Beat every Space Tribe level and save 40 Lemmings in the end",
-     "points": 25,
-     "ratio": 301,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|arkanoid doh it again": {
-   "raId": 392,
-   "raTitle": "Arkanoid: Doh It Again",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 34360,
-     "title": "Multiball",
-     "desc": "Get a D capsule upgrade",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 34384,
-     "title": "Boss 55",
-     "desc": "Beat lvl 55 boss",
-     "points": 5,
-     "ratio": 31,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 34395,
-     "title": "89 to 99 (No Continues)",
-     "desc": "Clear lvl 89 to 98 then beat the game without using a continue",
-     "points": 50,
-     "ratio": 947,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super bomberman 3": {
-   "raId": 3594,
-   "raTitle": "Super Bomberman 3",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 30889,
-     "title": "Lay 'Em Down and Watch 'Em Boom",
-     "desc": "Collect 8 Bomb powerups and reach the maximum bomb count.",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 31103,
-     "title": "Winterland Winner",
-     "desc": "Complete \"Winterland\" without using passwords or continues.",
-     "points": 10,
-     "ratio": 16,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 31105,
-     "title": "Long Live the Bomber",
-     "desc": "Beat the game with 7 or more lives.",
-     "points": 25,
-     "ratio": 53,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super bomberman 4": {
-   "raId": 1374,
-   "raTitle": "Super Bomberman 4",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 5541,
-     "title": "Penetrate & Detonate",
-     "desc": "Obtain the Piercing Bomb item",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 6131,
-     "title": "Not Even Remotely Fair",
-     "desc": "Beat the game while having the Remote Control item",
-     "points": 10,
-     "ratio": 21,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 6132,
-     "title": "Brain Teaser",
-     "desc": "Beat the game while having the default bomb and 9 lives remaining",
-     "points": 25,
-     "ratio": 85,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|pac attack": {
-   "raId": 1086,
-   "raTitle": "Pac-Attack",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 437505,
-     "title": "Two For The Show",
-     "desc": "Clear two or more lines of blocks simultaneously in 1P Normal Mode!",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 437511,
-     "title": "Down To Earth Demeanor",
-     "desc": "Cancel a Fairy by letting it hit the very bottom of the field in 1P Normal Mode.",
-     "points": 5,
-     "ratio": 42,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 437520,
-     "title": "Unflinching",
-     "desc": "Without pausing, reach level 910 on Hyper 900, or level 320 on Hyper 300 in 1P Normal Mode.",
-     "points": 25,
-     "ratio": 789,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|krusty s super fun house": {
-   "raId": 3166,
-   "raTitle": "Krusty's Super Fun House",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 39851,
-     "title": "Fun House Lobby 1-01",
-     "desc": "1-01 is on the upper level, far left.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 39876,
-     "title": "Acute Coulrophobia",
-     "desc": "Kick the magic block in Level 3-05 to unlock 3-07.",
-     "points": 5,
-     "ratio": 32,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 39928,
-     "title": "Krusty the Entrepreneur",
-     "desc": "Complete World 5 without losing a life.",
-     "points": 25,
-     "ratio": 453,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|on ball": {
-   "raId": 1077,
-   "raTitle": "On the Ball",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 81001,
-     "title": "Trained",
-     "desc": "Complete Plane 1 Training Course",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 80976,
-     "title": "Trained II",
-     "desc": "Complete Plane 2 Training course",
-     "points": 5,
-     "ratio": 26,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 80999,
-     "title": "Perfect Lap",
-     "desc": "Finish Monaco GP (Round #94) without suffering any time penalty",
-     "points": 50,
-     "ratio": 643,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|yoshi s cookie": {
-   "raId": 1346,
-   "raTitle": "Yoshi's Cookie",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 178347,
-     "title": "Action Mode Round 1",
-     "desc": "Clear Round 1 on Action Mode",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 179143,
-     "title": "Big Girls don't Cry",
-     "desc": "Win 3 matches against Princess in VS mode (Speed MED=>, Handicap 0)",
-     "points": 5,
-     "ratio": 43,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 178378,
-     "title": "Action Mode Round 40 (High Speed)",
-     "desc": "Go to Round 40 on Action Mode on High Speed",
-     "points": 10,
-     "ratio": 333,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|zoop": {
-   "raId": 1350,
-   "raTitle": "Zoop",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 551637,
-     "title": "Line 'Em Up",
-     "desc": "Clear 5 shapes in a vertical line without using a powerup",
-     "points": 3,
-     "ratio": 7,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 551630,
-     "title": "Triangle Boss",
-     "desc": "Score 100,000 points in any mode",
-     "points": 10,
-     "ratio": 52,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 551624,
-     "title": "Explode, Explode!",
-     "desc": "Clear Stage 20 in any mode",
-     "points": 25,
-     "ratio": 669,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|super solitaire": {
-   "raId": 1236,
-   "raTitle": "Super Solitaire",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 213979,
-     "title": "What Would You Do For A Klondike Bar?",
-     "desc": "Beat Klondike Solitaire (No Hints, or Set Locks Til You Reload Rom)",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 213983,
-     "title": "KNIFE STABBY GAME",
-     "desc": "Beat Cruel Solitaire (No Hints, or Set Locks Til You Reload Rom)",
-     "points": 10,
-     "ratio": 20,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 213986,
-     "title": "Ace of Aces",
-     "desc": "Beat Aces Up Solitaire (No Hints, or Set Locks Til You Reload Rom)",
-     "points": 25,
-     "ratio": 62,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|pieces": {
-   "raId": 1097,
-   "raTitle": "Pieces",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 28809,
-     "title": "Steamed Rice Crab",
-     "desc": "Defeat Rice Bowl Crab.",
-     "points": 5,
-     "ratio": 6,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 28743,
-     "title": "Niagara Falls",
-     "desc": "Complete Scenes Around The World 6. [All Play, Type C]",
-     "points": 10,
-     "ratio": 28,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 28754,
-     "title": "The Perfect Puzzler",
-     "desc": "Complete a puzzle without wrong placements or putting pieces back.[All Play, C]",
-     "points": 25,
-     "ratio": 97,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|clock tower": {
-   "raId": 2374,
-   "raTitle": "Clock Tower",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 14642,
-     "title": "Careful, Jennifer...",
-     "desc": "Cause Jennifer to panic until her status is red",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 14643,
-     "title": "Selfish",
-     "desc": "Get Ending H",
-     "points": 10,
-     "ratio": 12,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 91823,
-     "title": "No Escape",
-     "desc": "Get Ending E",
-     "points": 25,
-     "ratio": 46,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|scooby doo mystery": {
-   "raId": 1147,
-   "raTitle": "Scooby-Doo Mystery",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 131852,
-     "title": "Trolling",
-     "desc": "Find the trolley in the Red Ryan's hold",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 131895,
-     "title": "Wac Attack",
-     "desc": "Complete the Wac-A-Monster bonus game in the amusement park with 25 or more points for a Snack Bonus!",
-     "points": 5,
-     "ratio": 23,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 131942,
-     "title": "Scooby-Doo, Where Are You?",
-     "desc": "Complete the game from the beginning without dying",
-     "points": 50,
-     "ratio": 577,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|kamaitachi no yoru": {
-   "raId": 3115,
-   "raTitle": "Kamaitachi no Yoru",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 628433,
-     "title": "You, Murderer!",
-     "desc": "Unlock the bad ending \"With the Skii Pole...\"",
-     "points": 5,
-     "ratio": 40,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 647607,
-     "title": "I Will Stay by Your Side",
-     "desc": "Unlock the good ending \"Until the Day Your Smile Returns\"",
-     "points": 10,
-     "ratio": 176,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 647649,
-     "title": "Kin no Shiori",
-     "desc": "Obtain the Golden Bookmark by achieving all 43 possible endings and exploring every dialogue route on the same save file",
-     "points": 50,
-     "ratio": 1736,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|otogirisou": {
-   "raId": null,
-   "raTitle": null,
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": null,
-   "picks": [],
-   "unmatched": true
-  },
-  "snes|tsukikomori": {
-   "raId": null,
-   "raTitle": null,
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": null,
-   "picks": [],
-   "unmatched": true
-  },
-  "snes|alice no paint adventure": {
-   "raId": null,
-   "raTitle": null,
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": null,
-   "picks": [],
-   "unmatched": true
-  },
-  "snes|gakkou de atta kowai hanashi": {
-   "raId": null,
-   "raTitle": null,
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": null,
-   "picks": [],
-   "unmatched": true
-  },
-  "snes|firemen": {
-   "raId": 4737,
-   "raTitle": "The Firemen",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 10516,
-     "title": "I'm Counting on You!",
-     "desc": "Clear stage 1 on normal or expert difficulty",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 10521,
-     "title": "Hey, It's Christmas, Man!",
-     "desc": "Clear stage 6 on normal or expert difficulty",
-     "points": 25,
-     "ratio": 170,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 10531,
-     "title": "Legendary Firefighter",
-     "desc": "Achieve the Legendary Firefighter rank on expert difficulty",
-     "points": 100,
-     "ratio": 4127,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|dark half": {
-   "raId": 2607,
-   "raTitle": "Dark Half",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 571331,
-     "title": "The Time of Judgement Has Come",
-     "desc": "Complete the prologue and witness the reincarnation.",
-     "points": 2,
-     "ratio": 10,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 579794,
-     "title": "Merlin the Court Wizard",
-     "desc": "[Falco] Upgrade one of Gilbert's spells to its maximum level for the first time.",
-     "points": 5,
-     "ratio": 139,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 579911,
-     "title": "The Devil Is Actually a Pretty Cool Guy",
-     "desc": "[Rukyu] Defeat Falco and complete the game without having ever exterminated a single optional civilian.",
-     "points": 50,
-     "ratio": 1742,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|ganpuru gunman s proof": {
-   "raId": 2369,
-   "raTitle": "Ganpuru: Gunman's Proof",
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 52495,
-     "title": "KaBOOM!!!",
-     "desc": "Take a treasure chest with Chrysanthemum Fireworks. ",
-     "points": 3,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 52543,
-     "title": "Banker",
-     "desc": "Have $ 9999.",
-     "points": 10,
-     "ratio": 47,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 52556,
-     "title": "Intergalactic Archaeologist",
-     "desc": "Open all chests of the game.",
-     "points": 50,
-     "ratio": 586,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "snes|zakuro no aji": {
-   "raId": null,
-   "raTitle": null,
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": null,
-   "picks": [],
-   "unmatched": true
-  },
-  "snes|metal max 2": {
-   "raId": null,
-   "raTitle": null,
-   "raConsole": "SNES/Super Famicom",
-   "matchScore": null,
-   "picks": [],
-   "unmatched": true
-  },
   "gba|mega man zero 3": {
    "raId": 625,
    "raTitle": "Mega Man Zero 3",
@@ -13584,8 +10512,41 @@
    ],
    "unmatched": false
   },
-  "tg16|sorcerian": {
-   "unmatched": true
+  "tg16|might and magic iii isles of terra": {
+   "raId": 14096,
+   "raTitle": "Might and Magic III: Isles of Terra",
+   "raConsole": "PC Engine CD/TurboGrafx-CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 185225,
+     "title": "The Lonely Heart",
+     "desc": "Visit the tavern in Fountain Head.",
+     "points": 1,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 185308,
+     "title": "Crusaders of Might & Magic",
+     "desc": "Prove worthy of the title of Crusader at the Temple of Moo.",
+     "points": 5,
+     "ratio": 46,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 185419,
+     "title": "Council of Wizards",
+     "desc": "Kill the Rat Overlord in Fountain Head with a party of Sorcerers only. No hirelings.",
+     "points": 25,
+     "ratio": 426,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
   },
   "tg16|vasteel": {
    "raId": 12888,
@@ -13659,9 +10620,8 @@
    ],
    "unmatched": false
   },
-  "tg16|startling odyssey": {
-   "unmatched": true,
-   "denied": true
+  "tg16|exile": {
+   "unmatched": true
   },
   "tg16|devil s crush": {
    "raId": 2291,
@@ -14047,7 +11007,7 @@
    ],
    "unmatched": false
   },
-  "tg16|snatcher": {
+  "tg16|it came from desert": {
    "unmatched": true
   },
   "tg16|j b harold murder club": {
@@ -14131,12 +11091,77 @@
    ],
    "unmatched": false
   },
-  "tg16|gulliver boy": {
-   "unmatched": true,
-   "denied": true
+  "tg16|shape shifter": {
+   "raId": 9874,
+   "raTitle": "Shapeshifter",
+   "raConsole": "PC Engine CD/TurboGrafx-CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 421603,
+     "title": "I have the Power",
+     "desc": "Witness your first solar eclipse.",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 421626,
+     "title": "Clutch Save",
+     "desc": "Experience a Solar Eclipse when you have less than 1 heart left of health.",
+     "points": 10,
+     "ratio": 114,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 421633,
+     "title": "Gem Collector",
+     "desc": "Collect all 52 in world Gems in the game within one play session. (No saves, dropped gems do not count).",
+     "points": 25,
+     "ratio": 3530,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
   },
-  "tg16|graduation": {
-   "unmatched": true
+  "tg16|gate of thunder": {
+   "raId": 8866,
+   "raTitle": "Gate of Thunder",
+   "raConsole": "PC Engine CD/TurboGrafx-CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 168326,
+     "title": "Missile",
+     "desc": "Get the Missile weapon",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 168601,
+     "title": "Base (Normal)",
+     "desc": "Clear Stage 4 on any Difficulty",
+     "points": 10,
+     "ratio": 46,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 168626,
+     "title": "Savior of Galaxy",
+     "desc": "Clear the Game Without Continues on Devil Mode",
+     "points": 50,
+     "ratio": 2485,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
   },
   "tg16|marchen maze": {
    "raId": 19923,
@@ -14174,53 +11199,217 @@
    ],
    "unmatched": false
   },
-  "tg16|mirai shounen conan": {
-   "unmatched": true
-  },
-  "tg16|xak": {
-   "unmatched": true,
-   "denied": true
-  },
-  "tg16|tenchi muyo ryououki": {
-   "unmatched": true
-  },
-  "tg16|urusei yatsura": {
-   "unmatched": true
-  },
-  "tg16|digital comic patlabor chapter of griffon": {
-   "unmatched": true
-  },
-  "tg16|cosmic fantasy bouken shounen yuu": {
-   "raId": 28009,
-   "raTitle": "Cosmic Fantasy: Bouken Shounen Yuu",
+  "tg16|lords of thunder": {
+   "raId": 8867,
+   "raTitle": "Lords of Thunder",
    "raConsole": "PC Engine CD/TurboGrafx-CD",
    "matchScore": 100,
    "picks": [
     {
-     "id": 395704,
-     "title": "Village Hero",
-     "desc": "Save the village from the monsters.",
-     "points": 2,
-     "ratio": 10,
-     "type": "missable",
+     "id": 172360,
+     "title": "Maximum Health",
+     "desc": "Maximize Your HP",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
      "tier": "easy"
     },
     {
-     "id": 395713,
-     "title": "Island Cave Chest Hunter",
-     "desc": "Open all chests in the island cave.",
-     "points": 5,
-     "ratio": 41,
-     "type": "missable",
+     "id": 172405,
+     "title": "Stage 5 Master",
+     "desc": "Finish Helado without using Bombs (no Elixir)",
+     "points": 10,
+     "ratio": 48,
+     "type": "",
      "tier": "intermediate"
     },
     {
-     "id": 395732,
-     "title": "Not Alone Anymore",
-     "desc": "Fly into the stars with a job well done.",
+     "id": 172416,
+     "title": "For Pharina",
+     "desc": "You've Cleared the Game on Super Hard Mode",
+     "points": 50,
+     "ratio": 2334,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bonk s revenge": {
+   "raId": 2280,
+   "raTitle": "Bonk's Revenge",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 83847,
+     "title": "Scarred for Life",
+     "desc": "Eat a Small Meat and turn into Mad Bonk",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 83870,
+     "title": "Vicious Voodoo",
+     "desc": "Defeat Guillorian and clear Round 2 on Expert mode",
+     "points": 10,
+     "ratio": 22,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 83852,
+     "title": "Army of Mini-Bonks",
+     "desc": "Earn 25 lives",
+     "points": 10,
+     "ratio": 213,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bonk 3 bonk s big adventure": {
+   "raId": 2278,
+   "raTitle": "Bonk III: Bonk's Big Adventure",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 46,
+   "picks": [
+    {
+     "id": 245817,
+     "title": "Bonk's BIG Adventure",
+     "desc": "Get the miracle candy powerup to make Bonk huge",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 245820,
+     "title": "A Whale of a Tale",
+     "desc": "Get swallowed by the fish monster and escape ",
+     "points": 5,
+     "ratio": 18,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 245804,
+     "title": "What a Fool King Drool",
+     "desc": "Beat King Drool and win the game",
      "points": 25,
-     "ratio": 205,
+     "ratio": 321,
      "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|dead moon": {
+   "raId": 2289,
+   "raTitle": "Dead Moon",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 399515,
+     "title": "City",
+     "desc": "Clear Scene 1",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 399518,
+     "title": "Cave",
+     "desc": "Clear Scene 4",
+     "points": 10,
+     "ratio": 49,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 399534,
+     "title": "Moonfall",
+     "desc": "Clear the game within a single continue",
+     "points": 50,
+     "ratio": 324,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|silent debuggers": {
+   "raId": 2324,
+   "raTitle": "Silent Debuggers",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 539519,
+     "title": "Sounds Dangerous...",
+     "desc": "Try to reject your mission at Cargo Station Gane",
+     "points": 1,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 539681,
+     "title": "Boots to the Ground",
+     "desc": "Clear Level 4 without using the Jump Unit or getting knocked out, and return to the Com Room",
+     "points": 10,
+     "ratio": 124,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 539533,
+     "title": "Stellar Debugger",
+     "desc": "Clear the game on Hard, with blocks B, C, F, and G still online",
+     "points": 50,
+     "ratio": 2551,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|keith courage in alpha zones": {
+   "raId": 2301,
+   "raTitle": "Keith Courage in Alpha Zones",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 55671,
+     "title": "Clear Rock Zone Overworld",
+     "desc": "Take the Nova Suit to the Underworld",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 55719,
+     "title": "The Eye of Needle Sees the Trick",
+     "desc": "Defeat Baron Chairman without upgrading Nova Sword",
+     "points": 10,
+     "ratio": 135,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 55823,
+     "title": "Half Life Hero",
+     "desc": "Clear the game with 4 hearts or less",
+     "points": 50,
+     "ratio": 2431,
+     "type": "",
      "tier": "advanced"
     }
    ],
@@ -14262,49 +11451,80 @@
    ],
    "unmatched": false
   },
-  "tg16|dragon knight ii": {
-   "raId": 22081,
-   "raTitle": "Dragon Knight II",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
+  "tg16|j j and jeff": {
+   "raId": 7444,
+   "raTitle": "J.J. & Jeff | Kato-chan Ken-chan",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 66,
    "picks": [
     {
-     "id": 279585,
-     "title": "Keyring: Elder Key",
-     "desc": "Obtain the elder key.",
-     "points": 2,
-     "ratio": 15,
+     "id": 346721,
+     "title": "Tsukkomi Boke",
+     "desc": "Gain invincibility.",
+     "points": 1,
+     "ratio": 2,
      "type": "",
      "tier": "easy"
     },
     {
-     "id": 279579,
-     "title": "The Most Evil Door",
-     "desc": "Gain access to floor three of the tower.",
-     "points": 5,
-     "ratio": 46,
+     "id": 346728,
+     "title": "Throw Me A Frickin' Bonus Here",
+     "desc": "Find and enter the cloudy Bonus Room in Field 4-2.",
+     "points": 2,
+     "ratio": 91,
      "type": "",
      "tier": "intermediate"
     },
     {
-     "id": 279588,
-     "title": "End of the Witch's Terror",
-     "desc": "Defeat Mesagna and end the terror.",
-     "points": 25,
-     "ratio": 230,
-     "type": "win_condition",
+     "id": 346702,
+     "title": "Boss Of Bosses",
+     "desc": "Beat the game without using the Continue cheat after 1-1.",
+     "points": 50,
+     "ratio": 3037,
+     "type": "",
      "tier": "advanced"
     }
    ],
    "unmatched": false
   },
-  "tg16|dragon knight iii": {
-   "unmatched": true,
-   "denied": true
+  "tg16|prince of persia": {
+   "raId": 9021,
+   "raTitle": "Prince of Persia",
+   "raConsole": "PC Engine CD/TurboGrafx-CD",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 522271,
+     "title": "Dungeon Crawler",
+     "desc": "Complete Level 1.",
+     "points": 3,
+     "ratio": 10,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 522274,
+     "title": "Blue Suede Guard",
+     "desc": "Complete Level 4.",
+     "points": 5,
+     "ratio": 108,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 522283,
+     "title": "Speed Demon",
+     "desc": "Complete the game with at least 15 minutes remaining.",
+     "points": 25,
+     "ratio": 935,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
   },
-  "tg16|fushigi no umi no nadia": {
-   "unmatched": true,
-   "denied": true
+  "tg16|impossamole": {
+   "unmatched": true
   },
   "sms|castle of illusion starring mickey mouse": {
    "raId": 10554,
@@ -16354,8 +13574,41 @@
   "sms|sega chess": {
    "unmatched": true
   },
-  "sms|mahjong sengoku jidai": {
-   "unmatched": true
+  "sms|dr robotnik s mean bean machine": {
+   "raId": 14364,
+   "raTitle": "Dr. Robotnik's Mean Bean Machine",
+   "raConsole": "Master System",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 514273,
+     "title": "Come to Arms",
+     "desc": "Beat Arms in Scenario Mode",
+     "points": 2,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 514289,
+     "title": "Easy Lessons",
+     "desc": "Complete levels 1-10 in Puzzle Mode in one session",
+     "points": 5,
+     "ratio": 14,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 514288,
+     "title": "Mean Beans Machine",
+     "desc": "Complete the Scenario Mode without using more than 2 continues",
+     "points": 25,
+     "ratio": 83,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
   },
   "sms|trivial pursuit": {
    "raId": 11584,
@@ -19423,8 +16676,9 @@
    ],
    "unmatched": false
   },
-  "genesis|gear works": {
-   "unmatched": true
+  "genesis|shanghai ii dragon s eye": {
+   "unmatched": true,
+   "denied": true
   },
   "genesis|terminator": {
    "raId": 544,
@@ -19997,6 +17251,3181 @@
      "points": 50,
      "ratio": 550,
      "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super mario world": {
+   "raId": 228,
+   "raTitle": "Super Mario World",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 342,
+     "title": "Giddy Up!",
+     "desc": "Catch a ride with a friend",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 383339,
+     "title": "Secrets of Larry",
+     "desc": "Trigger the hidden 1-Up in #7 Larry's Castle.",
+     "points": 3,
+     "ratio": 21,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 524928,
+     "title": "Mini Mario vs. Special World",
+     "desc": "Without returning to the main menu, clear each of the 8 stages in Special World entirely as small Mario without using checkpoints, Starmen, or Yoshis.",
+     "points": 50,
+     "ratio": 424,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super metroid": {
+   "raId": 236,
+   "raTitle": "Super Metroid",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 344,
+     "title": "Packing a Punch",
+     "desc": "Obtain a missile pack",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 605762,
+     "title": "Super Punch",
+     "desc": "Obtain all Super Missiles in the game",
+     "points": 10,
+     "ratio": 27,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 607515,
+     "title": "Steadfast Collector",
+     "desc": "Finish the game with the best ending and obtaining 100% of the items",
+     "points": 50,
+     "ratio": 316,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|mega man x": {
+   "raId": 637,
+   "raTitle": "Mega Man X",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 2225,
+     "title": "Gotta Go Fast",
+     "desc": "Get the ability to dash with the boots upgrade!",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2212,
+     "title": "Shock the Tank",
+     "desc": "Defeat Armored Armadillo without taking damage [No Secret Technique]",
+     "points": 10,
+     "ratio": 20,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 2241,
+     "title": "ZERO Mode",
+     "desc": "Beat the game without any Sub Tanks, Heart Containers, or the body upgrade. Passwords are allowed",
+     "points": 50,
+     "ratio": 230,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|mega man x2": {
+   "raId": 629,
+   "raTitle": "Mega Man X2",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 248960,
+     "title": "Staying for the Night",
+     "desc": "Enjoy the city view while at full night in Wheel Gator Stage",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 14345,
+     "title": "Magna Man",
+     "desc": "Defeat Magna Centipede using only the X-Buster",
+     "points": 10,
+     "ratio": 14,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 183953,
+     "title": "Maverick Power",
+     "desc": "Beat the game without dying",
+     "points": 50,
+     "ratio": 196,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super castlevania iv": {
+   "raId": 562,
+   "raTitle": "Super Castlevania IV",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4770,
+     "title": "Whip It Good",
+     "desc": "It's not too late...",
+     "points": 3,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 4750,
+     "title": "You're the Real Monster",
+     "desc": "Defeated the Monster without taking damage",
+     "points": 10,
+     "ratio": 68,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 21488,
+     "title": "Centuries-Old Knowledge",
+     "desc": "Complete a quest without dying",
+     "points": 100,
+     "ratio": 1517,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|contra iii alien wars": {
+   "raId": 344,
+   "raTitle": "Contra III: The Alien Wars",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1965,
+     "title": "Neo City Streets",
+     "desc": "Complete Stage 1 on any difficulty",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 2007,
+     "title": "Battle of the Blazing Sky Pro",
+     "desc": "Complete Stage 4 without getting hit on any difficulty",
+     "points": 10,
+     "ratio": 67,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 2022,
+     "title": "Neo City God",
+     "desc": "Complete the game without getting hit on any difficulty",
+     "points": 100,
+     "ratio": 998,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|donkey kong country": {
+   "raId": 337,
+   "raTitle": "Donkey Kong Country",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 189332,
+     "title": "Banana Hoard Checkup",
+     "desc": "Return to your banana hoard in Jungle Hijinxs after completing the game",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2471,
+     "title": "The Pleasure's All Mine",
+     "desc": "Find all of the Bonus Rooms in Monkey Mines",
+     "points": 10,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 189365,
+     "title": "Baby Cranky Challenge",
+     "desc": "Finish every level and beat the game in less than 1 hour and 10 minutes of in-game time; saving is allowed",
+     "points": 50,
+     "ratio": 292,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|donkey kong country 2 diddy s kong quest": {
+   "raId": 466,
+   "raTitle": "Donkey Kong Country 2: Diddy's Kong Quest",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 163293,
+     "title": "Plundered Pirate Pennies",
+     "desc": "Receive 75 Kremkoins in Pirate Panic",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 163319,
+     "title": "Chamber Chitin Crusher",
+     "desc": "Using only Dixie, defeat ten Zingers while you are invincible in Chain Link Chamber",
+     "points": 5,
+     "ratio": 21,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 163292,
+     "title": "Diddy's Konquest",
+     "desc": "Reach 102% completion in Hard Mode",
+     "points": 50,
+     "ratio": 229,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|donkey kong country 3 dixie kong s double trouble": {
+   "raId": 473,
+   "raTitle": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 347772,
+     "title": "Kolorful Kongs",
+     "desc": "Beat any level with alternative colors as Player 1",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 1079,
+     "title": "Ridge Racer",
+     "desc": "Complete every level in Razor Ridge",
+     "points": 10,
+     "ratio": 16,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 17458,
+     "title": "Kritical Klock",
+     "desc": "Defeat Baron K. Roolenstein in Kaos Kore in less than two hours of in-game time after the start of the game; saving is allowed",
+     "points": 50,
+     "ratio": 134,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|wild guns": {
+   "raId": 340,
+   "raTitle": "Wild Guns",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 41111,
+     "title": "No Time for Children's Toys",
+     "desc": "Obtain the Pop Gun and spend all of its ammo on Normal difficulty or higher",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 41128,
+     "title": "Final Deathless Desperado - Vault",
+     "desc": "Reach the Vault Hitmen in the second area of the Final Fight on Normal difficulty or higher without dying",
+     "points": 5,
+     "ratio": 15,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 41187,
+     "title": "No Powder for You, Monkey!",
+     "desc": "Beat the game on Normal difficulty or higher without using any bombs and without using any continues",
+     "points": 25,
+     "ratio": 221,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|hagane final conflict": {
+   "raId": 409,
+   "raTitle": "Hagane: The Final Conflict",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 58895,
+     "title": "Max Shurikens",
+     "desc": "Collect 99 Shurikens",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 113784,
+     "title": "Not So Disaster ",
+     "desc": "Clear 1st stage deathless",
+     "points": 10,
+     "ratio": 71,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 113762,
+     "title": "Now This is the End for Real",
+     "desc": "Finish 2nd loop.",
+     "points": 50,
+     "ratio": 929,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|sunset riders": {
+   "raId": 333,
+   "raTitle": "Sunset Riders",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 106546,
+     "title": "Where There's Smoke...",
+     "desc": "Watch Billy's idle animation",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 1109,
+     "title": "You Got Me!",
+     "desc": "Defeat Hawkeye Hank Hatfield on Hard difficulty",
+     "points": 5,
+     "ratio": 20,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 1119,
+     "title": "I Say, Bit of Bad Luck!",
+     "desc": "Defeat Sir Richard Rose on Hard difficulty",
+     "points": 50,
+     "ratio": 352,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super punch out": {
+   "raId": 539,
+   "raTitle": "Super Punch-Out!!",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4320,
+     "title": "Gabby Jay",
+     "desc": "Defeat Gabby Jay.",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 248862,
+     "title": "Artful Dodger",
+     "desc": "While fighting Mad Clown, endure the first three ball throwing attack sequences without being hit during them without pausing.",
+     "points": 10,
+     "ratio": 45,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 248834,
+     "title": "Fighting Pai Mei",
+     "desc": "Defeat Hoy Quarlow in under 19 seconds without pausing.",
+     "points": 25,
+     "ratio": 394,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|teenage mutant ninja turtles iv turtles in time": {
+   "raId": 350,
+   "raTitle": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 832,
+     "title": "Big Apple, 3 AM",
+     "desc": "Clear Scene 1",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 839,
+     "title": "Where No Turtle Has Gone Before",
+     "desc": "Clear Scene 9",
+     "points": 25,
+     "ratio": 49,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 11741,
+     "title": "So Many Turtles!!",
+     "desc": "Complete the game with 7 or more lives in reserve on Hard [No Codes]",
+     "points": 50,
+     "ratio": 449,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|star fox": {
+   "raId": 351,
+   "raTitle": "Star Fox",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 5138,
+     "title": "The Peppy Special",
+     "desc": "Do a barrel roll!",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 857,
+     "title": "Lean, Mean, Lernaean Machine",
+     "desc": "Complete Stage-4: Sector Y on the Level 2 route",
+     "points": 10,
+     "ratio": 37,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 5166,
+     "title": "Liberator of Lylat",
+     "desc": "Complete any route with a score of 95% or higher on all stages without using the Black Hole",
+     "points": 50,
+     "ratio": 264,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|actraiser": {
+   "raId": 270,
+   "raTitle": "ActRaiser",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 394360,
+     "title": "Above the Murck",
+     "desc": "Obtain the 1-up in Bloodpool Act-1 in Normal mode.",
+     "points": 2,
+     "ratio": 3,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 9444,
+     "title": "Dark Depths",
+     "desc": "Clear Fillmore Act-2 in Professional mode.",
+     "points": 10,
+     "ratio": 26,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 9455,
+     "title": "Peaceful World",
+     "desc": "Defeat Tanzra in Professional mode.",
+     "points": 50,
+     "ratio": 230,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|demon s crest": {
+   "raId": 628,
+   "raTitle": "Demon's Crest",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 32646,
+     "title": "Ready to Bust Your Skull?",
+     "desc": "Enter the hard difficulty Trio the Pago minigame",
+     "points": 2,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 36287,
+     "title": "Belth Butcher",
+     "desc": "Slay Belth without using potions or spells and without taking damage",
+     "points": 10,
+     "ratio": 41,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 41747,
+     "title": "Professional Arremer",
+     "desc": "Defeat Dark Demon without using any Ginseng or Elixir potions",
+     "points": 50,
+     "ratio": 450,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super ghouls n ghosts": {
+   "raId": 1216,
+   "raTitle": "Super Ghouls 'n Ghosts",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 2787,
+     "title": "Thou Needeth a Wet Nurse",
+     "desc": "Get transformed into a baby",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2783,
+     "title": "Noble Knight",
+     "desc": "Beat the game on Normal difficulty or harder without using the level select cheat",
+     "points": 10,
+     "ratio": 47,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 2802,
+     "title": "Holy Crusader",
+     "desc": "Beat the game without using any continues or the level select cheat - lives must be kept at default or lower",
+     "points": 50,
+     "ratio": 441,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|sparkster": {
+   "raId": 1174,
+   "raTitle": "Sparkster",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 13802,
+     "title": "Level Up!",
+     "desc": "Collect 100 crystals and get an extra life",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 260167,
+     "title": "Slash 'em Up",
+     "desc": "Finish Stage 7",
+     "points": 10,
+     "ratio": 48,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 15769,
+     "title": "Long Live the King",
+     "desc": "Defeat Generalissimo Lioness without taking damage",
+     "points": 50,
+     "ratio": 1023,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|zombies ate my neighbors": {
+   "raId": 405,
+   "raTitle": "Zombies Ate My Neighbors",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 2931,
+     "title": "Wet Zombie Party",
+     "desc": "Fire the Squirt Gun 100 times.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2838,
+     "title": "Squeaking Planks",
+     "desc": "Complete Level 35: Boardwalk of Terrors.",
+     "points": 10,
+     "ratio": 91,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 324318,
+     "title": "Terror of Dr. Tongue!",
+     "desc": "Complete all standard and bonus levels in one run without using passwords! (Bonus Level 1 not included.)",
+     "points": 100,
+     "ratio": 4276,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|legend of zelda link to past": {
+   "raId": 355,
+   "raTitle": "The Legend of Zelda: A Link to the Past",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 943,
+     "title": "Illuminating",
+     "desc": "Obtain the Lamp from the cell block.",
+     "points": 2,
+     "ratio": 2,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 2361,
+     "title": "Crystal in the Statue",
+     "desc": "Free the maiden from Thieves' Town.",
+     "points": 10,
+     "ratio": 20,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 314433,
+     "title": "Link's Not Old Enough To Drink",
+     "desc": "Defeat Ganon with a silver arrow and reach the Triforce without having collected any bottles during the game.",
+     "points": 25,
+     "ratio": 192,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|terranigma": {
+   "raId": 242,
+   "raTitle": "Terranigma",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 14071,
+     "title": "Nice to Yo-Meet You!",
+     "desc": "Open Pandora's Box",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 14391,
+     "title": "Goodbye to Grief",
+     "desc": "Save Meilin in the Louran Ruins",
+     "points": 5,
+     "ratio": 8,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 15241,
+     "title": "Geology Rocks!",
+     "desc": "Collect every Magirock in the game",
+     "points": 25,
+     "ratio": 67,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|illusion of gaia": {
+   "raId": 945,
+   "raTitle": "Illusion of Gaia",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 21740,
+     "title": "Grass Spliff",
+     "desc": "Receive an Herb from Gem the Jeweler",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 21750,
+     "title": "Whack-a-Mole",
+     "desc": "Defeat Castoth on Larai Cliff and find the Incan Gold Ship",
+     "points": 10,
+     "ratio": 15,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 21776,
+     "title": "Seven Wonders of the Ancient World",
+     "desc": "Defeat the Mummy Queen in the Great Pyramid without getting hit",
+     "points": 50,
+     "ratio": 207,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|soul blazer": {
+   "raId": 1168,
+   "raTitle": "Soul Blazer",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4761,
+     "title": "Now Go and Save the World",
+     "desc": "Get the Sword of Life - you're on a mission from God!",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 31335,
+     "title": "Cherub",
+     "desc": "Reach level 30 and drive the forces of Deathtoll from this world.",
+     "points": 10,
+     "ratio": 20,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 31552,
+     "title": "Defeating the Demon Falcon",
+     "desc": "Defeat the Demon Falcon without taking damage.",
+     "points": 50,
+     "ratio": 134,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|secret of evermore": {
+   "raId": 821,
+   "raTitle": "Secret of Evermore",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 10193,
+     "title": "Not in Kansas Anymore",
+     "desc": "Welcome to Prehistoria",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 10195,
+     "title": "It's Tough to be a Bug",
+     "desc": "Defeat Thraxx",
+     "points": 10,
+     "ratio": 15,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 10235,
+     "title": "Dance, Magic, Dance!",
+     "desc": "Raise every alchemy formula, excluding Call Up and Levitate, to level 3",
+     "points": 25,
+     "ratio": 104,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|lost vikings": {
+   "raId": 1003,
+   "raTitle": "The Lost Vikings",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 255473,
+     "title": "I Know How to Aim",
+     "desc": "As Baleog, keep an arrow ready for several seconds",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 256606,
+     "title": "Cache of Cairo",
+     "desc": "Complete level 14 after collecting four items",
+     "points": 5,
+     "ratio": 21,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 258691,
+     "title": "Unwhackable",
+     "desc": "Complete all of the Wacky levels without restarting or dying",
+     "points": 50,
+     "ratio": 456,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|lost vikings ii": {
+   "raId": 1002,
+   "raTitle": "The Lost Vikings II",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 23584,
+     "title": "Transylvania Mania",
+     "desc": "Complete Level 7",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 23594,
+     "title": "The Deadliest Warriors Around",
+     "desc": "Complete Level 19 without \"help\"",
+     "points": 10,
+     "ratio": 28,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 23631,
+     "title": "Mr. Loki, You've Got a Lovely Daughter",
+     "desc": "Complete Level 28 without any characters taking damage and without \"help\"",
+     "points": 25,
+     "ratio": 131,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|flashback quest for identity": {
+   "raId": 245,
+   "raTitle": "Flashback: The Quest for Identity",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 140185,
+     "title": "Well Me, It's Been Nice Talking to Myself",
+     "desc": "Watch the message left behind for you on the holocube",
+     "points": 1,
+     "ratio": 1,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 140199,
+     "title": "New Civilizations",
+     "desc": "Teleport to the alien homeworld",
+     "points": 5,
+     "ratio": 31,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 140214,
+     "title": "Remember Me",
+     "desc": "Complete the game on expert difficulty in one session",
+     "points": 50,
+     "ratio": 981,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|out of this world": {
+   "raId": 1081,
+   "raTitle": "Out of This World",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 29166,
+     "title": "Hostile Environment",
+     "desc": "Out of the frying pan, into the fire.",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 29167,
+     "title": "Left Behind",
+     "desc": "A short, but fruitful, co-operative effort.",
+     "points": 10,
+     "ratio": 14,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 29171,
+     "title": "Mighty Vessel",
+     "desc": "Escape from the heart of the enemy, only to land in their stomach.",
+     "points": 25,
+     "ratio": 47,
+     "type": "progression",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|prince of persia": {
+   "raId": 1113,
+   "raTitle": "Prince of Persia",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 8680,
+     "title": "Greenhorn Guard",
+     "desc": "Defeat a green Soldier",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 8678,
+     "title": "Terror Before the Throne",
+     "desc": "Clear Level 19",
+     "points": 10,
+     "ratio": 38,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 8698,
+     "title": "Best Not Keep Her Waiting!",
+     "desc": "Beat the game with at least 60 minutes remaining and without using any passwords",
+     "points": 50,
+     "ratio": 531,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|blackthorne": {
+   "raId": 436,
+   "raTitle": "Blackthorne",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 47329,
+     "title": "Xandralite Mines",
+     "desc": "Complete the first area of the Mines of Galadril",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 47475,
+     "title": "Statue of Thoros",
+     "desc": "Complete the fourth area of the Wastelands of Thoros",
+     "points": 10,
+     "ratio": 36,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 47719,
+     "title": "Your Reign Is Over!",
+     "desc": "Defeat Sarlac without taking damage",
+     "points": 50,
+     "ratio": 259,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|goof troop": {
+   "raId": 238,
+   "raTitle": "Goof Troop",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1437,
+     "title": "Extra Goof",
+     "desc": "Collect your first 6 Hearts in Game (1P-2P)",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 19672,
+     "title": "The Cooler Pirate Ship",
+     "desc": "Reach Level 5 - The Pirate Ship with Max (1P-2P)",
+     "points": 10,
+     "ratio": 23,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 22402,
+     "title": "No Fruits Allowed 5",
+     "desc": "Finish Stage 5 without eating any fruits and never have more than 2 lives (1P)",
+     "points": 25,
+     "ratio": 98,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|equinox": {
+   "raId": 465,
+   "raTitle": "Equinox",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 941,
+     "title": "Time to Fight Back",
+     "desc": "Knife weapon collected",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 153616,
+     "title": "Troll Hunter IV",
+     "desc": "Defeat an overworld troll using the twin knife",
+     "points": 5,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 153612,
+     "title": "Ice Palace Token Dash",
+     "desc": "Area 8 - Obtain all twelve tokens in one session (No Game Overs)",
+     "points": 25,
+     "ratio": 188,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|brain lord": {
+   "raId": 443,
+   "raTitle": "Brain Lord",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 32446,
+     "title": "Pest Control",
+     "desc": "Kill all the mice in the attic (Arcs)",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 32468,
+     "title": "Kass",
+     "desc": "Buy the deceased jade fairy from Meister",
+     "points": 10,
+     "ratio": 18,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 32495,
+     "title": "Tough Warrior",
+     "desc": "Reach the maximum HP (19)",
+     "points": 25,
+     "ratio": 75,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|young merlin": {
+   "raId": 1348,
+   "raTitle": "Young Merlin",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 204470,
+     "title": "Tiger's Eye",
+     "desc": "Bring the Indigo and Orange gems to the Lady of the Lake.",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 204478,
+     "title": "Daffodil",
+     "desc": "Plant a Daffodil next to a Wooden Heart.",
+     "points": 5,
+     "ratio": 26,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 204488,
+     "title": "[Heartless] Dark Lord",
+     "desc": "Start a new game and, without collecting heart containers, defeat the Shadow King's final form.",
+     "points": 50,
+     "ratio": 495,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|nosferatu": {
+   "raId": 283,
+   "raTitle": "Nosferatu",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 659,
+     "title": "First Floor",
+     "desc": "Beat Stage 1",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 661,
+     "title": "Third Floor",
+     "desc": "Beat Stage 3",
+     "points": 10,
+     "ratio": 36,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 665,
+     "title": "The Good Reunion",
+     "desc": "Get the good ending on hard difficulty",
+     "points": 25,
+     "ratio": 173,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|legend of mystical ninja": {
+   "raId": 990,
+   "raTitle": "The Legend of the Mystical Ninja",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 178106,
+     "title": "Checkpoint",
+     "desc": "Collect an Elephant",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 178136,
+     "title": "Overwhelm the Ninja Castle",
+     "desc": "Complete Warlock Zone V: Ninja Castle",
+     "points": 10,
+     "ratio": 29,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 178167,
+     "title": "The Real Mystical Ninja",
+     "desc": "Beat the Game without any Golden Cat and without losing a Life (no password)",
+     "points": 50,
+     "ratio": 848,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super adventure island ii": {
+   "raId": 1197,
+   "raTitle": "Super Adventure Island II",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 36971,
+     "title": "Silver Sword",
+     "desc": "Obtain the Silver Sword",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 37003,
+     "title": "Bad Tentacle Day",
+     "desc": "Defeat the Octopus and obtain the Moon Stone",
+     "points": 10,
+     "ratio": 15,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 37019,
+     "title": "Save the Girl!",
+     "desc": "Defeat the final boss and save Tina and the King!",
+     "points": 25,
+     "ratio": 44,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|alcahest": {
+   "raId": 2639,
+   "raTitle": "Alcahest",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 289176,
+     "title": "Dog Cooker",
+     "desc": "Recruit Garstein the mage on normal or higher difficulty.",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 289202,
+     "title": "[Stage 4] Utah, Get Me Two!",
+     "desc": "Ride the Magic Board to the Sky Fortress without being damaged or summoning a Guardian.",
+     "points": 5,
+     "ratio": 60,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 289274,
+     "title": "AlcaBEST",
+     "desc": "Complete the entire game without dying on hard or higher difficulty without using a password.",
+     "points": 50,
+     "ratio": 1696,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|jurassic park": {
+   "raId": 971,
+   "raTitle": "Jurassic Park",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 37814,
+     "title": "Pachycephalosaurs",
+     "desc": "Score 2,000 points.",
+     "points": 5,
+     "ratio": 8,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 37795,
+     "title": "The Boat for the Mainland Will Be Leaving at 19:00",
+     "desc": "Kill all of the dinosaurs on the ship.",
+     "points": 10,
+     "ratio": 19,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 37797,
+     "title": "When the Dinosaurs Ruled the Earth",
+     "desc": "Finish the game.",
+     "points": 50,
+     "ratio": 99,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|chrono trigger": {
+   "raId": 319,
+   "raTitle": "Chrono Trigger",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 2091,
+     "title": "But the Future Refused to Change...",
+     "desc": "Defeated by Lavos (Ending #13)",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 4709,
+     "title": "Frog of War",
+     "desc": "Defeat Spekkio's weakest form",
+     "points": 5,
+     "ratio": 23,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 2247,
+     "title": "Master of War",
+     "desc": "Defeat Spekkio's ultimate form",
+     "points": 50,
+     "ratio": 316,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|final fantasy iv": {
+   "raId": 3528,
+   "raTitle": "Final Fantasy IV",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 108622,
+     "title": "The Departure",
+     "desc": "\"So many times a man's thoughts will waver, that it turns him back from honored paths...\"",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 108665,
+     "title": "Supreme Aim",
+     "desc": "Kill 10 miniaturized enemies in one session using the White Mage's \"Aim\" command",
+     "points": 5,
+     "ratio": 8,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 108720,
+     "title": "One of a Kind",
+     "desc": "Obtain the elusive Adamant Armor - congratulations, you deserve it!",
+     "points": 50,
+     "ratio": 87,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|final fantasy v": {
+   "raId": 1386,
+   "raTitle": "Final Fantasy V",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 16942,
+     "title": "The Chosen Warriors",
+     "desc": "Obtain the crystals from wind temple",
+     "points": 3,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 16974,
+     "title": "Gilgamesh vs Heroes - Round 3",
+     "desc": "Steal the Genji Shield from Gilgamesh and then defeat him",
+     "points": 10,
+     "ratio": 19,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 17037,
+     "title": "Master Treasurer",
+     "desc": "Obtain every treasure in the game",
+     "points": 50,
+     "ratio": 124,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|final fantasy vi": {
+   "raId": 341,
+   "raTitle": "Final Fantasy VI",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4962,
+     "title": "Elixir-in-a-Clock",
+     "desc": "The first of many",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 6705,
+     "title": "Shielded from View",
+     "desc": "Find the well-hidden Aegis Shield in Kefka's Tower",
+     "points": 5,
+     "ratio": 20,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 7296,
+     "title": "Low-Level Game Enthusiast",
+     "desc": "Clear the game with no character exceeding level 30",
+     "points": 50,
+     "ratio": 385,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|earthbound": {
+   "raId": 264,
+   "raTitle": "EarthBound",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 7808,
+     "title": "You'll Catch Cold Dressed Like That!",
+     "desc": "Head out in your PJs",
+     "points": 1,
+     "ratio": 1,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 13678,
+     "title": "Truffle Uppagus",
+     "desc": "Find a Magic Truffle in Deep Darkness.",
+     "points": 5,
+     "ratio": 15,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 14777,
+     "title": "Bionic Slugger",
+     "desc": "Obtain the Gutsy Bat",
+     "points": 50,
+     "ratio": 219,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super mario rpg legend of seven stars": {
+   "raId": 471,
+   "raTitle": "Super Mario RPG: Legend of the Seven Stars",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 5816,
+     "title": "The Mario Behind the Curtain",
+     "desc": "Find the magical curtain in Booster's Tower that makes you feel young again",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 147248,
+     "title": "Mario Sensei",
+     "desc": "Defeat Jinx three times and take over the Dojo",
+     "points": 10,
+     "ratio": 38,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 120118,
+     "title": "Where's My Super Suit",
+     "desc": "Perform 100 consecutive Super Jumps to deserve a super reward",
+     "points": 100,
+     "ratio": 1503,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|secret of mana": {
+   "raId": 400,
+   "raTitle": "Secret of Mana",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 18017,
+     "title": "Voices in My Head",
+     "desc": "Find and obtain the Sword",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 18026,
+     "title": "Spring Beak",
+     "desc": "Defeat Spring Beak at Forest of Seasons",
+     "points": 5,
+     "ratio": 10,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 18078,
+     "title": "Weapons Master",
+     "desc": "Attain level 8 with every weapon as the Hero",
+     "points": 25,
+     "ratio": 94,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|trials of mana": {
+   "raId": 1391,
+   "raTitle": "Trials of Mana",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 29209,
+     "title": "Meridian Child",
+     "desc": "Be chosen as a host by a Faerie",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 29234,
+     "title": "The Motherlode",
+     "desc": "Defeat Land Umber, the God Beast of Earth",
+     "points": 10,
+     "ratio": 21,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 29252,
+     "title": "It's a Secret to Everybody",
+     "desc": "Kill the Black Rabite",
+     "points": 25,
+     "ratio": 101,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|lufia ii rise of sinistrals": {
+   "raId": 1005,
+   "raTitle": "Lufia II: Rise of the Sinistrals",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 17553,
+     "title": "Training Day",
+     "desc": "Complete the training dungeon",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 17576,
+     "title": "Final Countdown",
+     "desc": "Bring peace to the world",
+     "points": 25,
+     "ratio": 53,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 114734,
+     "title": "R. A. Legend - Lufia II",
+     "desc": "Legitimately defeat the Master Jelly in the Ancient Cave reducing its HP to 0",
+     "points": 100,
+     "ratio": 454,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|dragon quest v": {
+   "raId": 2148,
+   "raTitle": "Dragon Quest V",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 40277,
+     "title": "Reward for the Rescue",
+     "desc": "Acquire the Handwoven Cape",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 61407,
+     "title": "Quicker than Quicksilver",
+     "desc": "Defeat a King Metal",
+     "points": 5,
+     "ratio": 9,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 61413,
+     "title": "Underworld Challenge",
+     "desc": "Defeat Esturk in 25 turns or less (no cheating)",
+     "points": 25,
+     "ratio": 50,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|dragon quest vi": {
+   "raId": 6013,
+   "raTitle": "Dragon Quest VI",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 56418,
+     "title": "Only You...",
+     "desc": "...can prevent forest fires.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 56501,
+     "title": "Where's Rocky When You Need Him?",
+     "desc": "Drago joined the group!",
+     "points": 5,
+     "ratio": 12,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 56516,
+     "title": "The Boss of Bosses",
+     "desc": "Defeat Dark Dream in 20 or less turns to watch him slap around Deathtamoor.",
+     "points": 50,
+     "ratio": 145,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|ogre battle march of black queen": {
+   "raId": 1412,
+   "raTitle": "Ogre Battle: The March of the Black Queen",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 62245,
+     "title": "Beginning",
+     "desc": "Complete \"Castle Of Warren\"",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 62255,
+     "title": "Glass Pumpkin",
+     "desc": "Liberate All Cities and Temples the Complete \"Deneb's Garden\"",
+     "points": 5,
+     "ratio": 18,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 63252,
+     "title": "Big Happy Family",
+     "desc": "Recruit All 18 Special Characters",
+     "points": 25,
+     "ratio": 336,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|fire emblem monsho no nazo": {
+   "raId": 6388,
+   "raTitle": "Fire Emblem: Monsho No Nazo",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 67291,
+     "title": "Marth's Journey",
+     "desc": "Book I - Complete Chapter 1",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 78897,
+     "title": "Dragon's Shop",
+     "desc": "Find the Secret Shop in Book II: Final Chapter",
+     "points": 10,
+     "ratio": 31,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 78902,
+     "title": "No One Left Behind II",
+     "desc": "Complete Book II with all possible recruits and without any of them dying",
+     "points": 50,
+     "ratio": 160,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|fire emblem thracia 776": {
+   "raId": 2879,
+   "raTitle": "Fire Emblem: Thracia 776",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 131617,
+     "title": "The Warrior of Fiana",
+     "desc": "Finish Chapter 1.",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 131675,
+     "title": "General of Alster",
+     "desc": "Recruit Conomor in Chapter 19.",
+     "points": 10,
+     "ratio": 82,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 160751,
+     "title": "Perfect Tactician",
+     "desc": "Fulfill the requirements for an SSS ranking upon completing the game.",
+     "points": 100,
+     "ratio": 1150,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|bahamut lagoon": {
+   "raId": 2257,
+   "raTitle": "Bahamut Lagoon",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 129129,
+     "title": "Opaque Memories",
+     "desc": "Talk with Sendak about the day you left.",
+     "points": 3,
+     "ratio": 4,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 129251,
+     "title": "Spread Your Wings To The Future",
+     "desc": "Evolve one of your dragons to a class 4.",
+     "points": 10,
+     "ratio": 37,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 129270,
+     "title": "Edge Of Insanity",
+     "desc": "Complete side quest Hard Dungeon.",
+     "points": 50,
+     "ratio": 399,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|breath of fire": {
+   "raId": 449,
+   "raTitle": "Breath of Fire",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 17734,
+     "title": "Wake Up Warrior",
+     "desc": "Complete the intro part of the game",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 17755,
+     "title": "Lost in My Mind",
+     "desc": "Find the cure for Nina's amnesia",
+     "points": 10,
+     "ratio": 19,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 17760,
+     "title": "The Goddess of Destruction",
+     "desc": " Defeat the goddess Tyr and get the best  ending",
+     "points": 50,
+     "ratio": 97,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|breath of fire ii": {
+   "raId": 450,
+   "raTitle": "Breath of Fire II",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 16672,
+     "title": "Taking The Garbage For A Walk",
+     "desc": "Help bow escape",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 16668,
+     "title": "Destined Child",
+     "desc": "Complete the intro",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 16715,
+     "title": "Hero Sacrifice",
+     "desc": "Ending 2 - Complete the game without making TownShip fly",
+     "points": 10,
+     "ratio": 20,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|shadowrun": {
+   "raId": 566,
+   "raTitle": "Shadowrun",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 1964,
+     "title": "Byte Me!",
+     "desc": "Collect 1,024 nuyen at one time",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 556073,
+     "title": "You Were the Chosen One!",
+     "desc": "Get betrayed by one of your team members while in Drake Tower and eliminate the traitor",
+     "points": 5,
+     "ratio": 33,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 556078,
+     "title": "Lone Wolf",
+     "desc": "Complete the game without learning the \"Hiring\" keyword",
+     "points": 50,
+     "ratio": 366,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|robotrek": {
+   "raId": 1135,
+   "raTitle": "Robotrek",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 116937,
+     "title": "Total Dedication To His Work",
+     "desc": "Read the Rococo Mayor's Day Planner. (Before completing Clock Tower)",
+     "points": 1,
+     "ratio": 2,
+     "type": "missable",
+     "tier": "easy"
+    },
+    {
+     "id": 116995,
+     "title": "Say Che-e-e-e-se!",
+     "desc": "Be photographed in the first photo taken at the inauguration of Mayor's House in the past as a cheese eater ... Squeak!",
+     "points": 5,
+     "ratio": 29,
+     "type": "missable",
+     "tier": "intermediate"
+    },
+    {
+     "id": 117023,
+     "title": "Self-Taught Inventor",
+     "desc": "Finish the game without reading any Inventor's Friend.",
+     "points": 50,
+     "ratio": 414,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|live live": {
+   "raId": 1411,
+   "raTitle": "Live-A-Live",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 39427,
+     "title": "Caveman's Game",
+     "desc": "Prehistory: Manage to gather 20 Cavemen inside the room",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 39459,
+     "title": "Castellan",
+     "desc": "Twilight of Edo Japan: Prove you are a pacifist and obtain 10 Castellas as your reward",
+     "points": 3,
+     "ratio": 11,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 39538,
+     "title": "The Chosen Hero",
+     "desc": "Final Chapter: Defeat Pure Odio with only one character in the party",
+     "points": 25,
+     "ratio": 117,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|tetris attack": {
+   "raId": 815,
+   "raTitle": "Tetris Attack",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 2974,
+     "title": "Keep It Below the Lip",
+     "desc": "Clear all 5 stages of Round 1 in Stage Clear mode",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 2975,
+     "title": "Just Barging In Like That...",
+     "desc": "Defeat Bowser and clear the Special Stage in Stage Clear mode",
+     "points": 10,
+     "ratio": 31,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 2947,
+     "title": "Endless World of Yoshis",
+     "desc": "Clear Endless mode with a final score of 99,999 points",
+     "points": 50,
+     "ratio": 223,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super puyo puyo tsuu remix": {
+   "raId": 3834,
+   "raTitle": "Super Puyo Puyo Tsuu Remix",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 35560,
+     "title": "Annoyance",
+     "desc": "Perform a 2-chain or higher in a single player mode.",
+     "points": 5,
+     "ratio": 6,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 35582,
+     "title": "Lovestruck Prince",
+     "desc": "On Normal or higher difficulty, defeat Satan at the end of Tower mode.",
+     "points": 25,
+     "ratio": 60,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 35594,
+     "title": "The End of an Epic Journey",
+     "desc": "Without continuing, defeat opponents 23 through 33 in Rally mode.",
+     "points": 50,
+     "ratio": 696,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|tetris and dr mario": {
+   "raId": 1259,
+   "raTitle": "Tetris & Dr. Mario",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 168843,
+     "title": "How I Met Your Mother",
+     "desc": "Start a game of Mixed Match",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 168846,
+     "title": "Level 5 HIGH Winner",
+     "desc": "Clear virus levels 0 to 5 in one playthrough on High speed",
+     "points": 10,
+     "ratio": 26,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 170492,
+     "title": "Professional Surgeon",
+     "desc": "Clear virus levels 0 to 20 in one playthrough on High speed",
+     "points": 50,
+     "ratio": 686,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|kirby s avalanche": {
+   "raId": 985,
+   "raTitle": "Kirby's Avalanche",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 81190,
+     "title": "Amorphous Accumulation",
+     "desc": "Connect 5 blobs in Competition mode",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 424068,
+     "title": "Save Some for Dyna Blade's Chicks...",
+     "desc": "Defeat Whispy Woods and clear Stage 2 of Competition mode on Hardest difficulty",
+     "points": 5,
+     "ratio": 13,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 424079,
+     "title": "Champion of the Dream Fountain Cup!",
+     "desc": "Defeat King Dedede and clear the Final Stage of Competition mode on Hardest difficulty",
+     "points": 50,
+     "ratio": 172,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|wario s woods": {
+   "raId": 1305,
+   "raTitle": "Wario's Woods",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 8466,
+     "title": "A Walk in the Woods",
+     "desc": "Beat Round 19 in Round Game mode.",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 542663,
+     "title": "A Light Jog",
+     "desc": "Achieve a gold-level sum of best times in the easy Time Race courses.",
+     "points": 5,
+     "ratio": 48,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 8472,
+     "title": "All-Round Master",
+     "desc": "Beat Round 129 in Round Game mode.",
+     "points": 50,
+     "ratio": 356,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|bust move": {
+   "raId": 460,
+   "raTitle": "Bust-A-Move",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 35499,
+     "title": "Bubble Challenge 1",
+     "desc": "Destroy 150 Bubbles in 1P Play or Challenge Record",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 35480,
+     "title": "Under the Sea",
+     "desc": "Starting from Round 37, finish Round 43",
+     "points": 10,
+     "ratio": 21,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 35488,
+     "title": "There's a Boss?",
+     "desc": "Starting from Round 93, Defeat the Boss at Round 100",
+     "points": 50,
+     "ratio": 157,
+     "type": "progression",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|lemmings": {
+   "raId": 993,
+   "raTitle": "Lemmings",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 348842,
+     "title": "Level 5 - Fun",
+     "desc": "Complete Levels 1 through 5 on Fun rating",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 366951,
+     "title": "Ohayo Lemming-san!",
+     "desc": "Complete Level 21 on Tricky difficulty and save 100% of Lemmings",
+     "points": 4,
+     "ratio": 41,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 367000,
+     "title": "SUNSOFT SPECIAL 2",
+     "desc": "Complete Level 2 on Sunsoft difficulty and save 100% of Lemmings",
+     "points": 10,
+     "ratio": 1706,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|lemmings 2 tribes": {
+   "raId": 992,
+   "raTitle": "Lemmings 2: The Tribes",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 140597,
+     "title": "You Can Talk!?",
+     "desc": "Click the dot of the \"i\" in \"Lemmings\" on the title screen, start playing the game and watch what happens",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 140563,
+     "title": "Coasting Along",
+     "desc": "Beat Beach Tribe levels 1\u20135 with a Gold Medal",
+     "points": 10,
+     "ratio": 29,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 140595,
+     "title": "SpaceX Could Never",
+     "desc": "Beat every Space Tribe level and save 40 Lemmings in the end",
+     "points": 25,
+     "ratio": 296,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|arkanoid doh it again": {
+   "raId": 392,
+   "raTitle": "Arkanoid: Doh It Again",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 34360,
+     "title": "Multiball",
+     "desc": "Get a D capsule upgrade",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 34384,
+     "title": "Boss 55",
+     "desc": "Beat lvl 55 boss",
+     "points": 5,
+     "ratio": 31,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 34395,
+     "title": "89 to 99 (No Continues)",
+     "desc": "Clear lvl 89 to 98 then beat the game without using a continue",
+     "points": 50,
+     "ratio": 950,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super bomberman 3": {
+   "raId": 3594,
+   "raTitle": "Super Bomberman 3",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 30889,
+     "title": "Lay 'Em Down and Watch 'Em Boom",
+     "desc": "Collect 8 Bomb powerups and reach the maximum bomb count.",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 31103,
+     "title": "Winterland Winner",
+     "desc": "Complete \"Winterland\" without using passwords or continues.",
+     "points": 10,
+     "ratio": 16,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 31105,
+     "title": "Long Live the Bomber",
+     "desc": "Beat the game with 7 or more lives.",
+     "points": 25,
+     "ratio": 53,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super bomberman 4": {
+   "raId": 1374,
+   "raTitle": "Super Bomberman 4",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 5541,
+     "title": "Penetrate & Detonate",
+     "desc": "Obtain the Piercing Bomb item",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 6131,
+     "title": "Not Even Remotely Fair",
+     "desc": "Beat the game while having the Remote Control item",
+     "points": 10,
+     "ratio": 21,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 6132,
+     "title": "Brain Teaser",
+     "desc": "Beat the game while having the default bomb and 9 lives remaining",
+     "points": 25,
+     "ratio": 85,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|pac attack": {
+   "raId": 1086,
+   "raTitle": "Pac-Attack",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 437505,
+     "title": "Two For The Show",
+     "desc": "Clear two or more lines of blocks simultaneously in 1P Normal Mode!",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 437511,
+     "title": "Down To Earth Demeanor",
+     "desc": "Cancel a Fairy by letting it hit the very bottom of the field in 1P Normal Mode.",
+     "points": 5,
+     "ratio": 41,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 437520,
+     "title": "Unflinching",
+     "desc": "Without pausing, reach level 910 on Hyper 900, or level 320 on Hyper 300 in 1P Normal Mode.",
+     "points": 25,
+     "ratio": 768,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|krusty s super fun house": {
+   "raId": 3166,
+   "raTitle": "Krusty's Super Fun House",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 39851,
+     "title": "Fun House Lobby 1-01",
+     "desc": "1-01 is on the upper level, far left.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 39876,
+     "title": "Acute Coulrophobia",
+     "desc": "Kick the magic block in Level 3-05 to unlock 3-07.",
+     "points": 5,
+     "ratio": 32,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 39928,
+     "title": "Krusty the Entrepreneur",
+     "desc": "Complete World 5 without losing a life.",
+     "points": 25,
+     "ratio": 443,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|on ball": {
+   "raId": 1077,
+   "raTitle": "On the Ball",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 81001,
+     "title": "Trained",
+     "desc": "Complete Plane 1 Training Course",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 80976,
+     "title": "Trained II",
+     "desc": "Complete Plane 2 Training course",
+     "points": 5,
+     "ratio": 27,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 80999,
+     "title": "Perfect Lap",
+     "desc": "Finish Monaco GP (Round #94) without suffering any time penalty",
+     "points": 50,
+     "ratio": 691,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|yoshi s cookie": {
+   "raId": 1346,
+   "raTitle": "Yoshi's Cookie",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 178347,
+     "title": "Action Mode Round 1",
+     "desc": "Clear Round 1 on Action Mode",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 179143,
+     "title": "Big Girls don't Cry",
+     "desc": "Win 3 matches against Princess in VS mode (Speed MED=>, Handicap 0)",
+     "points": 5,
+     "ratio": 43,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 178378,
+     "title": "Action Mode Round 40 (High Speed)",
+     "desc": "Go to Round 40 on Action Mode on High Speed",
+     "points": 10,
+     "ratio": 335,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|zoop": {
+   "raId": 1350,
+   "raTitle": "Zoop",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 551637,
+     "title": "Line 'Em Up",
+     "desc": "Clear 5 shapes in a vertical line without using a powerup",
+     "points": 3,
+     "ratio": 7,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 551630,
+     "title": "Triangle Boss",
+     "desc": "Score 100,000 points in any mode",
+     "points": 10,
+     "ratio": 53,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 551624,
+     "title": "Explode, Explode!",
+     "desc": "Clear Stage 20 in any mode",
+     "points": 25,
+     "ratio": 675,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|super solitaire": {
+   "raId": 1236,
+   "raTitle": "Super Solitaire",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 213979,
+     "title": "What Would You Do For A Klondike Bar?",
+     "desc": "Beat Klondike Solitaire (No Hints, or Set Locks Til You Reload Rom)",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 213983,
+     "title": "KNIFE STABBY GAME",
+     "desc": "Beat Cruel Solitaire (No Hints, or Set Locks Til You Reload Rom)",
+     "points": 10,
+     "ratio": 20,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 213986,
+     "title": "Ace of Aces",
+     "desc": "Beat Aces Up Solitaire (No Hints, or Set Locks Til You Reload Rom)",
+     "points": 25,
+     "ratio": 62,
+     "type": "progression",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|pieces": {
+   "raId": 1097,
+   "raTitle": "Pieces",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 28809,
+     "title": "Steamed Rice Crab",
+     "desc": "Defeat Rice Bowl Crab.",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 28743,
+     "title": "Niagara Falls",
+     "desc": "Complete Scenes Around The World 6. [All Play, Type C]",
+     "points": 10,
+     "ratio": 28,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 28754,
+     "title": "The Perfect Puzzler",
+     "desc": "Complete a puzzle without wrong placements or putting pieces back.[All Play, C]",
+     "points": 25,
+     "ratio": 97,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|clock tower": {
+   "raId": 2374,
+   "raTitle": "Clock Tower",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 14642,
+     "title": "Careful, Jennifer...",
+     "desc": "Cause Jennifer to panic until her status is red",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 14643,
+     "title": "Selfish",
+     "desc": "Get Ending H",
+     "points": 10,
+     "ratio": 12,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 91823,
+     "title": "No Escape",
+     "desc": "Get Ending E",
+     "points": 25,
+     "ratio": 46,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|scooby doo mystery": {
+   "raId": 1147,
+   "raTitle": "Scooby-Doo Mystery",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 131852,
+     "title": "Trolling",
+     "desc": "Find the trolley in the Red Ryan's hold",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 131895,
+     "title": "Wac Attack",
+     "desc": "Complete the Wac-A-Monster bonus game in the amusement park with 25 or more points for a Snack Bonus!",
+     "points": 5,
+     "ratio": 23,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 131942,
+     "title": "Scooby-Doo, Where Are You?",
+     "desc": "Complete the game from the beginning without dying",
+     "points": 50,
+     "ratio": 565,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|kamaitachi no yoru": {
+   "raId": 3115,
+   "raTitle": "Kamaitachi no Yoru",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 634548,
+     "title": "Politics Makes Strange Bedfellows",
+     "desc": "Unlock the ending \"I'm the President!\"",
+     "points": 5,
+     "ratio": 81,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 647732,
+     "title": "Okama Way",
+     "desc": "Unlock the ending \"The Comedy of O\"",
+     "points": 10,
+     "ratio": 634,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 647649,
+     "title": "Kin no Shiori",
+     "desc": "Obtain the golden member card by discovering all 43 possible endings and exploring every dialogue route on the same save file",
+     "points": 50,
+     "ratio": 6310,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|otogirisou": {
+   "unmatched": true
+  },
+  "snes|dragon s lair": {
+   "unmatched": true,
+   "denied": true
+  },
+  "snes|sos": {
+   "raId": 1144,
+   "raTitle": "SOS",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 271845,
+     "title": "A Nightmare Starts",
+     "desc": "This shaking... Oh, no !",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 271855,
+     "title": "Take My Hand",
+     "desc": "Grab my hand !",
+     "points": 5,
+     "ratio": 39,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 271852,
+     "title": "Redwin Best Ending",
+     "desc": "Get the best ending as Redwin",
+     "points": 50,
+     "ratio": 1418,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|uncharted waters new horizons": {
+   "raId": 1293,
+   "raTitle": "Uncharted Waters: New Horizons",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 65279,
+     "title": "Our Hairiest Crewmate",
+     "desc": "Purchase a Cat, so ye don't need to buy rat poison ever - that simple.",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 65490,
+     "title": "Treat for a Treat",
+     "desc": "Obtain the rare pure Jade Table for yer king or sultan - aye aye.",
+     "points": 5,
+     "ratio": 43,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 64901,
+     "title": "Otto-Man of the Hour",
+     "desc": "Hire Pilly Reis, the ultimate mate, and hand him a holystone to scrub the heads.",
+     "points": 50,
+     "ratio": 742,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|firemen": {
+   "raId": 4737,
+   "raTitle": "The Firemen",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 10516,
+     "title": "I'm Counting on You!",
+     "desc": "Clear stage 1 on normal or expert difficulty",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 10521,
+     "title": "Hey, It's Christmas, Man!",
+     "desc": "Clear stage 6 on normal or expert difficulty",
+     "points": 25,
+     "ratio": 167,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 10531,
+     "title": "Legendary Firefighter",
+     "desc": "Achieve the Legendary Firefighter rank on expert difficulty",
+     "points": 100,
+     "ratio": 4053,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|dark half": {
+   "raId": 2607,
+   "raTitle": "Dark Half",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 571331,
+     "title": "The Time of Judgement Has Come",
+     "desc": "Complete the prologue and witness the reincarnation.",
+     "points": 2,
+     "ratio": 10,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 579794,
+     "title": "Merlin the Court Wizard",
+     "desc": "[Falco] Upgrade one of Gilbert's spells to its maximum level for the first time.",
+     "points": 5,
+     "ratio": 141,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 579911,
+     "title": "The Devil Is Actually a Pretty Cool Guy",
+     "desc": "[Rukyu] Defeat Falco and complete the game without having ever exterminated a single optional civilian.",
+     "points": 50,
+     "ratio": 1763,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|ganpuru gunman s proof": {
+   "raId": 2369,
+   "raTitle": "Ganpuru: Gunman's Proof",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 52495,
+     "title": "KaBOOM!!!",
+     "desc": "Take a treasure chest with Chrysanthemum Fireworks. ",
+     "points": 3,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 52541,
+     "title": "The Spirit Of The Chest",
+     "desc": "Receive a new suit from spirit of the chest.",
+     "points": 10,
+     "ratio": 51,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 52556,
+     "title": "Intergalactic Archaeologist",
+     "desc": "Open all chests of the game.",
+     "points": 50,
+     "ratio": 622,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|harvest moon": {
+   "raId": 934,
+   "raTitle": "Harvest Moon",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 10629,
+     "title": "Under New Management",
+     "desc": "Get yourself started by introducing yourself to the townspeople",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 10640,
+     "title": "Death Adder Beware!",
+     "desc": "Receive the Golden Axe from the Harvest Goddess",
+     "points": 5,
+     "ratio": 17,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 10711,
+     "title": "Master Rancher",
+     "desc": "Finish the game with the maximum ranch master score of 994",
+     "points": 25,
+     "ratio": 267,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "snes|metal max 2": {
+   "raId": 3242,
+   "raTitle": "Metal Max Returns",
+   "raConsole": "SNES/Super Famicom",
+   "matchScore": 36,
+   "picks": [
+    {
+     "id": 406976,
+     "title": "WANTED - Salmonella Clan",
+     "desc": "Obtain the reward for defeating Salmonella Clan.",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 407023,
+     "title": "Human Tools - Don't Throw Your BSCon",
+     "desc": "Fully fill out all 8 items of BSCon Items - Tools Page 5.",
+     "points": 5,
+     "ratio": 39,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 407035,
+     "title": "Item Fiend",
+     "desc": "Fully fill out all 128 Tool Items in BSCon to get a unique title.",
+     "points": 50,
+     "ratio": 769,
+     "type": "",
      "tier": "advanced"
     }
    ],

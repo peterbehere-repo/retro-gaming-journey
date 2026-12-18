@@ -1025,7 +1025,7 @@ const JOURNEY_MAPS = [
     file: "journey-map-genesis-puzzle.html",
     marker: "SEGA Genesis Puzzle",
     sea: "#176d7a",
-    blurb: "The Genesis puzzle route — Columns III to Gear Works through a world of bean labs, " +
+    blurb: "The Genesis puzzle route — Columns III to Shanghai II through a world of bean labs, " +
            "marble runs, cargo yards and block temples.",
   },
   {

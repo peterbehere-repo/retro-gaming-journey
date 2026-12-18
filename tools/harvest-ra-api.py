@@ -30,11 +30,13 @@ RELAX_UNLICENSED = False
 # Xak III ones, and Gulliver Boy the Puzzle Boy ones. "No set" is the honest answer.
 DENY = {
     "tg16|dungeon explorer ii",
-    "tg16|dragon knight iii",
-    "tg16|fushigi no umi no nadia",
-    "tg16|gulliver boy",
-    "tg16|startling odyssey",
-    "tg16|xak",
+    # 2026-12-17: the Japanese-only PC Engine CD titles those five named (Dragon Knight III,
+    # Fushigi no Umi no Nadia, Gulliver Boy, Startling Odyssey, Xak) left the library.
+    # Two of the replacements have no RA set either, and the scorer would hand them a
+    # stranger's picks on a shared word: Dragon's Lair -> Shanghai II ("dragon"),
+    # Shanghai II -> Dragon's Revenge ("dragon"/"shanghai"). No set is the honest answer.
+    "snes|dragon s lair",
+    "genesis|shanghai ii dragon s eye",
     # RA's Master System set has no Impossible Mission; the scorer's only neighbour was
     # Rescue Mission (an unrelated light-gun game). Deny rather than show a stranger's picks.
     "sms|impossible mission",
