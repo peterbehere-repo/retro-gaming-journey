@@ -121,14 +121,14 @@ match, and how many of the 1,374 stars are lit.
 The **Diorama Wing** is folded below that shelf and mounts the first time it is opened. It is one
 case per game, console by console, with a room per world — the head of the wing counts how many of
 the 458 title slots are built (a game in two worlds hangs a case in both) and a rail of console
-chips swaps the floor. 434 of 458 are built: NES at 100 of 100, Genesis 99, Master System 96,
-SNES 89 of 93, TG16 50 of 65 (the 2026-12-18 TG16 shrink and the 2026-12-19 SMS Puzzle swap brought in titles that have no case yet). A room with no art still keeps its heading and says how many titles are
+chips swaps the floor. 452 of 458 are built: NES at 100 of 100, Genesis 99, Master System 99,
+SNES 89 of 93, TG16 65 of 65 (the six still waiting are Shanghai II: Dragon's Eye, Dr. Robotnik's Mean Bean Machine, Dragon's Lair, SOS, Uncharted Waters: New Horizons and Harvest Moon). A room with no art still keeps its heading and says how many titles are
 waiting, so a new world on the shelf never shows a hole. Clicking a case's ◈ chip on an Achievements card
 opens the wing and that case's stage. Art is filed by console under `img/dioramas/<platform>/`
 as `<slug>-420.webp` and `<slug>-900.webp`, and `img/dioramas/manifest.json` lists what actually
 exists — that manifest, not a hand-kept list, is what decides whether a card grows a chip.
 Bake from source art with `python3 tools/build-diorama-cards.py <platform>`. The sources are
-**archived on the `diorama-sources` branch**, not on this one: 503 images, 228 MB, which did not
+**archived on the `diorama-sources` branch**, not on this one: 523 images, 234 MB, which did not
 belong on the machine's 10 GB disk once every case was built. The site needs none of them —
 every case it shows is already baked into `img/dioramas`. To bake again, put them back first:
 
@@ -154,8 +154,8 @@ sometimes paint a second checkerboard *inside* the frame as a backdrop, which th
 tell from artwork by colour, leaving a texture panel behind the scene on about a fifth of the NES
 cases. Asking for a plain solid background removes that at the source.
 
-Where the coverage stands: **434 of 458 slots built** — NES at 100 of 100, Genesis 99, Master
-System 96, SNES at 89 of 93, TurboGrafx-16 at 50 of 65 — from 38 sheets. A game that sits
+Where the coverage stands: **452 of 458 slots built** — NES at 100 of 100, Genesis 99, Master
+System 99, SNES at 89 of 93, TurboGrafx-16 at 65 of 65 — from 40 sheets. A game that sits
 in two worlds hangs a case in both, so the wing's cases are slots rather than distinct games.
 
 Progress itself comes from RetroAchievements: every title carries three picks — easy,

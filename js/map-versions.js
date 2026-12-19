@@ -12,7 +12,7 @@ window.MAP_VERSIONS = {
  "journey-map-rpg.html": "2563fa65c0",
  "journey-map-sms-action.html": "961f29d452",
  "journey-map-sms-adventure.html": "50aa26a2e5",
- "journey-map-sms-puzzle.html": "91bbd94908",
+ "journey-map-sms-puzzle.html": "2dcfe1cd12",
  "journey-map-sms-rpg.html": "32551b10ba",
  "journey-map-sms-vn.html": "e3313f5c4d",
  "journey-map-snes-action.html": "d12a9c7564",
