@@ -46,6 +46,9 @@ DENY = {
     "sms|cloud master",
     "sms|gauntlet",
     "sms|krusty s fun house",
+    # 2026-12-19: Pac-Mania joined the SMS Puzzle bucket; RA's Master System catalogue has
+    # no Pac-Mania set, and the scorer handed it Taz-Mania on the shared token "mania".
+    "sms|pac mania",
 }
 
 # Library titles whose RA name shares no useful token with ours, so scoring cannot

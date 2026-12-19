@@ -176,8 +176,8 @@ const GAME_LIBRARY = {
       "Mega Bomberman", "Dune II: Battle for Arrakis", "Paperboy", "Mickey's Ultimate Challenge", "Shanghai II: Dragon's Eye"
     ],
         "sms": [
-      "Lemmings", "Maze Hunter 3-D", "Monopoly", "Putt & Putter",
-      "Solomon no Kagi: Oujo Rihita no Namida", "Sega Chess", "Dr. Robotnik's Mean Bean Machine", "Trivial Pursuit",
+      "Lemmings", "Maze Hunter 3-D", "Fire & Ice", "Pac-Mania",
+      "Solomon no Kagi: Oujo Rihita no Namida", "Sonic Spinball", "Dr. Robotnik's Mean Bean Machine", "Trivial Pursuit",
       "Baku Baku Animal", "Fantasy Zone: The Maze", "Final Bubble Bobble", "Montezuma's Revenge",
       "Krusty's Fun House", "Teddy Boy", "Penguin Land", "Columns",
       "Klax", "Marble Madness", "Woody Pop", "Shanghai"

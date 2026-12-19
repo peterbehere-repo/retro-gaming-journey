@@ -5463,27 +5463,27 @@
    ]
   },
   {
-   "game": "Monopoly",
+   "game": "Fire & Ice",
    "genre": "Puzzle",
    "system": "sms",
-   "slug": "monopoly",
-   "asset_base": "assets/Puzzle/sms/monopoly",
+   "slug": "fire__ice",
+   "asset_base": "assets/Puzzle/sms/fire__ice",
    "assets": [
-    "assets/Puzzle/sms/monopoly_beginner.png",
-    "assets/Puzzle/sms/monopoly_intermediate.png",
-    "assets/Puzzle/sms/monopoly_advanced.png"
+    "assets/Puzzle/sms/fire__ice_beginner.png",
+    "assets/Puzzle/sms/fire__ice_intermediate.png",
+    "assets/Puzzle/sms/fire__ice_advanced.png"
    ]
   },
   {
-   "game": "Putt & Putter",
+   "game": "Pac-Mania",
    "genre": "Puzzle",
    "system": "sms",
-   "slug": "putt__putter",
-   "asset_base": "assets/Puzzle/sms/putt__putter",
+   "slug": "pacmania",
+   "asset_base": "assets/Puzzle/sms/pacmania",
    "assets": [
-    "assets/Puzzle/sms/putt__putter_beginner.png",
-    "assets/Puzzle/sms/putt__putter_intermediate.png",
-    "assets/Puzzle/sms/putt__putter_advanced.png"
+    "assets/Puzzle/sms/pacmania_beginner.png",
+    "assets/Puzzle/sms/pacmania_intermediate.png",
+    "assets/Puzzle/sms/pacmania_advanced.png"
    ]
   },
   {
@@ -5499,15 +5499,15 @@
    ]
   },
   {
-   "game": "Sega Chess",
+   "game": "Sonic Spinball",
    "genre": "Puzzle",
    "system": "sms",
-   "slug": "sega_chess",
-   "asset_base": "assets/Puzzle/sms/sega_chess",
+   "slug": "sonic_spinball",
+   "asset_base": "assets/Puzzle/sms/sonic_spinball",
    "assets": [
-    "assets/Puzzle/sms/sega_chess_beginner.png",
-    "assets/Puzzle/sms/sega_chess_intermediate.png",
-    "assets/Puzzle/sms/sega_chess_advanced.png"
+    "assets/Puzzle/sms/sonic_spinball_beginner.png",
+    "assets/Puzzle/sms/sonic_spinball_intermediate.png",
+    "assets/Puzzle/sms/sonic_spinball_advanced.png"
    ]
   },
   {

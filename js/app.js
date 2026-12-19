@@ -1146,8 +1146,8 @@ const JOURNEY_MAPS = [
     file: "journey-map-sms-puzzle.html",
     marker: "Sega Master System Puzzle",
     sea: "#137a86",
-    blurb: "The Master System puzzle route — Putt & Putter to Fantasy Zone: The Maze through a " +
-           "turquoise archipelago of chessboard plains, a stacked gem column, a bean tower, a " +
+    blurb: "The Master System puzzle route — Fire & Ice to Fantasy Zone: The Maze through a " +
+           "turquoise archipelago of crystal caves, a stacked gem column, a bean tower, a " +
            "pinball ramp, a hedge maze and a mahjong quarry.",
   },
   {
