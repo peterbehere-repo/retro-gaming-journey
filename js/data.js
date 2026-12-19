@@ -122,7 +122,7 @@ const GAME_LIBRARY = {
     "tg16": [
       "Neutopia", "Neutopia II", "Dungeon Explorer", "Cadash", "Double Dungeons",
       "Dragon's Curse", "Bravoman", "Legend of Hero Tonma", "Magical Chase",
-      "Military Madness", "Order of the Griffon", "World Court Tennis", "Final Lap Twin"
+      "Military Madness", "Order of the Griffon", "Somer Assault", "Shockman"
     ],
     "genesis": [
       "Phantasy Star II", "Phantasy Star IV", "Phantasy Star III", "Shining Force", "Shining Force II",

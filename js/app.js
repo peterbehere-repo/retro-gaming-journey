@@ -1074,7 +1074,7 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-rpg.html",
     marker: "TurboGrafx-16 RPG",
     sea: "#266f8b",
-    blurb: "The TurboGrafx-16 role-playing route — Dungeon Explorer to Final Lap Twin across " +
+    blurb: "The TurboGrafx-16 role-playing route — Dungeon Explorer to Shockman across " +
            "standing stones, a glowing world tree, dungeons, keeps and a dragon's roost.",
   },
   {

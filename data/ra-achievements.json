@@ -19005,72 +19005,72 @@
   "tg16|order of griffon": {
    "unmatched": true
   },
-  "tg16|world court tennis": {
-   "raId": 2340,
-   "raTitle": "World Court Tennis",
+  "tg16|somer assault": {
+   "raId": 5087,
+   "raTitle": "Somer Assault | Mesopotamia",
    "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
+   "matchScore": 66,
    "picks": [
     {
-     "id": 246468,
-     "title": "My Cherished Paris",
-     "desc": "Make your way to Paris to add it to your Warp list.",
+     "id": 415367,
+     "title": "Diagonal Slinky",
+     "desc": "Collect the Bounce Shot Power-Up",
      "points": 1,
-     "ratio": 4,
+     "ratio": 2,
      "type": "",
      "tier": "easy"
     },
     {
-     "id": 246471,
-     "title": "Make Like a Maple And Come Here",
-     "desc": "Make your way to \"Toront\" to add it to your Warp list.",
-     "points": 4,
-     "ratio": 34,
+     "id": 415400,
+     "title": "Ancient Aliens Unleashed",
+     "desc": "Enter into the hidden spaceship game",
+     "points": 2,
+     "ratio": 31,
      "type": "",
      "tier": "intermediate"
     },
     {
-     "id": 246460,
-     "title": "Hoof Prints of Tennis",
-     "desc": "Defeat the King of Tennis to free the kingdom from his tyranny.",
+     "id": 415384,
+     "title": "Almanac Assault Ultimatum",
+     "desc": "Beat the zodiac boss rush in the final stage without dying",
      "points": 25,
-     "ratio": 275,
-     "type": "win_condition",
+     "ratio": 473,
+     "type": "",
      "tier": "advanced"
     }
    ],
    "unmatched": false
   },
-  "tg16|final lap twin": {
-   "raId": 2297,
-   "raTitle": "Final Lap Twin",
+  "tg16|shockman": {
+   "raId": 2322,
+   "raTitle": "ShockMan",
    "raConsole": "PC Engine/TurboGrafx-16",
    "matchScore": 100,
    "picks": [
     {
-     "id": 413263,
-     "title": "Every Underdog Has Its Day",
-     "desc": "Win a quest mode race while using race mode",
-     "points": 1,
-     "ratio": 3,
-     "type": "",
+     "id": 36361,
+     "title": "The Story of Shubibinman",
+     "desc": "Complete the intro stage. Warning, using the heal cheat code will lock you out of all achievements",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
      "tier": "easy"
     },
     {
-     "id": 413580,
-     "title": "Ramp Champ",
-     "desc": "When racing an opponent, hit 10 ramps in a single lap",
+     "id": 36363,
+     "title": "The Classic Water Level That Every Game Must Have",
+     "desc": "Complete Stage 2",
      "points": 5,
-     "ratio": 159,
-     "type": "",
+     "ratio": 27,
+     "type": "progression",
      "tier": "intermediate"
     },
     {
-     "id": 413285,
-     "title": "F-1: Winning by the Formula",
-     "desc": "Win every race of the 1 player F-1 Grand Prix series and make sure to see the ending",
-     "points": 50,
-     "ratio": 7861,
+     "id": 36379,
+     "title": "Destroying the Empire II",
+     "desc": "Complete Stage 8 without pausing",
+     "points": 25,
+     "ratio": 309,
      "type": "",
      "tier": "advanced"
     }

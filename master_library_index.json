@@ -3579,27 +3579,27 @@
    ]
   },
   {
-   "game": "World Court Tennis",
+   "game": "Somer Assault",
    "genre": "RPG",
    "system": "tg16",
-   "slug": "world_court_tennis",
-   "asset_base": "assets/RPG/tg16/world_court_tennis",
+   "slug": "somer_assault",
+   "asset_base": "assets/RPG/tg16/somer_assault",
    "assets": [
-    "assets/RPG/tg16/world_court_tennis_beginner.png",
-    "assets/RPG/tg16/world_court_tennis_intermediate.png",
-    "assets/RPG/tg16/world_court_tennis_advanced.png"
+    "assets/RPG/tg16/somer_assault_beginner.png",
+    "assets/RPG/tg16/somer_assault_intermediate.png",
+    "assets/RPG/tg16/somer_assault_advanced.png"
    ]
   },
   {
-   "game": "Final Lap Twin",
+   "game": "Shockman",
    "genre": "RPG",
    "system": "tg16",
-   "slug": "final_lap_twin",
-   "asset_base": "assets/RPG/tg16/final_lap_twin",
+   "slug": "shockman",
+   "asset_base": "assets/RPG/tg16/shockman",
    "assets": [
-    "assets/RPG/tg16/final_lap_twin_beginner.png",
-    "assets/RPG/tg16/final_lap_twin_intermediate.png",
-    "assets/RPG/tg16/final_lap_twin_advanced.png"
+    "assets/RPG/tg16/shockman_beginner.png",
+    "assets/RPG/tg16/shockman_intermediate.png",
+    "assets/RPG/tg16/shockman_advanced.png"
    ]
   },
   {
