@@ -9152,2380 +9152,6 @@
    ],
    "unmatched": false
   },
-  "tg16|bonk s adventure": {
-   "raId": 2279,
-   "raTitle": "Bonk's Adventure",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 80721,
-     "title": "Meat Eater",
-     "desc": "Fill up on meat and transfer into Bonk's strongest form.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 80726,
-     "title": "Six Digits",
-     "desc": "Score 100,000 points.",
-     "points": 5,
-     "ratio": 51,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 383016,
-     "title": "Herbivore",
-     "desc": "Eat 225 fruits and vegetables in Round 5.",
-     "points": 25,
-     "ratio": 1249,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|air zonk": {
-   "raId": 2270,
-   "raTitle": "Air Zonk",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 257031,
-     "title": "From Zonk to Shronk",
-     "desc": "Collect the Shrink power-up",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 257018,
-     "title": "Seventh-Inning Slaughter",
-     "desc": "Complete Stage 3: Rock'n Stadium",
-     "points": 5,
-     "ratio": 10,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 257020,
-     "title": "Cyborgs Rule, Dinos Drool!",
-     "desc": "Complete Stage 5: Land of Drool and beat the game",
-     "points": 25,
-     "ratio": 101,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|blazing lazers": {
-   "raId": 2274,
-   "raTitle": "Blazing Lazers",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 79304,
-     "title": "Area 1 Complete [Normal Dog]",
-     "desc": "Defeat TriClops and Clear Area 1 on Normal Dog or higher",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 82570,
-     "title": "Area 7 Complete [Hard Human]",
-     "desc": "Defeat Battle Tank and Clear Area 7 on Hard Human or higher",
-     "points": 10,
-     "ratio": 219,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 82586,
-     "title": "Area 9 Complete [God of Game]",
-     "desc": "Defeat Dark Emperor and Clear Area 9 on God of Game mode",
-     "points": 100,
-     "ratio": 7180,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|soldier blade": {
-   "raId": 2326,
-   "raTitle": "Soldier Blade",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 68884,
-     "title": "My Not-So-Little Friend",
-     "desc": "Use a Super Shell to power up your Gunbody option unit",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 68850,
-     "title": "Crimson Cannons of Chaos",
-     "desc": "Complete Operation 1 on Hard difficulty",
-     "points": 10,
-     "ratio": 83,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 68883,
-     "title": "SIA's Strongest Soldier",
-     "desc": "Beat the game on Hard difficulty without dying",
-     "points": 100,
-     "ratio": 7800,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|splatterhouse": {
-   "raId": 5268,
-   "raTitle": "Splatterhouse",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 19674,
-     "title": "The Underground Dungeon",
-     "desc": "Complete Stage I",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 90354,
-     "title": "It's the Only Super Move I Have...",
-     "desc": "Defeat over 100 enemies with the slide kick (No resets)",
-     "points": 10,
-     "ratio": 84,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 90321,
-     "title": "Splattering Splatterhouse IV",
-     "desc": "Complete the game on hard without losing a life",
-     "points": 100,
-     "ratio": 1416,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|ninja spirit": {
-   "raId": 2313,
-   "raTitle": "Ninja Spirit",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 62230,
-     "title": "Asura",
-     "desc": "Defeat Asura in PC Engine Mode",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 62238,
-     "title": "Tribe of the Nine Wind Demons",
-     "desc": "Defeat the Tribe of the Nine Wind Demons in PC Engine Mode",
-     "points": 10,
-     "ratio": 31,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 62244,
-     "title": "You Killed My Father. Prepare to Die.",
-     "desc": "Defeat the final boss in Arcade Mode",
-     "points": 25,
-     "ratio": 190,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|r type": {
-   "raId": 2145,
-   "raTitle": "R-Type",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 4157,
-     "title": "Beginner Points Award",
-     "desc": "Earn Over 5000 Points in R-Type",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 86544,
-     "title": "Frontline Base",
-     "desc": "Defeat the Compiler and complete the fourth stage",
-     "points": 10,
-     "ratio": 117,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 86556,
-     "title": "The Bydo Empire's Star (Second Loop)",
-     "desc": "Defeat the Bydo Core in the second loop",
-     "points": 50,
-     "ratio": 5025,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|alien crush": {
-   "raId": 2271,
-   "raTitle": "Alien Crush",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 89003,
-     "title": "Mouth of Madness",
-     "desc": "Open the Alien's mouth and go to Bonus Stage 2",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 89005,
-     "title": "Dinosaurs in Space",
-     "desc": "Kill the pterodactyl before finishing Bonus Stage 2",
-     "points": 25,
-     "ratio": 252,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 184522,
-     "title": "You Are the Greatest Player! (Almost)",
-     "desc": "Reach 250,000,000 points at any game speed because 999,999,990 is inhumane.",
-     "points": 100,
-     "ratio": 13101,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|super star soldier": {
-   "raId": 2328,
-   "raTitle": "Super Star Soldier",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 38035,
-     "title": "A Journey in Space",
-     "desc": "Finish Stage 1",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 38040,
-     "title": "Evil Green Ball",
-     "desc": "Finish Stage 6",
-     "points": 10,
-     "ratio": 91,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 38055,
-     "title": "No One Can Kill Me... No One!",
-     "desc": "Finish Stage 8 with at least 6 lives",
-     "points": 50,
-     "ratio": 1051,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|galaga 90": {
-   "raId": 2298,
-   "raTitle": "Galaga '88",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 26,
-   "picks": [
-    {
-     "id": 136989,
-     "title": "Warp Zone",
-     "desc": "Enter your first warp zone.",
-     "points": 3,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 137012,
-     "title": "Advanced",
-     "desc": "Shoot down 1000 enemies.",
-     "points": 10,
-     "ratio": 41,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 137000,
-     "title": "A Full Fleet",
-     "desc": "Have six ships in your fleet.",
-     "points": 25,
-     "ratio": 554,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|cyber core": {
-   "raId": 2287,
-   "raTitle": "Cyber Core",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 270942,
-     "title": "Metamorphosis: Mantis Leaper",
-     "desc": "2 Green Power Ups (Normal/Hard - No Cheats)",
-     "points": 2,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 270949,
-     "title": "Stage 5: Cyber Core",
-     "desc": "Get the Secret Weapon (Normal/Hard- No Cheats)",
-     "points": 10,
-     "ratio": 117,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 270938,
-     "title": "Rad Ralph",
-     "desc": "Complete all of Cyber Core without using continues (Hard Difficulty - No Cheats)",
-     "points": 50,
-     "ratio": 5305,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|side arms": {
-   "unmatched": true
-  },
-  "tg16|dragon spirit": {
-   "raId": 2242,
-   "raTitle": "Dragon Spirit",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 153404,
-     "title": "Mega Basic Dragon",
-     "desc": "Turn into a 3-headed blue dragon",
-     "points": 2,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 4788,
-     "title": "Prehistoric Desert",
-     "desc": "Clear area 4",
-     "points": 10,
-     "ratio": 70,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 153399,
-     "title": "Immortal Dragon",
-     "desc": "Complete the game without dying",
-     "points": 50,
-     "ratio": 1653,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|parasol stars": {
-   "raId": 2318,
-   "raTitle": "Parasol Stars: The Story of Bubble Bobble III",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 66,
-   "picks": [
-    {
-     "id": 410481,
-     "title": "Magical Music",
-     "desc": "Complete Music World",
-     "points": 1,
-     "ratio": 2,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 410492,
-     "title": "Peering Into Your Crystal Ball",
-     "desc": "Collect the Water Secret",
-     "points": 3,
-     "ratio": 66,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 410490,
-     "title": "You missed something",
-     "desc": "Get the bad ending",
-     "points": 10,
-     "ratio": 1943,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|legendary axe": {
-   "raId": 2305,
-   "raTitle": "The Legendary Axe",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 55271,
-     "title": "Sting of the Honeybee",
-     "desc": "Upgrade the axe to the first power level",
-     "points": 5,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 55267,
-     "title": "Limestone Perils",
-     "desc": "Clear Zone 4B",
-     "points": 10,
-     "ratio": 82,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 55390,
-     "title": "Beast Beyond the Labyrinth",
-     "desc": "Defeat the boss of Zone 5R while at full health",
-     "points": 50,
-     "ratio": 1198,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|ordyne": {
-   "raId": 2315,
-   "raTitle": "Ordyne",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 398578,
-     "title": "Air-to-Air Combat",
-     "desc": "Clear round 1",
-     "points": 5,
-     "ratio": 9,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 398582,
-     "title": "Crystal Caverns",
-     "desc": "Clear round 5",
-     "points": 10,
-     "ratio": 95,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 398592,
-     "title": "Mega-Jumper Takedown",
-     "desc": "Clear round 7 without any player losing more than one life",
-     "points": 25,
-     "ratio": 651,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|psychic storm": {
-   "unmatched": true
-  },
-  "tg16|sinistron": {
-   "unmatched": true
-  },
-  "tg16|raiden": {
-   "raId": 2320,
-   "raTitle": "Raiden",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 82232,
-     "title": "Better Red than Dead",
-     "desc": "Collect a Wide Vulcan upgrade",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 82243,
-     "title": "Pulverize the Phalanx MK-III",
-     "desc": "Clear Stage 3",
-     "points": 5,
-     "ratio": 46,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 82256,
-     "title": "Enemy Final Base Ace",
-     "desc": "Clear Stage 8 without dying",
-     "points": 25,
-     "ratio": 1525,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|bloody wolf": {
-   "raId": 2275,
-   "raTitle": "Bloody Wolf",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 131367,
-     "title": "Buck Up",
-     "desc": "Get a shotgun.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 131341,
-     "title": "Bested Helicopter",
-     "desc": "Destroy the helicopter without getting hit.",
-     "points": 10,
-     "ratio": 42,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 131366,
-     "title": "Bloody Wolf",
-     "desc": "Complete the game without dying.",
-     "points": 50,
-     "ratio": 882,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|neutopia": {
-   "raId": 2309,
-   "raTitle": "Neutopia",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 82440,
-     "title": "First Step Towards War",
-     "desc": "Obtain the Book of Revival",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 82470,
-     "title": "Vulkanized",
-     "desc": "Defeat Vulkan without taking damage",
-     "points": 10,
-     "ratio": 27,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 82494,
-     "title": "Sword Master",
-     "desc": "Finish the game without obtaining the Fire Wand!",
-     "points": 50,
-     "ratio": 434,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|neutopia ii": {
-   "raId": 2310,
-   "raTitle": "Neutopia II",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 145202,
-     "title": "Poker Face",
-     "desc": "Start your adventure with a funny face.",
-     "points": 1,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 145201,
-     "title": "I'm Richer",
-     "desc": "Get 2000 gold.",
-     "points": 10,
-     "ratio": 39,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 145196,
-     "title": "Bested Dirth",
-     "desc": "Defeat the last boss without getting hit.",
-     "points": 25,
-     "ratio": 469,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|legendary axe ii": {
-   "raId": 2304,
-   "raTitle": "The Legendary Axe II",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 147575,
-     "title": "The Mountain Entrance",
-     "desc": "Complete Zone 1",
-     "points": 5,
-     "ratio": 6,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 148043,
-     "title": "Cliffs of Chaos",
-     "desc": "Complete Zone 6",
-     "points": 10,
-     "ratio": 99,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 148067,
-     "title": "Legendary Chap",
-     "desc": "Complete the entire game without losing a life",
-     "points": 50,
-     "ratio": 1377,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|dungeon explorer": {
-   "raId": 2295,
-   "raTitle": "Dungeon Explorer",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 205303,
-     "title": "Bullbeast",
-     "desc": "Defeat the Bullbeast in the Loch Dungeon",
-     "points": 5,
-     "ratio": 7,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 205329,
-     "title": "Judas",
-     "desc": "Defeat Judas in Rotterroad",
-     "points": 5,
-     "ratio": 35,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 205339,
-     "title": "Tales of Old",
-     "desc": "Turn a Bard into a Harmet",
-     "points": 10,
-     "ratio": 172,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|dungeon explorer ii": {
-   "unmatched": true,
-   "denied": true
-  },
-  "tg16|cadash": {
-   "raId": 2283,
-   "raTitle": "Cadash",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 201526,
-     "title": "First Steps",
-     "desc": "Gained a level.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 201537,
-     "title": "Burn 'em All",
-     "desc": "Learned Wall of Flame",
-     "points": 2,
-     "ratio": 9,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 201520,
-     "title": "Plucky Hero",
-     "desc": "Solved the game without reaching Level 12",
-     "points": 10,
-     "ratio": 89,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|ys book i and ii": {
-   "raId": 6700,
-   "raTitle": "Ys: Book I & II",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 46677,
-     "title": "You Are the Only One, Part I",
-     "desc": "Ys I: Recieve Sara's Crystal",
-     "points": 3,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 136272,
-     "title": "Bad Real Estate",
-     "desc": "Ys II: Survive at least one minute behind the torn down wall in Jira's basement [Level <=45]",
-     "points": 10,
-     "ratio": 35,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 136460,
-     "title": "The Goddesses' Challenge",
-     "desc": "Ys II: Obtain the Cleria sword without having ever picked up another sword",
-     "points": 50,
-     "ratio": 402,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|ys iii wanderers from ys": {
-   "raId": 8838,
-   "raTitle": "Ys III: Wanderers from Ys",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 419009,
-     "title": "Decked Out and Ready to Stab",
-     "desc": "Buy a full set of basic adventuring gear at your friendly neighborhood equipment shop",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 419017,
-     "title": "It's Small'right",
-     "desc": "Obtain the Small Shield",
-     "points": 4,
-     "ratio": 9,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 419051,
-     "title": "Dodging Darkness and Destroying Demons",
-     "desc": "Defeat Demanicus without taking any damage or equipping the Protect Ring",
-     "points": 25,
-     "ratio": 105,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|dragon s curse": {
-   "raId": 2293,
-   "raTitle": "Dragon's Curse",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 46508,
-     "title": "Great Balls of Fire",
-     "desc": "Collect your first fire ball item.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 46475,
-     "title": "Dragons ALIVE!",
-     "desc": "Defeat the second dragon, Mummy Dragon.",
-     "points": 5,
-     "ratio": 10,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 46516,
-     "title": "DRAGON DANCE",
-     "desc": "Excluding Mecha Dragon, get as much money as you can after defeating a dragon!",
-     "points": 25,
-     "ratio": 96,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|military madness": {
-   "raId": 2307,
-   "raTitle": "Military Madness",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 69683,
-     "title": "Revolt",
-     "desc": "Complete Standard Operation 01",
-     "points": 5,
-     "ratio": 8,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 73169,
-     "title": "The Other Side I",
-     "desc": "Complete any Standard Operation as the AXIS side",
-     "points": 5,
-     "ratio": 58,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 70161,
-     "title": "Army of One",
-     "desc": "Win any Advanced Operation map with only one unit remaining",
-     "points": 25,
-     "ratio": 428,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|beyond shadowgate": {
-   "raId": 12782,
-   "raTitle": "Beyond Shadowgate",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 129918,
-     "title": "Revenge His Foul and Most Unnatural Murder",
-     "desc": "Escape your cell and talk to an unexpected visitor",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 129944,
-     "title": "You're Half the Man I Am",
-     "desc": "Defeat both halves of the Undead Monster without leaving the screen",
-     "points": 4,
-     "ratio": 24,
-     "type": "missable",
-     "tier": "intermediate"
-    },
-    {
-     "id": 129961,
-     "title": "Lord Erik",
-     "desc": "Complete the game in one session without dying",
-     "points": 50,
-     "ratio": 502,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|cratermaze": {
-   "raId": 2286,
-   "raTitle": "Cratermaze",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 539630,
-     "title": "I Heard You Like Digging",
-     "desc": "Unearth and collect a powerful shovel or digging claw",
-     "points": 2,
-     "ratio": 16,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 539626,
-     "title": "Bubble Fightin' Fun",
-     "desc": "Have four enemies trapped in bubbles simultaneously in a non-boss stage",
-     "points": 5,
-     "ratio": 178,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 539629,
-     "title": "Greater Plays",
-     "desc": "Score 5 million points on Expert mode",
-     "points": 25,
-     "ratio": 1765,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|talespin": {
-   "raId": 2331,
-   "raTitle": "TaleSpin",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 354608,
-     "title": "The Bare Necessities",
-     "desc": "Navigate Through the Watusi River Valley Successfully",
-     "points": 5,
-     "ratio": 19,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 354643,
-     "title": "Every Bear Needs a Ship",
-     "desc": "Shoot Your Way Through the Troops in Airwars without Dying",
-     "points": 5,
-     "ratio": 143,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 354645,
-     "title": "Don Karnage's Final Stand",
-     "desc": "Reach and Defeat Don Karnage in the Air City without Dying",
-     "points": 25,
-     "ratio": 892,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|falcon": {
-   "unmatched": true
-  },
-  "tg16|chiki chiki boys": {
-   "unmatched": true
-  },
-  "tg16|tiger road": {
-   "unmatched": true
-  },
-  "tg16|new adventure island": {
-   "raId": 2311,
-   "raTitle": "New Adventure Island",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 139602,
-     "title": "Cretaceous Cornucopia",
-     "desc": "Collect one of every kind of fruit.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 139594,
-     "title": "Your Evening Entertainment",
-     "desc": "Collect the hidden Controller in Stage 6-1.",
-     "points": 3,
-     "ratio": 22,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 139621,
-     "title": "You May Now Save the Bride!",
-     "desc": "Beat the game without using any continues or the stage select code.",
-     "points": 50,
-     "ratio": 481,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|monster lair": {
-   "raId": 13306,
-   "raTitle": "Monster Lair",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 421647,
-     "title": "Uroconda's Sea",
-     "desc": "Complete Round 1 without using cheats",
-     "points": 3,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 421652,
-     "title": "Sunglar's Fortress",
-     "desc": "Complete Round 6 without using cheats",
-     "points": 5,
-     "ratio": 77,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 421660,
-     "title": "High Baroom's Base",
-     "desc": "Complete the game without using cheats",
-     "points": 25,
-     "ratio": 1133,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|somer assault": {
-   "raId": 5087,
-   "raTitle": "Somer Assault | Mesopotamia",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 66,
-   "picks": [
-    {
-     "id": 415367,
-     "title": "Diagonal Slinky",
-     "desc": "Collect the Bounce Shot Power-Up",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 415400,
-     "title": "Ancient Aliens Unleashed",
-     "desc": "Enter into the hidden spaceship game",
-     "points": 2,
-     "ratio": 31,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 415384,
-     "title": "Almanac Assault Ultimatum",
-     "desc": "Beat the zodiac boss rush in the final stage without dying",
-     "points": 25,
-     "ratio": 473,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|bravoman": {
-   "unmatched": true
-  },
-  "tg16|double dungeons": {
-   "raId": 2292,
-   "raTitle": "Double Dungeons",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 278821,
-     "title": "Save the Kingdom",
-     "desc": "Defeat the boss of dungeon 2.",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 278828,
-     "title": "The Sea Demon",
-     "desc": "Defeat the boss of dungeon 9.",
-     "points": 10,
-     "ratio": 69,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 278841,
-     "title": "The Final Battle",
-     "desc": "Defeat the boss of dungeon 22.",
-     "points": 50,
-     "ratio": 587,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|cosmic fantasy 2": {
-   "raId": 12890,
-   "raTitle": "Cosmic Fantasy 2",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 418040,
-     "title": "Just a Little Bit of Infidelity",
-     "desc": "Catch the man having an affair.",
-     "points": 1,
-     "ratio": 2,
-     "type": "missable",
-     "tier": "easy"
-    },
-    {
-     "id": 418038,
-     "title": "Protecting the Homefront",
-     "desc": "Defeat the guard in your hometown.",
-     "points": 5,
-     "ratio": 13,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 418074,
-     "title": "King Slayer",
-     "desc": "Defeat Galam.",
-     "points": 25,
-     "ratio": 105,
-     "type": "progression",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|legend of hero tonma": {
-   "raId": 2303,
-   "raTitle": "Legend of Hero Tonma",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 38367,
-     "title": "Stage 1",
-     "desc": "Beat Stage 1",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 38363,
-     "title": "Points Frenzy",
-     "desc": "Get your Hi-Score to 50,000 in the first level alone",
-     "points": 10,
-     "ratio": 23,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 38373,
-     "title": "The True Hero",
-     "desc": "Rescue the princess.",
-     "points": 25,
-     "ratio": 93,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|magical chase": {
-   "raId": 2306,
-   "raTitle": "Magical Chase",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 75411,
-     "title": "Rampish Chase",
-     "desc": "Clear Stage 1",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 75416,
-     "title": "Variations on a Ra Melody",
-     "desc": "Clear Stage 6 and finish the game",
-     "points": 10,
-     "ratio": 44,
-     "type": "win_condition",
-     "tier": "intermediate"
-    },
-    {
-     "id": 75455,
-     "title": "You're Restless! (Heart)",
-     "desc": "Finish the game with full health upgraded to the max",
-     "points": 25,
-     "ratio": 344,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|order of griffon": {
-   "unmatched": true
-  },
-  "tg16|dragon slayer legend of heroes": {
-   "raId": 12889,
-   "raTitle": "Dragon Slayer: The Legend of Heroes",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 393151,
-     "title": "Time for Slime Bashing!",
-     "desc": "Find a way to escape study.",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 411424,
-     "title": "Gone Back and Forth and Only Have a Lousy Map to Show For It",
-     "desc": "Obtain the Jagri Map.",
-     "points": 3,
-     "ratio": 8,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 414813,
-     "title": "Not So Indestructible.",
-     "desc": "Defeat the real Naja and save the world.",
-     "points": 25,
-     "ratio": 68,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|might and magic iii isles of terra": {
-   "raId": 14096,
-   "raTitle": "Might and Magic III: Isles of Terra",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 185225,
-     "title": "The Lonely Heart",
-     "desc": "Visit the tavern in Fountain Head.",
-     "points": 1,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 185308,
-     "title": "Crusaders of Might & Magic",
-     "desc": "Prove worthy of the title of Crusader at the Temple of Moo.",
-     "points": 5,
-     "ratio": 46,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 185419,
-     "title": "Council of Wizards",
-     "desc": "Kill the Rat Overlord in Fountain Head with a party of Sorcerers only. No hirelings.",
-     "points": 25,
-     "ratio": 426,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|vasteel": {
-   "raId": 12888,
-   "raTitle": "Vasteel",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 411121,
-     "title": "I'll See You In Hell",
-     "desc": "Fail as Faliall to defeat Stefan after conquering the Vasteel system (or play as Stefan and beat Faliall after failing every scenario)",
-     "points": 1,
-     "ratio": 39,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 411118,
-     "title": "A Full Chess Board",
-     "desc": "Maximise your army strength with 32 units",
-     "points": 5,
-     "ratio": 100,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 411120,
-     "title": "Stay On Target",
-     "desc": "Destroy your opponent's base from full health in a single attempt",
-     "points": 10,
-     "ratio": 395,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|world court tennis": {
-   "raId": 2340,
-   "raTitle": "World Court Tennis",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 246468,
-     "title": "My Cherished Paris",
-     "desc": "Make your way to Paris to add it to your Warp list.",
-     "points": 1,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 246471,
-     "title": "Make Like a Maple And Come Here",
-     "desc": "Make your way to \"Toront\" to add it to your Warp list.",
-     "points": 4,
-     "ratio": 34,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 246460,
-     "title": "Hoof Prints of Tennis",
-     "desc": "Defeat the King of Tennis to free the kingdom from his tyranny.",
-     "points": 25,
-     "ratio": 275,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|exile": {
-   "unmatched": true
-  },
-  "tg16|devil s crush": {
-   "raId": 2291,
-   "raTitle": "Devil's Crush: Naxat Pinball",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 66,
-   "picks": [
-    {
-     "id": 136522,
-     "title": "You Cheating Devil!",
-     "desc": "Enter the password \"DEVIL SATAN\". Can you get more evil than that?",
-     "points": 1,
-     "ratio": 3,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 140230,
-     "title": "Desires of the Flesh",
-     "desc": "Get the pink ball",
-     "points": 10,
-     "ratio": 210,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 136490,
-     "title": "Infernal Conqueror",
-     "desc": "Get a Perfect on all 6 Bonus Stages",
-     "points": 50,
-     "ratio": 6740,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|bomberman 93": {
-   "raId": 2277,
-   "raTitle": "Bomberman '93",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 136594,
-     "title": "Short-Fused Start-Up",
-     "desc": "Obtain a Fire Power item.",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 136550,
-     "title": "Chamber of Secrets",
-     "desc": "Complete all stages on Planet Inferno and beat Blastbat.",
-     "points": 10,
-     "ratio": 35,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 136593,
-     "title": "Master of the Magellan System",
-     "desc": "Beat the entire game without dying.",
-     "points": 50,
-     "ratio": 544,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|bomberman 94": {
-   "raId": 7205,
-   "raTitle": "Bomberman '94",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 137700,
-     "title": "Bombing the Jungle",
-     "desc": "Complete Jammin' Jungle Stage 1",
-     "points": 2,
-     "ratio": 2,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 137786,
-     "title": "Free for All VI",
-     "desc": "Win in a Free for All against 4 computer players in the European map [P1 = human | >=2 wins]",
-     "points": 5,
-     "ratio": 25,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 137753,
-     "title": "Bomberman the Banisher",
-     "desc": "Complete the game with at least 9 lives, without using continues, and without repeating any stages",
-     "points": 50,
-     "ratio": 324,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|chew man fu": {
-   "raId": 2284,
-   "raTitle": "Chew Man Fu",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 407320,
-     "title": "Defeat the Wicked Chew!",
-     "desc": "Finish Loop 01 Round 01.",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 407369,
-     "title": "Chew Man Feud",
-     "desc": "Finish the Final Round boss gauntlet to complete Loop 01.",
-     "points": 1,
-     "ratio": 22,
-     "type": "win_condition",
-     "tier": "intermediate"
-    },
-    {
-     "id": 407397,
-     "title": "Egg Rolls Die Nasty",
-     "desc": "Clear 25 levels in a row without dying(entering a new loop will reset).",
-     "points": 25,
-     "ratio": 1241,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|drop off": {
-   "raId": 2294,
-   "raTitle": "Drop Off",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 406762,
-     "title": "Road (Roller) Rage",
-     "desc": "Return the ball 15 times in a row.",
-     "points": 5,
-     "ratio": 17,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 406742,
-     "title": "A Horrible Nightmare",
-     "desc": "Complete Stage 4-4.",
-     "points": 5,
-     "ratio": 146,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 406761,
-     "title": "Dropping Off a 1CC!",
-     "desc": "Complete the game without using a continue.",
-     "points": 25,
-     "ratio": 1209,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|klax": {
-   "unmatched": true
-  },
-  "tg16|be ball": {
-   "unmatched": true
-  },
-  "tg16|boxy boy": {
-   "raId": 2281,
-   "raTitle": "Boxyboy",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 395606,
-     "title": "Boxy Fetus",
-     "desc": "Clear Levels 1 ~ 5 in a single session",
-     "points": 2,
-     "ratio": 3,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 395614,
-     "title": "The Great Box",
-     "desc": "Clear Levels 41 ~ 45 in a single session",
-     "points": 5,
-     "ratio": 32,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 395655,
-     "title": "Boxy God",
-     "desc": "Clear Levels 246 ~ 250 in a single session",
-     "points": 25,
-     "ratio": 313,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|pac land": {
-   "raId": 2316,
-   "raTitle": "Pac-Land",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 28926,
-     "title": "Conquering Fears",
-     "desc": "Eat a ghost.",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 28931,
-     "title": "The First Journey",
-     "desc": "Complete Trip 1.",
-     "points": 10,
-     "ratio": 15,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 28940,
-     "title": "Pac-Life",
-     "desc": "Hold 9 lives.",
-     "points": 25,
-     "ratio": 229,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|time cruise": {
-   "unmatched": true
-  },
-  "tg16|tricky kick": {
-   "raId": 2335,
-   "raTitle": "Tricky Kick",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 396988,
-     "title": "Oberon's Midpoint",
-     "desc": "Clear Level 5 as Oberon in the regular mode!",
-     "points": 5,
-     "ratio": 26,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 396989,
-     "title": "Oberon's Journey",
-     "desc": "Clear Level 10 as Oberon in the regular mode!",
-     "points": 10,
-     "ratio": 65,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 397011,
-     "title": "Suzuki's Special Journey",
-     "desc": "Clear Level 10 as Suzuki in Special Mode!",
-     "points": 10,
-     "ratio": 184,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|break in": {
-   "unmatched": true
-  },
-  "tg16|hatris": {
-   "unmatched": true
-  },
-  "tg16|columns": {
-   "raId": 2260,
-   "raTitle": "Columns",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 24674,
-     "title": "Bead Breaker",
-     "desc": "Clear 50 gems in Arcade mode",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 24727,
-     "title": "Drawer of Lots",
-     "desc": "Starting from the Amateur class at Level 0, reach Level 30 in Practice mode",
-     "points": 5,
-     "ratio": 22,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 24567,
-     "title": "King of Columns",
-     "desc": "Starting from Level 0, score 300,000 points in Arcade mode",
-     "points": 50,
-     "ratio": 290,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|puzznic": {
-   "unmatched": true
-  },
-  "tg16|zipang": {
-   "unmatched": true
-  },
-  "tg16|yo bro": {
-   "unmatched": true
-  },
-  "tg16|puyo puyo cd": {
-   "raId": 13185,
-   "raTitle": "Puyo Puyo CD",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 189629,
-     "title": "Carbuncle's Gag Script",
-     "desc": "Press I 10 times, II 10 times, then Select on the title screen, and set the new \"Demo Message\" option in Option Mode to \"Arrange\"",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 186017,
-     "title": "At Each Other's Golden Throats",
-     "desc": "Starting from Stage 1, defeat Harpy and clear Stage 4 on Normal difficulty or higher",
-     "points": 5,
-     "ratio": 11,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 186032,
-     "title": "Compiling a Stupendous Score",
-     "desc": "Starting from Stage 1, score 300,000 points in 1-Player Mode",
-     "points": 25,
-     "ratio": 119,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|it came from desert": {
-   "unmatched": true
-  },
-  "tg16|j b harold murder club": {
-   "unmatched": true
-  },
-  "tg16|sherlock holmes consulting detective": {
-   "unmatched": true
-  },
-  "tg16|sherlock holmes consulting detective vol ii": {
-   "unmatched": true
-  },
-  "tg16|loom": {
-   "raId": 9531,
-   "raTitle": "Loom",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 192720,
-     "title": "Cursed Forever Be the Name of Cygna's Son!",
-     "desc": "Acquire a distaff from the elders.",
-     "points": 1,
-     "ratio": 1,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 192721,
-     "title": "But Why Should Anyone Be Afraid of Me?",
-     "desc": "Master four weaves in Loom Island and learn a new note.",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 192728,
-     "title": "It Is Time For Us to Weave Our Destinies Anew",
-     "desc": "Learn the last note and use it to transcend, on Expert difficulty.",
-     "points": 25,
-     "ratio": 46,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|xak iii eternal recurrence": {
-   "raId": 13415,
-   "raTitle": "Xak III: The Eternal Recurrence",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 422062,
-     "title": "An Optional Beginning",
-     "desc": "Watch the Prologue.",
-     "points": 1,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 438875,
-     "title": "Riches and Rats Behind Paintings",
-     "desc": "Find all the items behind the paintings in Leo's Place.",
-     "points": 3,
-     "ratio": 34,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 448835,
-     "title": "Three Become One",
-     "desc": "Defeat Zekishis and break the seal.",
-     "points": 25,
-     "ratio": 288,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|shape shifter": {
-   "raId": 9874,
-   "raTitle": "Shapeshifter",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 421603,
-     "title": "I have the Power",
-     "desc": "Witness your first solar eclipse.",
-     "points": 1,
-     "ratio": 4,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 421626,
-     "title": "Clutch Save",
-     "desc": "Experience a Solar Eclipse when you have less than 1 heart left of health.",
-     "points": 10,
-     "ratio": 114,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 421633,
-     "title": "Gem Collector",
-     "desc": "Collect all 52 in world Gems in the game within one play session. (No saves, dropped gems do not count).",
-     "points": 25,
-     "ratio": 3530,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|gate of thunder": {
-   "raId": 8866,
-   "raTitle": "Gate of Thunder",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 168326,
-     "title": "Missile",
-     "desc": "Get the Missile weapon",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 168601,
-     "title": "Base (Normal)",
-     "desc": "Clear Stage 4 on any Difficulty",
-     "points": 10,
-     "ratio": 46,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 168626,
-     "title": "Savior of Galaxy",
-     "desc": "Clear the Game Without Continues on Devil Mode",
-     "points": 50,
-     "ratio": 2485,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|marchen maze": {
-   "raId": 19923,
-   "raTitle": "M\u00e4rchen Maze",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 419558,
-     "title": "Mysteries of Candy Land",
-     "desc": "Collect 2 items in Candy Land",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 419560,
-     "title": "Mysteries of Green Land",
-     "desc": "Collect 4 items in Green Land",
-     "points": 4,
-     "ratio": 27,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 422767,
-     "title": "Wonderland Marathon",
-     "desc": "Starting from Candy Land, complete the game in one session without getting a Game Over and without using cheats",
-     "points": 25,
-     "ratio": 390,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|lords of thunder": {
-   "raId": 8867,
-   "raTitle": "Lords of Thunder",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 172360,
-     "title": "Maximum Health",
-     "desc": "Maximize Your HP",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 172405,
-     "title": "Stage 5 Master",
-     "desc": "Finish Helado without using Bombs (no Elixir)",
-     "points": 10,
-     "ratio": 48,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 172416,
-     "title": "For Pharina",
-     "desc": "You've Cleared the Game on Super Hard Mode",
-     "points": 50,
-     "ratio": 2334,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|bonk s revenge": {
-   "raId": 2280,
-   "raTitle": "Bonk's Revenge",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 83847,
-     "title": "Scarred for Life",
-     "desc": "Eat a Small Meat and turn into Mad Bonk",
-     "points": 2,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 83870,
-     "title": "Vicious Voodoo",
-     "desc": "Defeat Guillorian and clear Round 2 on Expert mode",
-     "points": 10,
-     "ratio": 22,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 83852,
-     "title": "Army of Mini-Bonks",
-     "desc": "Earn 25 lives",
-     "points": 10,
-     "ratio": 213,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|bonk 3 bonk s big adventure": {
-   "raId": 2278,
-   "raTitle": "Bonk III: Bonk's Big Adventure",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 46,
-   "picks": [
-    {
-     "id": 245817,
-     "title": "Bonk's BIG Adventure",
-     "desc": "Get the miracle candy powerup to make Bonk huge",
-     "points": 1,
-     "ratio": 1,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 245820,
-     "title": "A Whale of a Tale",
-     "desc": "Get swallowed by the fish monster and escape ",
-     "points": 5,
-     "ratio": 18,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 245804,
-     "title": "What a Fool King Drool",
-     "desc": "Beat King Drool and win the game",
-     "points": 25,
-     "ratio": 321,
-     "type": "win_condition",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|dead moon": {
-   "raId": 2289,
-   "raTitle": "Dead Moon",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 399515,
-     "title": "City",
-     "desc": "Clear Scene 1",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 399518,
-     "title": "Cave",
-     "desc": "Clear Scene 4",
-     "points": 10,
-     "ratio": 49,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 399534,
-     "title": "Moonfall",
-     "desc": "Clear the game within a single continue",
-     "points": 50,
-     "ratio": 324,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|silent debuggers": {
-   "raId": 2324,
-   "raTitle": "Silent Debuggers",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 539519,
-     "title": "Sounds Dangerous...",
-     "desc": "Try to reject your mission at Cargo Station Gane",
-     "points": 1,
-     "ratio": 5,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 539681,
-     "title": "Boots to the Ground",
-     "desc": "Clear Level 4 without using the Jump Unit or getting knocked out, and return to the Com Room",
-     "points": 10,
-     "ratio": 124,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 539533,
-     "title": "Stellar Debugger",
-     "desc": "Clear the game on Hard, with blocks B, C, F, and G still online",
-     "points": 50,
-     "ratio": 2551,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|keith courage in alpha zones": {
-   "raId": 2301,
-   "raTitle": "Keith Courage in Alpha Zones",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 55671,
-     "title": "Clear Rock Zone Overworld",
-     "desc": "Take the Nova Suit to the Underworld",
-     "points": 5,
-     "ratio": 5,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 55719,
-     "title": "The Eye of Needle Sees the Trick",
-     "desc": "Defeat Baron Chairman without upgrading Nova Sword",
-     "points": 10,
-     "ratio": 135,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 55823,
-     "title": "Half Life Hero",
-     "desc": "Clear the game with 4 hearts or less",
-     "points": 50,
-     "ratio": 2431,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|valis ii": {
-   "raId": 12892,
-   "raTitle": "Valis II",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 200705,
-     "title": "City Cleared",
-     "desc": "Clear Act 1 stage and boss.",
-     "points": 5,
-     "ratio": 7,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 200723,
-     "title": "I'll finish this in one run!",
-     "desc": "Get your score over 500,000.",
-     "points": 10,
-     "ratio": 66,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 200728,
-     "title": "Volcano Conquered",
-     "desc": "Clear Act 4 and Heisen without acquiring upgrades.",
-     "points": 50,
-     "ratio": 656,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|j j and jeff": {
-   "raId": 7444,
-   "raTitle": "J.J. & Jeff | Kato-chan Ken-chan",
-   "raConsole": "PC Engine/TurboGrafx-16",
-   "matchScore": 66,
-   "picks": [
-    {
-     "id": 346721,
-     "title": "Tsukkomi Boke",
-     "desc": "Gain invincibility.",
-     "points": 1,
-     "ratio": 2,
-     "type": "",
-     "tier": "easy"
-    },
-    {
-     "id": 346728,
-     "title": "Throw Me A Frickin' Bonus Here",
-     "desc": "Find and enter the cloudy Bonus Room in Field 4-2.",
-     "points": 2,
-     "ratio": 91,
-     "type": "",
-     "tier": "intermediate"
-    },
-    {
-     "id": 346702,
-     "title": "Boss Of Bosses",
-     "desc": "Beat the game without using the Continue cheat after 1-1.",
-     "points": 50,
-     "ratio": 3037,
-     "type": "",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|prince of persia": {
-   "raId": 9021,
-   "raTitle": "Prince of Persia",
-   "raConsole": "PC Engine CD/TurboGrafx-CD",
-   "matchScore": 100,
-   "picks": [
-    {
-     "id": 522271,
-     "title": "Dungeon Crawler",
-     "desc": "Complete Level 1.",
-     "points": 3,
-     "ratio": 10,
-     "type": "progression",
-     "tier": "easy"
-    },
-    {
-     "id": 522274,
-     "title": "Blue Suede Guard",
-     "desc": "Complete Level 4.",
-     "points": 5,
-     "ratio": 108,
-     "type": "progression",
-     "tier": "intermediate"
-    },
-    {
-     "id": 522283,
-     "title": "Speed Demon",
-     "desc": "Complete the game with at least 15 minutes remaining.",
-     "points": 25,
-     "ratio": 935,
-     "type": "missable",
-     "tier": "advanced"
-    }
-   ],
-   "unmatched": false
-  },
-  "tg16|impossamole": {
-   "unmatched": true
-  },
   "sms|castle of illusion starring mickey mouse": {
    "raId": 10554,
    "raTitle": "Castle of Illusion starring Mickey Mouse",
@@ -20425,6 +18051,1797 @@
      "desc": "Fully fill out all 128 Tool Items in BSCon to get a unique title.",
      "points": 50,
      "ratio": 769,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bonk s adventure": {
+   "raId": 2279,
+   "raTitle": "Bonk's Adventure",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 80721,
+     "title": "Meat Eater",
+     "desc": "Fill up on meat and transfer into Bonk's strongest form.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 80726,
+     "title": "Six Digits",
+     "desc": "Score 100,000 points.",
+     "points": 5,
+     "ratio": 51,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 383016,
+     "title": "Herbivore",
+     "desc": "Eat 225 fruits and vegetables in Round 5.",
+     "points": 25,
+     "ratio": 1249,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|air zonk": {
+   "raId": 2270,
+   "raTitle": "Air Zonk",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 257031,
+     "title": "From Zonk to Shronk",
+     "desc": "Collect the Shrink power-up",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 257018,
+     "title": "Seventh-Inning Slaughter",
+     "desc": "Complete Stage 3: Rock'n Stadium",
+     "points": 5,
+     "ratio": 10,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 257020,
+     "title": "Cyborgs Rule, Dinos Drool!",
+     "desc": "Complete Stage 5: Land of Drool and beat the game",
+     "points": 25,
+     "ratio": 101,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|blazing lazers": {
+   "raId": 2274,
+   "raTitle": "Blazing Lazers",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 79304,
+     "title": "Area 1 Complete [Normal Dog]",
+     "desc": "Defeat TriClops and Clear Area 1 on Normal Dog or higher",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 82570,
+     "title": "Area 7 Complete [Hard Human]",
+     "desc": "Defeat Battle Tank and Clear Area 7 on Hard Human or higher",
+     "points": 10,
+     "ratio": 219,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 82586,
+     "title": "Area 9 Complete [God of Game]",
+     "desc": "Defeat Dark Emperor and Clear Area 9 on God of Game mode",
+     "points": 100,
+     "ratio": 7180,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|soldier blade": {
+   "raId": 2326,
+   "raTitle": "Soldier Blade",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 68884,
+     "title": "My Not-So-Little Friend",
+     "desc": "Use a Super Shell to power up your Gunbody option unit",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 68850,
+     "title": "Crimson Cannons of Chaos",
+     "desc": "Complete Operation 1 on Hard difficulty",
+     "points": 10,
+     "ratio": 83,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 68883,
+     "title": "SIA's Strongest Soldier",
+     "desc": "Beat the game on Hard difficulty without dying",
+     "points": 100,
+     "ratio": 7800,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|splatterhouse": {
+   "raId": 5268,
+   "raTitle": "Splatterhouse",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 19674,
+     "title": "The Underground Dungeon",
+     "desc": "Complete Stage I",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 90354,
+     "title": "It's the Only Super Move I Have...",
+     "desc": "Defeat over 100 enemies with the slide kick (No resets)",
+     "points": 10,
+     "ratio": 84,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 90321,
+     "title": "Splattering Splatterhouse IV",
+     "desc": "Complete the game on hard without losing a life",
+     "points": 100,
+     "ratio": 1416,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|ninja spirit": {
+   "raId": 2313,
+   "raTitle": "Ninja Spirit",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 62230,
+     "title": "Asura",
+     "desc": "Defeat Asura in PC Engine Mode",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 62238,
+     "title": "Tribe of the Nine Wind Demons",
+     "desc": "Defeat the Tribe of the Nine Wind Demons in PC Engine Mode",
+     "points": 10,
+     "ratio": 31,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 62244,
+     "title": "You Killed My Father. Prepare to Die.",
+     "desc": "Defeat the final boss in Arcade Mode",
+     "points": 25,
+     "ratio": 190,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|r type": {
+   "raId": 2145,
+   "raTitle": "R-Type",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 4157,
+     "title": "Beginner Points Award",
+     "desc": "Earn Over 5000 Points in R-Type",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 86544,
+     "title": "Frontline Base",
+     "desc": "Defeat the Compiler and complete the fourth stage",
+     "points": 10,
+     "ratio": 117,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 86556,
+     "title": "The Bydo Empire's Star (Second Loop)",
+     "desc": "Defeat the Bydo Core in the second loop",
+     "points": 50,
+     "ratio": 5025,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|super star soldier": {
+   "raId": 2328,
+   "raTitle": "Super Star Soldier",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 38035,
+     "title": "A Journey in Space",
+     "desc": "Finish Stage 1",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 38040,
+     "title": "Evil Green Ball",
+     "desc": "Finish Stage 6",
+     "points": 10,
+     "ratio": 91,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 38055,
+     "title": "No One Can Kill Me... No One!",
+     "desc": "Finish Stage 8 with at least 6 lives",
+     "points": 50,
+     "ratio": 1051,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|galaga 90": {
+   "raId": 2298,
+   "raTitle": "Galaga '88",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 26,
+   "picks": [
+    {
+     "id": 136989,
+     "title": "Warp Zone",
+     "desc": "Enter your first warp zone.",
+     "points": 3,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 137012,
+     "title": "Advanced",
+     "desc": "Shoot down 1000 enemies.",
+     "points": 10,
+     "ratio": 41,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 137000,
+     "title": "A Full Fleet",
+     "desc": "Have six ships in your fleet.",
+     "points": 25,
+     "ratio": 554,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|dragon spirit": {
+   "raId": 2242,
+   "raTitle": "Dragon Spirit",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 153404,
+     "title": "Mega Basic Dragon",
+     "desc": "Turn into a 3-headed blue dragon",
+     "points": 2,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 4788,
+     "title": "Prehistoric Desert",
+     "desc": "Clear area 4",
+     "points": 10,
+     "ratio": 70,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 153399,
+     "title": "Immortal Dragon",
+     "desc": "Complete the game without dying",
+     "points": 50,
+     "ratio": 1653,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|legendary axe": {
+   "raId": 2305,
+   "raTitle": "The Legendary Axe",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 55271,
+     "title": "Sting of the Honeybee",
+     "desc": "Upgrade the axe to the first power level",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 55267,
+     "title": "Limestone Perils",
+     "desc": "Clear Zone 4B",
+     "points": 10,
+     "ratio": 82,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 55390,
+     "title": "Beast Beyond the Labyrinth",
+     "desc": "Defeat the boss of Zone 5R while at full health",
+     "points": 50,
+     "ratio": 1198,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bloody wolf": {
+   "raId": 2275,
+   "raTitle": "Bloody Wolf",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 131367,
+     "title": "Buck Up",
+     "desc": "Get a shotgun.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 131341,
+     "title": "Bested Helicopter",
+     "desc": "Destroy the helicopter without getting hit.",
+     "points": 10,
+     "ratio": 42,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 131366,
+     "title": "Bloody Wolf",
+     "desc": "Complete the game without dying.",
+     "points": 50,
+     "ratio": 882,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|aero blasters": {
+   "raId": 2269,
+   "raTitle": "Aero Blasters",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 324166,
+     "title": "Seaside Front",
+     "desc": "Clear Phase 1 (No Dual Scramble, Normal/Hard)",
+     "points": 3,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 324170,
+     "title": "The Borderline",
+     "desc": "Clear Phase 5 (No Dual Scramble, Normal/Hard)",
+     "points": 10,
+     "ratio": 195,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 324188,
+     "title": "Death Circus Deathless",
+     "desc": "Clear Phase 6 (No Dual Scramble, Normal/Hard)",
+     "points": 50,
+     "ratio": 4526,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|neutopia": {
+   "raId": 2309,
+   "raTitle": "Neutopia",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 82440,
+     "title": "First Step Towards War",
+     "desc": "Obtain the Book of Revival",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 82470,
+     "title": "Vulkanized",
+     "desc": "Defeat Vulkan without taking damage",
+     "points": 10,
+     "ratio": 27,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 82494,
+     "title": "Sword Master",
+     "desc": "Finish the game without obtaining the Fire Wand!",
+     "points": 50,
+     "ratio": 434,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|neutopia ii": {
+   "raId": 2310,
+   "raTitle": "Neutopia II",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 145202,
+     "title": "Poker Face",
+     "desc": "Start your adventure with a funny face.",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 145201,
+     "title": "I'm Richer",
+     "desc": "Get 2000 gold.",
+     "points": 10,
+     "ratio": 39,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 145196,
+     "title": "Bested Dirth",
+     "desc": "Defeat the last boss without getting hit.",
+     "points": 25,
+     "ratio": 469,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|legendary axe ii": {
+   "raId": 2304,
+   "raTitle": "The Legendary Axe II",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 147575,
+     "title": "The Mountain Entrance",
+     "desc": "Complete Zone 1",
+     "points": 5,
+     "ratio": 6,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 148043,
+     "title": "Cliffs of Chaos",
+     "desc": "Complete Zone 6",
+     "points": 10,
+     "ratio": 99,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 148067,
+     "title": "Legendary Chap",
+     "desc": "Complete the entire game without losing a life",
+     "points": 50,
+     "ratio": 1377,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|dungeon explorer": {
+   "raId": 2295,
+   "raTitle": "Dungeon Explorer",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 205303,
+     "title": "Bullbeast",
+     "desc": "Defeat the Bullbeast in the Loch Dungeon",
+     "points": 5,
+     "ratio": 7,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 205329,
+     "title": "Judas",
+     "desc": "Defeat Judas in Rotterroad",
+     "points": 5,
+     "ratio": 35,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 205339,
+     "title": "Tales of Old",
+     "desc": "Turn a Bard into a Harmet",
+     "points": 10,
+     "ratio": 172,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|cadash": {
+   "raId": 2283,
+   "raTitle": "Cadash",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 201526,
+     "title": "First Steps",
+     "desc": "Gained a level.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 201537,
+     "title": "Burn 'em All",
+     "desc": "Learned Wall of Flame",
+     "points": 2,
+     "ratio": 9,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 201520,
+     "title": "Plucky Hero",
+     "desc": "Solved the game without reaching Level 12",
+     "points": 10,
+     "ratio": 89,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|dragon s curse": {
+   "raId": 2293,
+   "raTitle": "Dragon's Curse",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 46508,
+     "title": "Great Balls of Fire",
+     "desc": "Collect your first fire ball item.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 46475,
+     "title": "Dragons ALIVE!",
+     "desc": "Defeat the second dragon, Mummy Dragon.",
+     "points": 5,
+     "ratio": 10,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 46516,
+     "title": "DRAGON DANCE",
+     "desc": "Excluding Mecha Dragon, get as much money as you can after defeating a dragon!",
+     "points": 25,
+     "ratio": 96,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|military madness": {
+   "raId": 2307,
+   "raTitle": "Military Madness",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 69683,
+     "title": "Revolt",
+     "desc": "Complete Standard Operation 01",
+     "points": 5,
+     "ratio": 8,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 73169,
+     "title": "The Other Side I",
+     "desc": "Complete any Standard Operation as the AXIS side",
+     "points": 5,
+     "ratio": 58,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 70161,
+     "title": "Army of One",
+     "desc": "Win any Advanced Operation map with only one unit remaining",
+     "points": 25,
+     "ratio": 428,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|cratermaze": {
+   "raId": 2286,
+   "raTitle": "Cratermaze",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 539630,
+     "title": "I Heard You Like Digging",
+     "desc": "Unearth and collect a powerful shovel or digging claw",
+     "points": 2,
+     "ratio": 16,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 539626,
+     "title": "Bubble Fightin' Fun",
+     "desc": "Have four enemies trapped in bubbles simultaneously in a non-boss stage",
+     "points": 5,
+     "ratio": 178,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 539629,
+     "title": "Greater Plays",
+     "desc": "Score 5 million points on Expert mode",
+     "points": 25,
+     "ratio": 1765,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|talespin": {
+   "raId": 2331,
+   "raTitle": "TaleSpin",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 354608,
+     "title": "The Bare Necessities",
+     "desc": "Navigate Through the Watusi River Valley Successfully",
+     "points": 5,
+     "ratio": 19,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 354643,
+     "title": "Every Bear Needs a Ship",
+     "desc": "Shoot Your Way Through the Troops in Airwars without Dying",
+     "points": 5,
+     "ratio": 143,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 354645,
+     "title": "Don Karnage's Final Stand",
+     "desc": "Reach and Defeat Don Karnage in the Air City without Dying",
+     "points": 25,
+     "ratio": 892,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|falcon": {
+   "unmatched": true
+  },
+  "tg16|tiger road": {
+   "unmatched": true
+  },
+  "tg16|new adventure island": {
+   "raId": 2311,
+   "raTitle": "New Adventure Island",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 139602,
+     "title": "Cretaceous Cornucopia",
+     "desc": "Collect one of every kind of fruit.",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 139594,
+     "title": "Your Evening Entertainment",
+     "desc": "Collect the hidden Controller in Stage 6-1.",
+     "points": 3,
+     "ratio": 22,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 139621,
+     "title": "You May Now Save the Bride!",
+     "desc": "Beat the game without using any continues or the stage select code.",
+     "points": 50,
+     "ratio": 481,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bravoman": {
+   "unmatched": true
+  },
+  "tg16|double dungeons": {
+   "raId": 2292,
+   "raTitle": "Double Dungeons",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 278821,
+     "title": "Save the Kingdom",
+     "desc": "Defeat the boss of dungeon 2.",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 278828,
+     "title": "The Sea Demon",
+     "desc": "Defeat the boss of dungeon 9.",
+     "points": 10,
+     "ratio": 69,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 278841,
+     "title": "The Final Battle",
+     "desc": "Defeat the boss of dungeon 22.",
+     "points": 50,
+     "ratio": 587,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|legend of hero tonma": {
+   "raId": 2303,
+   "raTitle": "Legend of Hero Tonma",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 38367,
+     "title": "Stage 1",
+     "desc": "Beat Stage 1",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 38363,
+     "title": "Points Frenzy",
+     "desc": "Get your Hi-Score to 50,000 in the first level alone",
+     "points": 10,
+     "ratio": 23,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 38373,
+     "title": "The True Hero",
+     "desc": "Rescue the princess.",
+     "points": 25,
+     "ratio": 93,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|magical chase": {
+   "raId": 2306,
+   "raTitle": "Magical Chase",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 75411,
+     "title": "Rampish Chase",
+     "desc": "Clear Stage 1",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 75416,
+     "title": "Variations on a Ra Melody",
+     "desc": "Clear Stage 6 and finish the game",
+     "points": 10,
+     "ratio": 44,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 75455,
+     "title": "You're Restless! (Heart)",
+     "desc": "Finish the game with full health upgraded to the max",
+     "points": 25,
+     "ratio": 344,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|order of griffon": {
+   "unmatched": true
+  },
+  "tg16|world court tennis": {
+   "raId": 2340,
+   "raTitle": "World Court Tennis",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 246468,
+     "title": "My Cherished Paris",
+     "desc": "Make your way to Paris to add it to your Warp list.",
+     "points": 1,
+     "ratio": 4,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 246471,
+     "title": "Make Like a Maple And Come Here",
+     "desc": "Make your way to \"Toront\" to add it to your Warp list.",
+     "points": 4,
+     "ratio": 34,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 246460,
+     "title": "Hoof Prints of Tennis",
+     "desc": "Defeat the King of Tennis to free the kingdom from his tyranny.",
+     "points": 25,
+     "ratio": 275,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|final lap twin": {
+   "raId": 2297,
+   "raTitle": "Final Lap Twin",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 413263,
+     "title": "Every Underdog Has Its Day",
+     "desc": "Win a quest mode race while using race mode",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 413580,
+     "title": "Ramp Champ",
+     "desc": "When racing an opponent, hit 10 ramps in a single lap",
+     "points": 5,
+     "ratio": 159,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 413285,
+     "title": "F-1: Winning by the Formula",
+     "desc": "Win every race of the 1 player F-1 Grand Prix series and make sure to see the ending",
+     "points": 50,
+     "ratio": 7861,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|alien crush": {
+   "raId": 2271,
+   "raTitle": "Alien Crush",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 89003,
+     "title": "Mouth of Madness",
+     "desc": "Open the Alien's mouth and go to Bonus Stage 2",
+     "points": 5,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 89005,
+     "title": "Dinosaurs in Space",
+     "desc": "Kill the pterodactyl before finishing Bonus Stage 2",
+     "points": 25,
+     "ratio": 252,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 184522,
+     "title": "You Are the Greatest Player! (Almost)",
+     "desc": "Reach 250,000,000 points at any game speed because 999,999,990 is inhumane.",
+     "points": 100,
+     "ratio": 13101,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|devil s crush": {
+   "raId": 2291,
+   "raTitle": "Devil's Crush: Naxat Pinball",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 136522,
+     "title": "You Cheating Devil!",
+     "desc": "Enter the password \"DEVIL SATAN\". Can you get more evil than that?",
+     "points": 1,
+     "ratio": 3,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 140230,
+     "title": "Desires of the Flesh",
+     "desc": "Get the pink ball",
+     "points": 10,
+     "ratio": 210,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 136490,
+     "title": "Infernal Conqueror",
+     "desc": "Get a Perfect on all 6 Bonus Stages",
+     "points": 50,
+     "ratio": 6740,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bomberman": {
+   "raId": 2276,
+   "raTitle": "Bomberman",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 132951,
+     "title": "Puny Flame",
+     "desc": "Increase your Blast Radius to 2",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 132957,
+     "title": "Stretch Scorer",
+     "desc": "Score 200,000 points",
+     "points": 5,
+     "ratio": 10,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 132940,
+     "title": "Round 8: Inside of the Castle, Final Stage",
+     "desc": "In a single session, complete every stage in Round 8",
+     "points": 25,
+     "ratio": 93,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bomberman 93": {
+   "raId": 2277,
+   "raTitle": "Bomberman '93",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 136594,
+     "title": "Short-Fused Start-Up",
+     "desc": "Obtain a Fire Power item.",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 136550,
+     "title": "Chamber of Secrets",
+     "desc": "Complete all stages on Planet Inferno and beat Blastbat.",
+     "points": 10,
+     "ratio": 35,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 136593,
+     "title": "Master of the Magellan System",
+     "desc": "Beat the entire game without dying.",
+     "points": 50,
+     "ratio": 544,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bomberman 94": {
+   "raId": 7205,
+   "raTitle": "Bomberman '94",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 137700,
+     "title": "Bombing the Jungle",
+     "desc": "Complete Jammin' Jungle Stage 1",
+     "points": 2,
+     "ratio": 2,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 137786,
+     "title": "Free for All VI",
+     "desc": "Win in a Free for All against 4 computer players in the European map [P1 = human | >=2 wins]",
+     "points": 5,
+     "ratio": 25,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 137753,
+     "title": "Bomberman the Banisher",
+     "desc": "Complete the game with at least 9 lives, without using continues, and without repeating any stages",
+     "points": 50,
+     "ratio": 324,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|chew man fu": {
+   "raId": 2284,
+   "raTitle": "Chew Man Fu",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 407320,
+     "title": "Defeat the Wicked Chew!",
+     "desc": "Finish Loop 01 Round 01.",
+     "points": 1,
+     "ratio": 1,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 407369,
+     "title": "Chew Man Feud",
+     "desc": "Finish the Final Round boss gauntlet to complete Loop 01.",
+     "points": 1,
+     "ratio": 22,
+     "type": "win_condition",
+     "tier": "intermediate"
+    },
+    {
+     "id": 407397,
+     "title": "Egg Rolls Die Nasty",
+     "desc": "Clear 25 levels in a row without dying(entering a new loop will reset).",
+     "points": 25,
+     "ratio": 1241,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|drop off": {
+   "raId": 2294,
+   "raTitle": "Drop Off",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 406762,
+     "title": "Road (Roller) Rage",
+     "desc": "Return the ball 15 times in a row.",
+     "points": 5,
+     "ratio": 17,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 406742,
+     "title": "A Horrible Nightmare",
+     "desc": "Complete Stage 4-4.",
+     "points": 5,
+     "ratio": 146,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 406761,
+     "title": "Dropping Off a 1CC!",
+     "desc": "Complete the game without using a continue.",
+     "points": 25,
+     "ratio": 1209,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|klax": {
+   "unmatched": true
+  },
+  "tg16|boxy boy": {
+   "raId": 2281,
+   "raTitle": "Boxyboy",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 395606,
+     "title": "Boxy Fetus",
+     "desc": "Clear Levels 1 ~ 5 in a single session",
+     "points": 2,
+     "ratio": 3,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 395614,
+     "title": "The Great Box",
+     "desc": "Clear Levels 41 ~ 45 in a single session",
+     "points": 5,
+     "ratio": 32,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 395655,
+     "title": "Boxy God",
+     "desc": "Clear Levels 246 ~ 250 in a single session",
+     "points": 25,
+     "ratio": 313,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|time cruise": {
+   "unmatched": true
+  },
+  "tg16|tricky kick": {
+   "raId": 2335,
+   "raTitle": "Tricky Kick",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 396988,
+     "title": "Oberon's Midpoint",
+     "desc": "Clear Level 5 as Oberon in the regular mode!",
+     "points": 5,
+     "ratio": 26,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 396989,
+     "title": "Oberon's Journey",
+     "desc": "Clear Level 10 as Oberon in the regular mode!",
+     "points": 10,
+     "ratio": 65,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 397011,
+     "title": "Suzuki's Special Journey",
+     "desc": "Clear Level 10 as Suzuki in Special Mode!",
+     "points": 10,
+     "ratio": 184,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|hatris": {
+   "unmatched": true
+  },
+  "tg16|columns": {
+   "raId": 2260,
+   "raTitle": "Columns",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 24674,
+     "title": "Bead Breaker",
+     "desc": "Clear 50 gems in Arcade mode",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 24727,
+     "title": "Drawer of Lots",
+     "desc": "Starting from the Amateur class at Level 0, reach Level 30 in Practice mode",
+     "points": 5,
+     "ratio": 22,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 24567,
+     "title": "King of Columns",
+     "desc": "Starting from Level 0, score 300,000 points in Arcade mode",
+     "points": 50,
+     "ratio": 290,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|marchen maze": {
+   "raId": 19923,
+   "raTitle": "M\u00e4rchen Maze",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 419558,
+     "title": "Mysteries of Candy Land",
+     "desc": "Collect 2 items in Candy Land",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 419560,
+     "title": "Mysteries of Green Land",
+     "desc": "Collect 4 items in Green Land",
+     "points": 4,
+     "ratio": 27,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 422767,
+     "title": "Wonderland Marathon",
+     "desc": "Starting from Candy Land, complete the game in one session without getting a Game Over and without using cheats",
+     "points": 25,
+     "ratio": 390,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bonk s revenge": {
+   "raId": 2280,
+   "raTitle": "Bonk's Revenge",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 83847,
+     "title": "Scarred for Life",
+     "desc": "Eat a Small Meat and turn into Mad Bonk",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 83870,
+     "title": "Vicious Voodoo",
+     "desc": "Defeat Guillorian and clear Round 2 on Expert mode",
+     "points": 10,
+     "ratio": 22,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 83852,
+     "title": "Army of Mini-Bonks",
+     "desc": "Earn 25 lives",
+     "points": 10,
+     "ratio": 213,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|bonk 3 bonk s big adventure": {
+   "raId": 2278,
+   "raTitle": "Bonk III: Bonk's Big Adventure",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 46,
+   "picks": [
+    {
+     "id": 245817,
+     "title": "Bonk's BIG Adventure",
+     "desc": "Get the miracle candy powerup to make Bonk huge",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 245820,
+     "title": "A Whale of a Tale",
+     "desc": "Get swallowed by the fish monster and escape ",
+     "points": 5,
+     "ratio": 18,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 245804,
+     "title": "What a Fool King Drool",
+     "desc": "Beat King Drool and win the game",
+     "points": 25,
+     "ratio": 321,
+     "type": "win_condition",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|dead moon": {
+   "raId": 2289,
+   "raTitle": "Dead Moon",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 399515,
+     "title": "City",
+     "desc": "Clear Scene 1",
+     "points": 5,
+     "ratio": 7,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 399518,
+     "title": "Cave",
+     "desc": "Clear Scene 4",
+     "points": 10,
+     "ratio": 49,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 399534,
+     "title": "Moonfall",
+     "desc": "Clear the game within a single continue",
+     "points": 50,
+     "ratio": 324,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|silent debuggers": {
+   "raId": 2324,
+   "raTitle": "Silent Debuggers",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 539519,
+     "title": "Sounds Dangerous...",
+     "desc": "Try to reject your mission at Cargo Station Gane",
+     "points": 1,
+     "ratio": 5,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 539681,
+     "title": "Boots to the Ground",
+     "desc": "Clear Level 4 without using the Jump Unit or getting knocked out, and return to the Com Room",
+     "points": 10,
+     "ratio": 124,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 539533,
+     "title": "Stellar Debugger",
+     "desc": "Clear the game on Hard, with blocks B, C, F, and G still online",
+     "points": 50,
+     "ratio": 2551,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|keith courage in alpha zones": {
+   "raId": 2301,
+   "raTitle": "Keith Courage in Alpha Zones",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 55671,
+     "title": "Clear Rock Zone Overworld",
+     "desc": "Take the Nova Suit to the Underworld",
+     "points": 5,
+     "ratio": 5,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 55719,
+     "title": "The Eye of Needle Sees the Trick",
+     "desc": "Defeat Baron Chairman without upgrading Nova Sword",
+     "points": 10,
+     "ratio": 135,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 55823,
+     "title": "Half Life Hero",
+     "desc": "Clear the game with 4 hearts or less",
+     "points": 50,
+     "ratio": 2431,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|j j and jeff": {
+   "raId": 7444,
+   "raTitle": "J.J. & Jeff | Kato-chan Ken-chan",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 346721,
+     "title": "Tsukkomi Boke",
+     "desc": "Gain invincibility.",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 346728,
+     "title": "Throw Me A Frickin' Bonus Here",
+     "desc": "Find and enter the cloudy Bonus Room in Field 4-2.",
+     "points": 2,
+     "ratio": 91,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 346702,
+     "title": "Boss Of Bosses",
+     "desc": "Beat the game without using the Continue cheat after 1-1.",
+     "points": 50,
+     "ratio": 3037,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|impossamole": {
+   "unmatched": true
+  },
+  "tg16|ghost manor": {
+   "unmatched": true
+  },
+  "tg16|samurai ghost": {
+   "raId": 8465,
+   "raTitle": "Samurai Ghost | Genpei Toumaden - Kan no Ni",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 66,
+   "picks": [
+    {
+     "id": 408213,
+     "title": "When the Mirror Laughs Back",
+     "desc": "Get the Sacred Mirror power-up.",
+     "points": 1,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 408192,
+     "title": "Hurting Zone",
+     "desc": "Clear Stage 3.",
+     "points": 5,
+     "ratio": 71,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 408205,
+     "title": "Fire a Samurai",
+     "desc": "Clear all stages in Hard Mode(start with cheat-menu to choose difficulty) in one session.",
+     "points": 50,
+     "ratio": 3018,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|jackie chan s action kung fu": {
+   "raId": 8708,
+   "raTitle": "Jackie Chan's Action Kung Fu",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 89240,
+     "title": "The frog's gift #1",
+     "desc": "Get the low kick special move",
+     "points": 1,
+     "ratio": 1,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 90586,
+     "title": "Extra Life",
+     "desc": "Get an extra life by getting 100 orbs.",
+     "points": 5,
+     "ratio": 36,
+     "type": "",
+     "tier": "intermediate"
+    },
+    {
+     "id": 90578,
+     "title": "Master of Dragons",
+     "desc": "Beat the game in one sitting, no stage select, no continues.",
+     "points": 50,
+     "ratio": 1072,
+     "type": "",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|darkwing duck": {
+   "raId": 2288,
+   "raTitle": "Darkwing Duck",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 147570,
+     "title": "Tear Gas",
+     "desc": "Collect the strongest type of gas for your gas gun",
+     "points": 2,
+     "ratio": 2,
+     "type": "",
+     "tier": "easy"
+    },
+    {
+     "id": 147561,
+     "title": "I Sent Him to the Electric Chair... Twice!",
+     "desc": "Collect all the puzzle pieces and defeat Megavolt",
+     "points": 5,
+     "ratio": 65,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 147574,
+     "title": "Let's Get Dangerous!",
+     "desc": "Complete the game on Normal difficulty without using a continue",
+     "points": 50,
+     "ratio": 1979,
+     "type": "missable",
+     "tier": "advanced"
+    }
+   ],
+   "unmatched": false
+  },
+  "tg16|turrican": {
+   "raId": 2336,
+   "raTitle": "Turrican",
+   "raConsole": "PC Engine/TurboGrafx-16",
+   "matchScore": 100,
+   "picks": [
+    {
+     "id": 583639,
+     "title": "Run the Gauntlet",
+     "desc": "Defeat Gauntlet, the guardian of area 1-2",
+     "points": 3,
+     "ratio": 56,
+     "type": "progression",
+     "tier": "easy"
+    },
+    {
+     "id": 584374,
+     "title": "Shattered Monolith",
+     "desc": "Defeat the Monolith in the Alien Labyrinth",
+     "points": 5,
+     "ratio": 215,
+     "type": "progression",
+     "tier": "intermediate"
+    },
+    {
+     "id": 584391,
+     "title": "No Second Chances",
+     "desc": "Finish the game without using a continue",
+     "points": 25,
+     "ratio": 1076,
      "type": "",
      "tier": "advanced"
     }

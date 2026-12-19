@@ -42,8 +42,8 @@ The dashboard pushes the same payload shape the engine posts:
 
 ## Asset ingestion pipeline
 
-`tools/build_library.py` (enhancement spec): structures 2,079 badge asset routes
-(693 games × beginner/intermediate/advanced) into `Retro_Achievements_Asset_Library.zip`,
+`tools/build_library.py` (enhancement spec): structures 1,974 badge asset routes
+(658 games × beginner/intermediate/advanced) into `Retro_Achievements_Asset_Library.zip`,
 with `master_library_index.json` as the runtime route map. Slugs are deterministic
 (`title.lower(), spaces→underscores, filesystem-unsafe chars stripped`) so device and
 dashboard resolve identical asset paths. Tier → validation mapping:
@@ -58,9 +58,9 @@ The index is a build artifact (the page no longer loads it); the zip payload sta
 
 ## Game library
 
-693 titles: 5 genres (Action, Adventure, RPG, Puzzle, Visual Novels/Point & Click)
+658 titles: 5 genres (Action, Adventure, RPG, Puzzle, Visual Novels/Point & Click)
 × 7 systems (NES, TG16, Genesis, Sega Master System, SNES, GBA, NDS), 20 titles each
-except SNES Adventure (13), transcribed from the build pack's System Directory Data Grid
+except the TG16 column (13) and SNES Adventure (13), transcribed from the build pack's System Directory Data Grid
 and since edited by game swaps (see /space game-swaps ledger). Stable per-game ids are
 deterministic slugs (`gameId()` in `js/data.js`) so the cloud `game_hash`/`game_id` keys
 stay consistent across device and dashboard.

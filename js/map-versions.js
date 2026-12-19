@@ -20,11 +20,11 @@ window.MAP_VERSIONS = {
  "journey-map-snes-adventure.html": "7d015488b1",
  "journey-map-snes-puzzle.html": "15715666bc",
  "journey-map-snes-rpg.html": "93dd523b06",
- "journey-map-tg16-action.html": "f5699c9a62",
- "journey-map-tg16-adventure.html": "810f1194a9",
- "journey-map-tg16-puzzle.html": "891017ca6d",
- "journey-map-tg16-rpg.html": "2d1a58789f",
- "journey-map-tg16-vn.html": "ba5553c842",
+ "journey-map-tg16-action.html": "7d2de0a4f1",
+ "journey-map-tg16-adventure.html": "f6a8fa9068",
+ "journey-map-tg16-puzzle.html": "f648337070",
+ "journey-map-tg16-rpg.html": "a11e31142b",
+ "journey-map-tg16-vn.html": "597c9f5bda",
  "journey-map-vn.html": "216e6d6572",
  "journey-map.html": "d78567ca3a"
 };

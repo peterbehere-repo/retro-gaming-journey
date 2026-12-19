@@ -1,7 +1,7 @@
 {
  "schema": "rgj-asset-index-v1",
- "total_games": 693,
- "total_assets": 2079,
+ "total_games": 658,
+ "total_assets": 1974,
  "tiers": [
   "beginner",
   "intermediate",
@@ -339,18 +339,6 @@
    ]
   },
   {
-   "game": "Alien Crush",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "alien_crush",
-   "asset_base": "assets/Action/tg16/alien_crush",
-   "assets": [
-    "assets/Action/tg16/alien_crush_beginner.png",
-    "assets/Action/tg16/alien_crush_intermediate.png",
-    "assets/Action/tg16/alien_crush_advanced.png"
-   ]
-  },
-  {
    "game": "Super Star Soldier",
    "genre": "Action",
    "system": "tg16",
@@ -375,30 +363,6 @@
    ]
   },
   {
-   "game": "Cyber Core",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "cyber_core",
-   "asset_base": "assets/Action/tg16/cyber_core",
-   "assets": [
-    "assets/Action/tg16/cyber_core_beginner.png",
-    "assets/Action/tg16/cyber_core_intermediate.png",
-    "assets/Action/tg16/cyber_core_advanced.png"
-   ]
-  },
-  {
-   "game": "Side Arms",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "side_arms",
-   "asset_base": "assets/Action/tg16/side_arms",
-   "assets": [
-    "assets/Action/tg16/side_arms_beginner.png",
-    "assets/Action/tg16/side_arms_intermediate.png",
-    "assets/Action/tg16/side_arms_advanced.png"
-   ]
-  },
-  {
    "game": "Dragon Spirit",
    "genre": "Action",
    "system": "tg16",
@@ -408,18 +372,6 @@
     "assets/Action/tg16/dragon_spirit_beginner.png",
     "assets/Action/tg16/dragon_spirit_intermediate.png",
     "assets/Action/tg16/dragon_spirit_advanced.png"
-   ]
-  },
-  {
-   "game": "Parasol Stars",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "parasol_stars",
-   "asset_base": "assets/Action/tg16/parasol_stars",
-   "assets": [
-    "assets/Action/tg16/parasol_stars_beginner.png",
-    "assets/Action/tg16/parasol_stars_intermediate.png",
-    "assets/Action/tg16/parasol_stars_advanced.png"
    ]
   },
   {
@@ -435,54 +387,6 @@
    ]
   },
   {
-   "game": "Ordyne",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "ordyne",
-   "asset_base": "assets/Action/tg16/ordyne",
-   "assets": [
-    "assets/Action/tg16/ordyne_beginner.png",
-    "assets/Action/tg16/ordyne_intermediate.png",
-    "assets/Action/tg16/ordyne_advanced.png"
-   ]
-  },
-  {
-   "game": "Psychic Storm",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "psychic_storm",
-   "asset_base": "assets/Action/tg16/psychic_storm",
-   "assets": [
-    "assets/Action/tg16/psychic_storm_beginner.png",
-    "assets/Action/tg16/psychic_storm_intermediate.png",
-    "assets/Action/tg16/psychic_storm_advanced.png"
-   ]
-  },
-  {
-   "game": "Sinistron",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "sinistron",
-   "asset_base": "assets/Action/tg16/sinistron",
-   "assets": [
-    "assets/Action/tg16/sinistron_beginner.png",
-    "assets/Action/tg16/sinistron_intermediate.png",
-    "assets/Action/tg16/sinistron_advanced.png"
-   ]
-  },
-  {
-   "game": "Raiden",
-   "genre": "Action",
-   "system": "tg16",
-   "slug": "raiden",
-   "asset_base": "assets/Action/tg16/raiden",
-   "assets": [
-    "assets/Action/tg16/raiden_beginner.png",
-    "assets/Action/tg16/raiden_intermediate.png",
-    "assets/Action/tg16/raiden_advanced.png"
-   ]
-  },
-  {
    "game": "Bloody Wolf",
    "genre": "Action",
    "system": "tg16",
@@ -492,6 +396,18 @@
     "assets/Action/tg16/bloody_wolf_beginner.png",
     "assets/Action/tg16/bloody_wolf_intermediate.png",
     "assets/Action/tg16/bloody_wolf_advanced.png"
+   ]
+  },
+  {
+   "game": "Aero Blasters",
+   "genre": "Action",
+   "system": "tg16",
+   "slug": "aero_blasters",
+   "asset_base": "assets/Action/tg16/aero_blasters",
+   "assets": [
+    "assets/Action/tg16/aero_blasters_beginner.png",
+    "assets/Action/tg16/aero_blasters_intermediate.png",
+    "assets/Action/tg16/aero_blasters_advanced.png"
    ]
   },
   {
@@ -1983,18 +1899,6 @@
    ]
   },
   {
-   "game": "Dungeon Explorer II",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "dungeon_explorer_ii",
-   "asset_base": "assets/Adventure/tg16/dungeon_explorer_ii",
-   "assets": [
-    "assets/Adventure/tg16/dungeon_explorer_ii_beginner.png",
-    "assets/Adventure/tg16/dungeon_explorer_ii_intermediate.png",
-    "assets/Adventure/tg16/dungeon_explorer_ii_advanced.png"
-   ]
-  },
-  {
    "game": "Cadash",
    "genre": "Adventure",
    "system": "tg16",
@@ -2004,30 +1908,6 @@
     "assets/Adventure/tg16/cadash_beginner.png",
     "assets/Adventure/tg16/cadash_intermediate.png",
     "assets/Adventure/tg16/cadash_advanced.png"
-   ]
-  },
-  {
-   "game": "Ys Book I & II",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "ys_book_i__ii",
-   "asset_base": "assets/Adventure/tg16/ys_book_i__ii",
-   "assets": [
-    "assets/Adventure/tg16/ys_book_i__ii_beginner.png",
-    "assets/Adventure/tg16/ys_book_i__ii_intermediate.png",
-    "assets/Adventure/tg16/ys_book_i__ii_advanced.png"
-   ]
-  },
-  {
-   "game": "Ys III: Wanderers from Ys",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "ys_iii_wanderers_from_ys",
-   "asset_base": "assets/Adventure/tg16/ys_iii_wanderers_from_ys",
-   "assets": [
-    "assets/Adventure/tg16/ys_iii_wanderers_from_ys_beginner.png",
-    "assets/Adventure/tg16/ys_iii_wanderers_from_ys_intermediate.png",
-    "assets/Adventure/tg16/ys_iii_wanderers_from_ys_advanced.png"
    ]
   },
   {
@@ -2052,18 +1932,6 @@
     "assets/Adventure/tg16/military_madness_beginner.png",
     "assets/Adventure/tg16/military_madness_intermediate.png",
     "assets/Adventure/tg16/military_madness_advanced.png"
-   ]
-  },
-  {
-   "game": "Beyond Shadowgate",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "beyond_shadowgate",
-   "asset_base": "assets/Adventure/tg16/beyond_shadowgate",
-   "assets": [
-    "assets/Adventure/tg16/beyond_shadowgate_beginner.png",
-    "assets/Adventure/tg16/beyond_shadowgate_intermediate.png",
-    "assets/Adventure/tg16/beyond_shadowgate_advanced.png"
    ]
   },
   {
@@ -2103,18 +1971,6 @@
    ]
   },
   {
-   "game": "Chiki Chiki Boys",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "chiki_chiki_boys",
-   "asset_base": "assets/Adventure/tg16/chiki_chiki_boys",
-   "assets": [
-    "assets/Adventure/tg16/chiki_chiki_boys_beginner.png",
-    "assets/Adventure/tg16/chiki_chiki_boys_intermediate.png",
-    "assets/Adventure/tg16/chiki_chiki_boys_advanced.png"
-   ]
-  },
-  {
    "game": "Tiger Road",
    "genre": "Adventure",
    "system": "tg16",
@@ -2136,30 +1992,6 @@
     "assets/Adventure/tg16/new_adventure_island_beginner.png",
     "assets/Adventure/tg16/new_adventure_island_intermediate.png",
     "assets/Adventure/tg16/new_adventure_island_advanced.png"
-   ]
-  },
-  {
-   "game": "Monster Lair",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "monster_lair",
-   "asset_base": "assets/Adventure/tg16/monster_lair",
-   "assets": [
-    "assets/Adventure/tg16/monster_lair_beginner.png",
-    "assets/Adventure/tg16/monster_lair_intermediate.png",
-    "assets/Adventure/tg16/monster_lair_advanced.png"
-   ]
-  },
-  {
-   "game": "Somer Assault",
-   "genre": "Adventure",
-   "system": "tg16",
-   "slug": "somer_assault",
-   "asset_base": "assets/Adventure/tg16/somer_assault",
-   "assets": [
-    "assets/Adventure/tg16/somer_assault_beginner.png",
-    "assets/Adventure/tg16/somer_assault_intermediate.png",
-    "assets/Adventure/tg16/somer_assault_advanced.png"
    ]
   },
   {
@@ -3615,30 +3447,6 @@
    ]
   },
   {
-   "game": "Ys Book I & II",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "ys_book_i__ii",
-   "asset_base": "assets/RPG/tg16/ys_book_i__ii",
-   "assets": [
-    "assets/RPG/tg16/ys_book_i__ii_beginner.png",
-    "assets/RPG/tg16/ys_book_i__ii_intermediate.png",
-    "assets/RPG/tg16/ys_book_i__ii_advanced.png"
-   ]
-  },
-  {
-   "game": "Ys III: Wanderers from Ys",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "ys_iii_wanderers_from_ys",
-   "asset_base": "assets/RPG/tg16/ys_iii_wanderers_from_ys",
-   "assets": [
-    "assets/RPG/tg16/ys_iii_wanderers_from_ys_beginner.png",
-    "assets/RPG/tg16/ys_iii_wanderers_from_ys_intermediate.png",
-    "assets/RPG/tg16/ys_iii_wanderers_from_ys_advanced.png"
-   ]
-  },
-  {
    "game": "Neutopia",
    "genre": "RPG",
    "system": "tg16",
@@ -3675,18 +3483,6 @@
    ]
   },
   {
-   "game": "Dungeon Explorer II",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "dungeon_explorer_ii",
-   "asset_base": "assets/RPG/tg16/dungeon_explorer_ii",
-   "assets": [
-    "assets/RPG/tg16/dungeon_explorer_ii_beginner.png",
-    "assets/RPG/tg16/dungeon_explorer_ii_intermediate.png",
-    "assets/RPG/tg16/dungeon_explorer_ii_advanced.png"
-   ]
-  },
-  {
    "game": "Cadash",
    "genre": "RPG",
    "system": "tg16",
@@ -3708,18 +3504,6 @@
     "assets/RPG/tg16/double_dungeons_beginner.png",
     "assets/RPG/tg16/double_dungeons_intermediate.png",
     "assets/RPG/tg16/double_dungeons_advanced.png"
-   ]
-  },
-  {
-   "game": "Cosmic Fantasy 2",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "cosmic_fantasy_2",
-   "asset_base": "assets/RPG/tg16/cosmic_fantasy_2",
-   "assets": [
-    "assets/RPG/tg16/cosmic_fantasy_2_beginner.png",
-    "assets/RPG/tg16/cosmic_fantasy_2_intermediate.png",
-    "assets/RPG/tg16/cosmic_fantasy_2_advanced.png"
    ]
   },
   {
@@ -3795,42 +3579,6 @@
    ]
   },
   {
-   "game": "Dragon Slayer: The Legend of Heroes",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "dragon_slayer_the_legend_of_heroes",
-   "asset_base": "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes",
-   "assets": [
-    "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes_beginner.png",
-    "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes_intermediate.png",
-    "assets/RPG/tg16/dragon_slayer_the_legend_of_heroes_advanced.png"
-   ]
-  },
-  {
-   "game": "Might and Magic III: Isles of Terra",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "might_and_magic_iii_isles_of_terra",
-   "asset_base": "assets/RPG/tg16/might_and_magic_iii_isles_of_terra",
-   "assets": [
-    "assets/RPG/tg16/might_and_magic_iii_isles_of_terra_beginner.png",
-    "assets/RPG/tg16/might_and_magic_iii_isles_of_terra_intermediate.png",
-    "assets/RPG/tg16/might_and_magic_iii_isles_of_terra_advanced.png"
-   ]
-  },
-  {
-   "game": "Vasteel",
-   "genre": "RPG",
-   "system": "tg16",
-   "slug": "vasteel",
-   "asset_base": "assets/RPG/tg16/vasteel",
-   "assets": [
-    "assets/RPG/tg16/vasteel_beginner.png",
-    "assets/RPG/tg16/vasteel_intermediate.png",
-    "assets/RPG/tg16/vasteel_advanced.png"
-   ]
-  },
-  {
    "game": "World Court Tennis",
    "genre": "RPG",
    "system": "tg16",
@@ -3843,15 +3591,15 @@
    ]
   },
   {
-   "game": "Exile",
+   "game": "Final Lap Twin",
    "genre": "RPG",
    "system": "tg16",
-   "slug": "exile",
-   "asset_base": "assets/RPG/tg16/exile",
+   "slug": "final_lap_twin",
+   "asset_base": "assets/RPG/tg16/final_lap_twin",
    "assets": [
-    "assets/RPG/tg16/exile_beginner.png",
-    "assets/RPG/tg16/exile_intermediate.png",
-    "assets/RPG/tg16/exile_advanced.png"
+    "assets/RPG/tg16/final_lap_twin_beginner.png",
+    "assets/RPG/tg16/final_lap_twin_intermediate.png",
+    "assets/RPG/tg16/final_lap_twin_advanced.png"
    ]
   },
   {
@@ -5319,6 +5067,18 @@
    ]
   },
   {
+   "game": "Bomberman",
+   "genre": "Puzzle",
+   "system": "tg16",
+   "slug": "bomberman",
+   "asset_base": "assets/Puzzle/tg16/bomberman",
+   "assets": [
+    "assets/Puzzle/tg16/bomberman_beginner.png",
+    "assets/Puzzle/tg16/bomberman_intermediate.png",
+    "assets/Puzzle/tg16/bomberman_advanced.png"
+   ]
+  },
+  {
    "game": "Bomberman '93",
    "genre": "Puzzle",
    "system": "tg16",
@@ -5355,18 +5115,6 @@
    ]
   },
   {
-   "game": "Cratermaze",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "cratermaze",
-   "asset_base": "assets/Puzzle/tg16/cratermaze",
-   "assets": [
-    "assets/Puzzle/tg16/cratermaze_beginner.png",
-    "assets/Puzzle/tg16/cratermaze_intermediate.png",
-    "assets/Puzzle/tg16/cratermaze_advanced.png"
-   ]
-  },
-  {
    "game": "Drop Off",
    "genre": "Puzzle",
    "system": "tg16",
@@ -5391,18 +5139,6 @@
    ]
   },
   {
-   "game": "Be Ball",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "be_ball",
-   "asset_base": "assets/Puzzle/tg16/be_ball",
-   "assets": [
-    "assets/Puzzle/tg16/be_ball_beginner.png",
-    "assets/Puzzle/tg16/be_ball_intermediate.png",
-    "assets/Puzzle/tg16/be_ball_advanced.png"
-   ]
-  },
-  {
    "game": "Boxy Boy",
    "genre": "Puzzle",
    "system": "tg16",
@@ -5412,18 +5148,6 @@
     "assets/Puzzle/tg16/boxy_boy_beginner.png",
     "assets/Puzzle/tg16/boxy_boy_intermediate.png",
     "assets/Puzzle/tg16/boxy_boy_advanced.png"
-   ]
-  },
-  {
-   "game": "Pac-Land",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "pacland",
-   "asset_base": "assets/Puzzle/tg16/pacland",
-   "assets": [
-    "assets/Puzzle/tg16/pacland_beginner.png",
-    "assets/Puzzle/tg16/pacland_intermediate.png",
-    "assets/Puzzle/tg16/pacland_advanced.png"
    ]
   },
   {
@@ -5451,18 +5175,6 @@
    ]
   },
   {
-   "game": "Break In",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "break_in",
-   "asset_base": "assets/Puzzle/tg16/break_in",
-   "assets": [
-    "assets/Puzzle/tg16/break_in_beginner.png",
-    "assets/Puzzle/tg16/break_in_intermediate.png",
-    "assets/Puzzle/tg16/break_in_advanced.png"
-   ]
-  },
-  {
    "game": "Hatris",
    "genre": "Puzzle",
    "system": "tg16",
@@ -5484,54 +5196,6 @@
     "assets/Puzzle/tg16/columns_beginner.png",
     "assets/Puzzle/tg16/columns_intermediate.png",
     "assets/Puzzle/tg16/columns_advanced.png"
-   ]
-  },
-  {
-   "game": "Puzznic",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "puzznic",
-   "asset_base": "assets/Puzzle/tg16/puzznic",
-   "assets": [
-    "assets/Puzzle/tg16/puzznic_beginner.png",
-    "assets/Puzzle/tg16/puzznic_intermediate.png",
-    "assets/Puzzle/tg16/puzznic_advanced.png"
-   ]
-  },
-  {
-   "game": "Zipang",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "zipang",
-   "asset_base": "assets/Puzzle/tg16/zipang",
-   "assets": [
-    "assets/Puzzle/tg16/zipang_beginner.png",
-    "assets/Puzzle/tg16/zipang_intermediate.png",
-    "assets/Puzzle/tg16/zipang_advanced.png"
-   ]
-  },
-  {
-   "game": "Yo' Bro",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "yo_bro",
-   "asset_base": "assets/Puzzle/tg16/yo_bro",
-   "assets": [
-    "assets/Puzzle/tg16/yo_bro_beginner.png",
-    "assets/Puzzle/tg16/yo_bro_intermediate.png",
-    "assets/Puzzle/tg16/yo_bro_advanced.png"
-   ]
-  },
-  {
-   "game": "Puyo Puyo CD",
-   "genre": "Puzzle",
-   "system": "tg16",
-   "slug": "puyo_puyo_cd",
-   "asset_base": "assets/Puzzle/tg16/puyo_puyo_cd",
-   "assets": [
-    "assets/Puzzle/tg16/puyo_puyo_cd_beginner.png",
-    "assets/Puzzle/tg16/puyo_puyo_cd_intermediate.png",
-    "assets/Puzzle/tg16/puyo_puyo_cd_advanced.png"
    ]
   },
   {
@@ -6975,114 +6639,6 @@
    ]
   },
   {
-   "game": "Beyond Shadowgate",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "beyond_shadowgate",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/beyond_shadowgate",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/beyond_shadowgate_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/beyond_shadowgate_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/beyond_shadowgate_advanced.png"
-   ]
-  },
-  {
-   "game": "It Came from the Desert",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "it_came_from_the_desert",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/it_came_from_the_desert_advanced.png"
-   ]
-  },
-  {
-   "game": "J.B. Harold Murder Club",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "jb_harold_murder_club",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/jb_harold_murder_club",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/jb_harold_murder_club_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/jb_harold_murder_club_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/jb_harold_murder_club_advanced.png"
-   ]
-  },
-  {
-   "game": "Sherlock Holmes: Consulting Detective",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "sherlock_holmes_consulting_detective",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_advanced.png"
-   ]
-  },
-  {
-   "game": "Sherlock Holmes: Consulting Detective Vol. II",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "sherlock_holmes_consulting_detective_vol_ii",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/sherlock_holmes_consulting_detective_vol_ii_advanced.png"
-   ]
-  },
-  {
-   "game": "Loom",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "loom",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/loom",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/loom_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/loom_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/loom_advanced.png"
-   ]
-  },
-  {
-   "game": "Xak III: The Eternal Recurrence",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "xak_iii_the_eternal_recurrence",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/xak_iii_the_eternal_recurrence_advanced.png"
-   ]
-  },
-  {
-   "game": "Shape Shifter",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "shape_shifter",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/shape_shifter",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/shape_shifter_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/shape_shifter_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/shape_shifter_advanced.png"
-   ]
-  },
-  {
-   "game": "Gate of Thunder",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "gate_of_thunder",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/gate_of_thunder",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/gate_of_thunder_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/gate_of_thunder_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/gate_of_thunder_advanced.png"
-   ]
-  },
-  {
    "game": "Marchen Maze",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
@@ -7092,18 +6648,6 @@
     "assets/Visual Novels/Point & Click/tg16/marchen_maze_beginner.png",
     "assets/Visual Novels/Point & Click/tg16/marchen_maze_intermediate.png",
     "assets/Visual Novels/Point & Click/tg16/marchen_maze_advanced.png"
-   ]
-  },
-  {
-   "game": "Lords of Thunder",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "lords_of_thunder",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/lords_of_thunder",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/lords_of_thunder_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/lords_of_thunder_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/lords_of_thunder_advanced.png"
    ]
   },
   {
@@ -7167,18 +6711,6 @@
    ]
   },
   {
-   "game": "Valis II",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "valis_ii",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/valis_ii",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/valis_ii_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/valis_ii_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/valis_ii_advanced.png"
-   ]
-  },
-  {
    "game": "J.J. & Jeff",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
@@ -7191,18 +6723,6 @@
    ]
   },
   {
-   "game": "Prince of Persia",
-   "genre": "Visual Novels/Point & Click",
-   "system": "tg16",
-   "slug": "prince_of_persia",
-   "asset_base": "assets/Visual Novels/Point & Click/tg16/prince_of_persia",
-   "assets": [
-    "assets/Visual Novels/Point & Click/tg16/prince_of_persia_beginner.png",
-    "assets/Visual Novels/Point & Click/tg16/prince_of_persia_intermediate.png",
-    "assets/Visual Novels/Point & Click/tg16/prince_of_persia_advanced.png"
-   ]
-  },
-  {
    "game": "Impossamole",
    "genre": "Visual Novels/Point & Click",
    "system": "tg16",
@@ -7212,6 +6732,66 @@
     "assets/Visual Novels/Point & Click/tg16/impossamole_beginner.png",
     "assets/Visual Novels/Point & Click/tg16/impossamole_intermediate.png",
     "assets/Visual Novels/Point & Click/tg16/impossamole_advanced.png"
+   ]
+  },
+  {
+   "game": "Ghost Manor",
+   "genre": "Visual Novels/Point & Click",
+   "system": "tg16",
+   "slug": "ghost_manor",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/ghost_manor",
+   "assets": [
+    "assets/Visual Novels/Point & Click/tg16/ghost_manor_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/ghost_manor_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/ghost_manor_advanced.png"
+   ]
+  },
+  {
+   "game": "Samurai Ghost",
+   "genre": "Visual Novels/Point & Click",
+   "system": "tg16",
+   "slug": "samurai_ghost",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/samurai_ghost",
+   "assets": [
+    "assets/Visual Novels/Point & Click/tg16/samurai_ghost_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/samurai_ghost_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/samurai_ghost_advanced.png"
+   ]
+  },
+  {
+   "game": "Jackie Chan's Action Kung Fu",
+   "genre": "Visual Novels/Point & Click",
+   "system": "tg16",
+   "slug": "jackie_chans_action_kung_fu",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/jackie_chans_action_kung_fu",
+   "assets": [
+    "assets/Visual Novels/Point & Click/tg16/jackie_chans_action_kung_fu_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/jackie_chans_action_kung_fu_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/jackie_chans_action_kung_fu_advanced.png"
+   ]
+  },
+  {
+   "game": "Darkwing Duck",
+   "genre": "Visual Novels/Point & Click",
+   "system": "tg16",
+   "slug": "darkwing_duck",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/darkwing_duck",
+   "assets": [
+    "assets/Visual Novels/Point & Click/tg16/darkwing_duck_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/darkwing_duck_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/darkwing_duck_advanced.png"
+   ]
+  },
+  {
+   "game": "Turrican",
+   "genre": "Visual Novels/Point & Click",
+   "system": "tg16",
+   "slug": "turrican",
+   "asset_base": "assets/Visual Novels/Point & Click/tg16/turrican",
+   "assets": [
+    "assets/Visual Novels/Point & Click/tg16/turrican_beginner.png",
+    "assets/Visual Novels/Point & Click/tg16/turrican_intermediate.png",
+    "assets/Visual Novels/Point & Click/tg16/turrican_advanced.png"
    ]
   },
   {

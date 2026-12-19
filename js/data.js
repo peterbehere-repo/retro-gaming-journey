@@ -31,9 +31,8 @@ const GAME_LIBRARY = {
     ],
     "tg16": [
       "Bonk's Adventure", "Air Zonk", "Blazing Lazers", "Soldier Blade", "Splatterhouse",
-      "Ninja Spirit", "R-Type", "Alien Crush", "Super Star Soldier", "Galaga '90",
-      "Cyber Core", "Side Arms", "Dragon Spirit", "Parasol Stars", "Legendary Axe",
-      "Ordyne", "Psychic Storm", "Sinistron", "Raiden", "Bloody Wolf"
+      "Ninja Spirit", "R-Type", "Super Star Soldier", "Galaga '90", "Dragon Spirit",
+      "Legendary Axe", "Bloody Wolf", "Aero Blasters"
     ],
     "genesis": [
       "Gunstar Heroes", "Sonic the Hedgehog 2", "Streets of Rage 2", "Shinobi III", "Contra: Hard Corps",
@@ -76,10 +75,9 @@ const GAME_LIBRARY = {
       "Monster Party", "Maniac Mansion", "Tombs & Treasure", "Xexyz", "Goonies"
     ],
     "tg16": [
-      "Neutopia", "Neutopia II", "The Legendary Axe II", "Dungeon Explorer", "Dungeon Explorer II",
-      "Cadash", "Ys Book I & II", "Ys III: Wanderers from Ys", "Dragon's Curse", "Military Madness",
-      "Beyond Shadowgate", "Cratermaze", "TaleSpin", "Falcon", "Chiki Chiki Boys",
-      "Tiger Road", "New Adventure Island", "Monster Lair", "Somer Assault", "Bravoman"
+      "Neutopia", "Neutopia II", "The Legendary Axe II", "Dungeon Explorer", "Cadash",
+      "Dragon's Curse", "Military Madness", "Cratermaze", "TaleSpin", "Falcon",
+      "Tiger Road", "New Adventure Island", "Bravoman"
     ],
     "genesis": [
       "Pirates! Gold", "Beyond Oasis", "Monster World IV", "Wonder Boy in Monster World", "Landstalker",
@@ -122,10 +120,9 @@ const GAME_LIBRARY = {
       "Faxanadu", "Willow", "Legacy of the Wizard", "Might and Magic Book One", "Tombs & Treasure"
     ],
     "tg16": [
-      "Ys Book I & II", "Ys III: Wanderers from Ys", "Neutopia", "Neutopia II", "Dungeon Explorer",
-      "Dungeon Explorer II", "Cadash", "Double Dungeons", "Cosmic Fantasy 2", "Dragon's Curse",
-      "Bravoman", "Legend of Hero Tonma", "Magical Chase", "Military Madness", "Order of the Griffon",
-      "Dragon Slayer: The Legend of Heroes", "Might and Magic III: Isles of Terra", "Vasteel", "World Court Tennis", "Exile"
+      "Neutopia", "Neutopia II", "Dungeon Explorer", "Cadash", "Double Dungeons",
+      "Dragon's Curse", "Bravoman", "Legend of Hero Tonma", "Magical Chase",
+      "Military Madness", "Order of the Griffon", "World Court Tennis", "Final Lap Twin"
     ],
     "genesis": [
       "Phantasy Star II", "Phantasy Star IV", "Phantasy Star III", "Shining Force", "Shining Force II",
@@ -168,10 +165,9 @@ const GAME_LIBRARY = {
       "Q*bert", "Yoshi", "Mendel Palace", "Boulder Dash", "Columns"
     ],
     "tg16": [
-      "Alien Crush", "Devil's Crush", "Bomberman '93", "Bomberman '94", "Chew Man Fu",
-      "Cratermaze", "Drop Off", "Klax", "Be Ball", "Boxy Boy",
-      "Pac-Land", "Time Cruise", "Tricky Kick", "Break In", "Hatris",
-      "Columns", "Puzznic", "Zipang", "Yo' Bro", "Puyo Puyo CD"
+      "Alien Crush", "Devil's Crush", "Bomberman", "Bomberman '93", "Bomberman '94",
+      "Chew Man Fu", "Drop Off", "Klax", "Boxy Boy", "Time Cruise", "Tricky Kick",
+      "Hatris", "Columns"
     ],
     "genesis": [
       "Columns III", "Dr. Robotnik's Mean Bean Machine", "Puyo Puyo 2", "The Lost Vikings", "Lemmings",
@@ -214,10 +210,10 @@ const GAME_LIBRARY = {
       "Gargoyle's Quest II", "Hudson Hawk", "North and South", "Where in Time is Carmen Sandiego?", "Home Alone"
     ],
     "tg16": [
-      "Beyond Shadowgate", "It Came from the Desert", "J.B. Harold Murder Club", "Sherlock Holmes: Consulting Detective", "Sherlock Holmes: Consulting Detective Vol. II",
-      "Loom", "Xak III: The Eternal Recurrence", "Shape Shifter", "Gate of Thunder", "Marchen Maze",
-      "Lords of Thunder", "Bonk's Revenge", "Bonk 3: Bonk's Big Adventure", "Dead Moon", "Silent Debuggers",
-      "Keith Courage in Alpha Zones", "Valis II", "J.J. & Jeff", "Prince of Persia", "Impossamole"
+      "Marchen Maze", "Bonk's Revenge", "Bonk 3: Bonk's Big Adventure", "Dead Moon",
+      "Silent Debuggers", "Keith Courage in Alpha Zones", "J.J. & Jeff", "Impossamole",
+      "Ghost Manor", "Samurai Ghost", "Jackie Chan's Action Kung Fu", "Darkwing Duck",
+      "Turrican"
     ],
     "genesis": [
       "The Terminator", "Scooby-Doo Mystery", "Shadowrun", "King's Bounty: The Conqueror's Quest", "Gauntlet IV",

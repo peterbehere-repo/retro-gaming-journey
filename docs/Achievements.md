@@ -1,6 +1,6 @@
 # Three achievements per game
 
-Every title in the library — all 493 across the five consoles the Journey tab draws — carries
+Every title in the library — all 458 slots across the five consoles the Journey tab draws — carries
 exactly three RetroAchievements picks, and those same three are the stars on the matching
 Journey map path point. The Achievements tab lists them the way the Library lists the shelf:
 eras, consoles, worlds, each folded until opened. There is one source of

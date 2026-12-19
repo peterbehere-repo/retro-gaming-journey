@@ -130,7 +130,7 @@ const DIORAMA = (() => {
   const totalBuilt = () => consoles.reduce((n, c) => n + c.built, 0);
   const totalTitles = () => consoles.reduce((n, c) => n + c.titles, 0);
 
-  // One console at a time, like the Library: 459 cases at once is a scroll, not a wall.
+  // One console at a time, like the Library: 458 cases at once is a scroll, not a wall.
   function renderShelf() {
     if (!shelf) return;
     readShelf();

@@ -57,7 +57,7 @@ pulling the card, and that is not a limitation of this dashboard.
 
 ## Iteration plan
 
-The full 693-title directory ships from day one; the **dashboard reveals one console per
+The full 658-title directory ships from day one; the **dashboard reveals one console per
 iteration** (the Journey, Library and Achievements tabs follow `TRACKED_PLATFORMS` instead). Visibility and all stats (completion %, bars, achievements, asset counts) are
 gated by a single switch in [`js/data.js`](js/data.js):
 
@@ -68,32 +68,34 @@ const ACTIVE_PLATFORMS = ["nes"];   // iteration 1 — add "tg16", "genesis", "s
 | Iteration | Console | Active library |
 |---|---|---|
 | 1 (live) | NES | 5 × 20 = 100 titles |
-| 2+ | TG16, Genesis, SMS, SNES | +100 each, up to the 493 tracked titles (GBA/NDS stay dormant) |
+| 2+ | TG16, Genesis, SMS, SNES | +100 each, up to the 458 tracked titles (GBA/NDS stay dormant) |
 
 ## The library grid
 
 `js/data.js` ships the **System Directory Data Grid**: 5 genres × 7 platforms
 (NES, TurboGrafx-16, SEGA Genesis, Sega Master System, SNES, GBA, NDS), 20 curated
-titles each except the SNES Visual Novels / Point & Click bucket (13) = **693 games**.
+titles each except the TurboGrafx-16 column (13) and the SNES Visual Novels /
+Point & Click bucket (13) = **658 games**.
 
 | Genre | NES | TG16 | Genesis | SMS | SNES | GBA | NDS |
 |---|---|---|---|---|---|---|---|
-| Action | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
-| Adventure | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
-| RPG | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
-| Puzzle | 20 | 20 | 20 | 20 | 20 | 20 | 20 |
-| Visual Novels / Point & Click | 20 | 20 | 20 | 20 | 13 | 20 | 20 |
+| Action | 20 | 13 | 20 | 20 | 20 | 20 | 20 |
+| Adventure | 20 | 13 | 20 | 20 | 20 | 20 | 20 |
+| RPG | 20 | 13 | 20 | 20 | 20 | 20 | 20 |
+| Puzzle | 20 | 13 | 20 | 20 | 20 | 20 | 20 |
+| Visual Novels / Point & Click | 20 | 13 | 20 | 20 | 13 | 20 | 20 |
 
 NES, SNES, Genesis, SMS and TG16 are the tracked platforms (the Journey maps, Library and
 Achievements tabs); GBA and NDS are dormant rows kept from the original grid. Titles are
 edited over time by game swaps — the procedure and ledger live in `/space/memory`
-(`game-swap-procedure`, `game-swaps-applied`). TurboGrafx-CD discs sit inside the 87-title
-TG16 list as exceptions, not as a separate platform.
+(`game-swap-procedure`, `game-swaps-applied`). The TG16 list was trimmed to 13 per genre and
+all 23 TurboGrafx-CD entries removed (2026-12-18) so the platform downloads as HuCards only —
+no CD images, no separate platform.
 
 The dashboard uses the grid as the progression canvas: cycle any card between
 *not started → playing → completed* and watch genre/platform completion fill in. The
 **Library tab** follows the Journey tab rather than the iteration switch — the same eras,
-consoles and worlds the picker offers (five consoles, 25 worlds, 493 titles, the SNES
+consoles and worlds the picker offers (five consoles, 25 worlds, 458 titles, the SNES
 Adventure Games world's thirteen included), in the picker's own order — because a world you
 can walk is a world whose titles you should be able to see. Everything folds: tap a console to
 open it, then a world inside it (one open per console, the way consoles themselves work).
@@ -111,16 +113,16 @@ Each world folds to its own twenty titles and their three picks, and every title
 three dots of its stars on the card's title line. It has the same fold rules as the Library but
 its own memory (`rgj.achConsole`, `rgj.achWorlds`): reading Genesis in the Library must not
 rearrange this tab. A folded world's cards are built when it opens, not on every render — with
-493 titles on the shelf that is the difference between a redraw and a stutter. "Load from
+458 titles on the shelf that is the difference between a redraw and a stutter. "Load from
 RetroAchievements" walks every world of every console (not NES plus a hand-kept list), and the
 status line counts the whole shelf: how many titles carry three picks, how many RA could not
-match, and how many of the 1,479 stars are lit.
+match, and how many of the 1,374 stars are lit.
 
 The **Diorama Wing** is folded below that shelf and mounts the first time it is opened. It is one
 case per game, console by console, with a room per world — the head of the wing counts how many of
-the 493 title slots are built (a game in two worlds hangs a case in both) and a rail of console
-chips swaps the floor. All 493 are built: NES, Master System and Genesis at 100 of 100, TG16 at
-100, SNES at 93 of 93. A room with no art still keeps its heading and says how many titles are
+the 458 title slots are built (a game in two worlds hangs a case in both) and a rail of console
+chips swaps the floor. 437 of 458 are built: NES at 100 of 100, Genesis 99, Master System 99,
+SNES 89 of 93, TG16 50 of 65 (the 2026-12-18 shrink brought in eight titles that have no case yet). A room with no art still keeps its heading and says how many titles are
 waiting, so a new world on the shelf never shows a hole. Clicking a case's ◈ chip on an Achievements card
 opens the wing and that case's stage. Art is filed by console under `img/dioramas/<platform>/`
 as `<slug>-420.webp` and `<slug>-900.webp`, and `img/dioramas/manifest.json` lists what actually
@@ -152,9 +154,9 @@ sometimes paint a second checkerboard *inside* the frame as a backdrop, which th
 tell from artwork by colour, leaving a texture panel behind the scene on about a fifth of the NES
 cases. Asking for a plain solid background removes that at the source.
 
-Where the coverage stands: **all 493 slots built** — NES, Master System, Genesis and
-TurboGrafx-16 at 100 of 100, SNES at 93 of 93 — from 38 sheets. A game that sits in two worlds hangs
-a case in both, so the wing's 493 cases are 493 slots rather than 493 distinct games.
+Where the coverage stands: **437 of 458 slots built** — NES at 100 of 100, Genesis and Master
+System at 99 each, SNES at 89 of 93, TurboGrafx-16 at 50 of 65 — from 38 sheets. A game that sits
+in two worlds hangs a case in both, so the wing's cases are slots rather than distinct games.
 
 Progress itself comes from RetroAchievements: every title carries three picks — easy,
 intermediate, advanced — ordered by RA's own TrueRatio, and those same three are the stars
@@ -230,14 +232,14 @@ CREATE TABLE achievement_queue (
 ```
 index.html                 dashboard app (GitHub Pages root)
 css/styles.css             CRT-flavoured retro theme
-js/data.js                 693-title System Directory Data Grid
+js/data.js                 658-title System Directory Data Grid
 js/retroachievements.js    RA API client (CORS-open, credentials in localStorage)
 js/achievements.js         three picks per game (easy/mid/advanced) + earned-state merge
 js/app.js                  dashboard / library / achievements / sync console
 js/savesync.js             save archive: pull .srm/.state into the `saves` branch
 js/supabase-config.js      backend config (empty = offline demo mode)
 supabase/schema.sql        BaaS tables + row level security
-tools/build_library.py     asset ingestion pipeline (2,079 badge routes + index)
+tools/build_library.py     asset ingestion pipeline (1,974 badge routes + index)
 sync/device/rgj-sync      on-card queue tool (POSIX sh, five firmwares)
 sync/retroarch/...lua      capture layer (RAM watch → spool file)
 docs/architecture.md       spec mapping + design notes
@@ -273,8 +275,8 @@ The archive is plain files on GitHub — browse it at
 ## Asset ingestion pipeline (tools/build_library.py)
 
 The enhancement spec offloads badge art to an external fetch at runtime instead of
-inlining payloads. `tools/build_library.py` structures **2,079 asset locations**
-(693 games × 3 difficulty tiers) into `Retro_Achievements_Asset_Library.zip` and emits
+inlining payloads. `tools/build_library.py` structures **1,974 asset locations**
+(658 games × 3 difficulty tiers) into `Retro_Achievements_Asset_Library.zip` and emits
 `master_library_index.json` for serverless frontend mapping:
 
 | Tier | Validation target | Asset |
@@ -290,7 +292,7 @@ python3 tools/build_library.py --unzip assets/    # also explode the tree locall
 ```
 
 `master_library_index.json` is a build artifact — the dashboard does not load it at
-runtime, so the 2,079-tile payload never touches the page load. Tiles ship as
+runtime, so the 1,974-tile payload never touches the page load. Tiles ship as
 transparent 1×1 placeholders; drop real badge PNGs in via `--art-dir`.
 
 ---

@@ -533,7 +533,7 @@ function achCard(platform, title, r) {
       </div></article>`;
 }
 
-// Cards are built when a world is opened, not up front: 493 titles × three tiers is a lot of
+// Cards are built when a world is opened, not up front: 458 titles × three tiers is a lot of
 // markup to throw away every time a status tap re-renders the page, and a shut world shows none
 // of it anyway.
 function fillAchWorld(grid) {
@@ -1041,8 +1041,8 @@ const JOURNEY_MAPS = [
            "releases in a single unbroken trail.",
   },
 
-  // TurboGrafx-16: two formats in one console. HuCard points carry a real card scan, and
-  // the TurboGrafx-CD releases say so on the point, the same way the Sega CD ones do.
+  // TurboGrafx-16: HuCards only (2026-12-18: the CD releases left the library, so every
+  // point here carries a real card scan; five worlds, thirteen points each).
   {
     id: "tg16-action",
     label: "TurboGrafx-16 · Action",
@@ -1051,9 +1051,9 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-action.html",
     marker: "TurboGrafx-16 Action",
     sea: "#0f6b74",
-    blurb: "The TurboGrafx-16 action route — Bonk to Bloody Wolf across one island of caveman " +
-           "cliffs, neon sky-cities, orbital cannon emplacements and alien hives, twenty points " +
-           "in a single unbroken trail.",
+    blurb: "The TurboGrafx-16 action route — Bloody Wolf to Legendary Axe across one island of " +
+           "caveman cliffs, neon sky-cities, orbital cannon emplacements and alien hives, thirteen " +
+           "points in a single unbroken trail.",
   },
   {
     id: "tg16-adventure",
@@ -1063,8 +1063,8 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-adventure.html",
     marker: "TurboGrafx-16 Adventure",
     sea: "#1b8ea8",
-    blurb: "The TurboGrafx-16 adventure route — Neutopia to Bravoman over an island of shrine " +
-           "gateways, dungeon mouths, a harbour lighthouse and a snowy rope bridge.",
+    blurb: "The TurboGrafx-16 adventure route — Neutopia II to Dragon's Curse over an island of " +
+           "shrine gateways, dungeon mouths, a harbour lighthouse and a snowy rope bridge.",
   },
   {
     id: "tg16-rpg",
@@ -1074,8 +1074,8 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-rpg.html",
     marker: "TurboGrafx-16 RPG",
     sea: "#266f8b",
-    blurb: "The TurboGrafx-16 role-playing route — Ys to World Court Tennis across standing " +
-           "stones, a glowing world tree, dungeons, keeps and a dragon's roost.",
+    blurb: "The TurboGrafx-16 role-playing route — Dungeon Explorer to Final Lap Twin across " +
+           "standing stones, a glowing world tree, dungeons, keeps and a dragon's roost.",
   },
   {
     id: "tg16-puzzle",
@@ -1085,7 +1085,7 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-puzzle.html",
     marker: "TurboGrafx-16 Puzzle",
     sea: "#15707c",
-    blurb: "The TurboGrafx-16 puzzle route — Alien Crush to Tricky Kick past two pinball caverns, " +
+    blurb: "The TurboGrafx-16 puzzle route — Tricky Kick to Time Cruise past two pinball caverns, " +
            "bomb yards, a bean tower and a field of rotating rods.",
   },
   {
@@ -1096,7 +1096,7 @@ const JOURNEY_MAPS = [
     file: "journey-map-tg16-vn.html",
     marker: "TurboGrafx-16 Adventure Games",
     sea: "#161c46",
-    blurb: "The TurboGrafx-16 point-and-click route — Beyond Shadowgate to Nadia down a neon " +
+    blurb: "The TurboGrafx-16 point-and-click route — J.J. & Jeff to Keith Courage down a neon " +
            "night island of detective offices, portcullis gates, a circus and a sunken submarine.",
   },
 
