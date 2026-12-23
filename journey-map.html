@@ -315,11 +315,12 @@ function openCard(g){
     <div class="hint">click anywhere to close</div></div></div>`;
   showPop();
 }
-/* ---- sprites rest until you look at them ----
-   Every earned sprite is a looping walk-cycle GIF, so a fully played map is two
-dozen characters marching on the spot at once - art you cannot read as art.
-   Each sprite keeps its GIF but holds its own first frame while the map is still;
-   the stop you point at (or tap) is the one that walks. */
+/* ---- sprites walk on load, then one stop at a time ----
+   Every earned sprite is a looping walk-cycle GIF. On page load they all walk, so
+   the map is alive when you arrive. The moment you point at a stop (or tap it),
+   the others hold their own first frame and only the stop you are looking at
+   walks: twenty characters marching at once is a crowd, not a world. Closing a
+   card or pressing Escape rests them all. */
 const stillP = new Map();
 function stillOf(src){
   if(stillP.has(src)) return stillP.get(src);
@@ -359,10 +360,11 @@ function wakeSprites(el){
   });
 }
 function restAll(){ document.querySelectorAll(".pnode").forEach(restSprites); }
+function wakeAll(){ document.querySelectorAll(".pnode").forEach(wakeSprites); }
 function wakeOnly(el){ restAll(); wakeSprites(el); }
 function wireNodes(){
   document.querySelectorAll(".pnode").forEach(el=>{
-    el.addEventListener("pointerenter", ()=>wakeSprites(el));
+    el.addEventListener("pointerenter", ()=>wakeOnly(el));
     el.addEventListener("pointerleave", ()=>restSprites(el));
     el.addEventListener("click", e=>{
       e.stopPropagation();
@@ -373,7 +375,7 @@ function wireNodes(){
     el.addEventListener("click", e => { if (moved > 5) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
   });
 }
-function drawNodes(){ ov.innerHTML = nodeMarkup(); wireNodes(); restAll(); }
+function drawNodes(){ ov.innerHTML = nodeMarkup(); wireNodes(); wakeAll(); }
 // Repaint when achievements arrive: the stars on a card, and the sprites on the map.
 window.addEventListener("message", e=>{
   if(!e.data || e.data.type!=="rgj-ach") return;
