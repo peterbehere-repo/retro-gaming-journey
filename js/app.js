@@ -1239,6 +1239,30 @@ function mapVersion(file) {
   const stamped = window.MAP_VERSIONS && window.MAP_VERSIONS[file];
   return stamped || JOURNEY_MAP_VERSION;
 }
+/* The version file is the one thing a browser must never hold on to: it is what says every
+   map has changed. js/map-versions.js is a plain script tag, and GitHub Pages caches JS for
+   ten minutes, so the browser could keep the old hashes — and with them the old map URLs —
+   exactly when a new map has just shipped, and a tab left open for hours never asks again.
+   So the JSON twin is re-read from the network (cache:"no-store" bypasses the HTTP cache)
+   whenever a map is loaded, at most once every 45 s, and the iframe waits for the answer. */
+let mapVersionsFresh = Promise.resolve();
+let mapVersionsAt = 0;
+function refreshMapVersions() {
+  const now = Date.now();
+  if (now - mapVersionsAt < 45000) return mapVersionsFresh;
+  mapVersionsAt = now;
+  try {
+    mapVersionsFresh = fetch("js/map-versions.json", { cache: "no-store" })
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => {
+        if (j && typeof j === "object") {
+          window.MAP_VERSIONS = Object.assign({}, window.MAP_VERSIONS, j);
+        }
+      })
+      .catch(() => {});   // offline, file://, or no JSON twin: keep the stamped copy
+  } catch (e) { /* no fetch here: keep the stamped copy */ }
+  return mapVersionsFresh;
+}
 const JOURNEY_MAP_KEY = "rgj.journeyMap";
 
 function currentJourneyMap() {
@@ -1480,7 +1504,12 @@ function loadJourney(id) {
   setMapLoading(true);
   f.dataset.loaded = map.id;
   f.dataset.retried = "";
-  navigateFrame(f, `${map.file}?v=${mapVersion(map.file)}`);
+  // Wait for the fresh hashes so the frame asks for the map's current URL rather than the
+  // one the browser had cached at the last page load.
+  refreshMapVersions().then(() => {
+    if (f.dataset.loaded !== map.id) return;   // another world was picked while we waited
+    navigateFrame(f, `${map.file}?v=${mapVersion(map.file)}`);
+  });
   f.title = `Journey map — ${map.platform} ${map.genre}`;
   // Never leave the spinner up forever if a load event never lands.
   clearTimeout(loadJourney.timer);

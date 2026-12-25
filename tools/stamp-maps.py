@@ -16,6 +16,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "js" / "map-versions.js"
+OUT_JSON = ROOT / "js" / "map-versions.json"
 
 def digest(path: pathlib.Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()[:10]
@@ -32,7 +33,10 @@ def main() -> None:
     body = "window.MAP_VERSIONS = " + json.dumps(maps, indent=1, sort_keys=True) + ";\n"
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(banner + body, encoding="utf-8")
-    print(f"stamped {len(maps)} map(s) -> {OUT.relative_to(ROOT)}")
+    # The JSON twin is what the app re-reads with cache:"no-store" at boot: GitHub Pages caches
+    # JS for ten minutes, and a stale version file is precisely what defeats the hash scheme.
+    OUT_JSON.write_text(json.dumps(maps, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"stamped {len(maps)} map(s) -> {OUT.relative_to(ROOT)} + {OUT_JSON.relative_to(ROOT)}")
 
 if __name__ == "__main__":
     main()
