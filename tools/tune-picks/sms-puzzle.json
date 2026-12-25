@@ -1,0 +1,136 @@
+{
+ "clips": {
+  "maze-hunter-3-d": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/maze-hunter-3-d/02%20-%20Metal%20Area.mp3",
+   "title": "Metal Area",
+   "album": "Maze Hunter 3-D",
+   "artist": "Sega Master System VGM rip"
+  },
+  "dr-robotniks-mean-bean-machine": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/dr-robotniks-mean-bean-machine/09%20-%20Puzzle.mp3",
+   "title": "Puzzle",
+   "album": "Dr. Robotnik's Mean Bean Machine",
+   "artist": "Sega Master System VGM rip"
+  },
+  "solomon-no-kagi-oujo-rihita-no-namida": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/solomon-no-kagi-fm/01%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Solomon no Kagi: Oujo Rihita no Namida",
+   "artist": "Sega Master System VGM rip"
+  },
+  "fantasy-zone-the-maze": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/fantasy-zone-the-maze/06%20-%20Mockstar.mp3",
+   "title": "Mockstar",
+   "album": "Fantasy Zone: The Maze",
+   "artist": "Sega Master System VGM rip"
+  },
+  "final-bubble-bobble": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/bubble-bobble/02%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Final Bubble Bobble",
+   "artist": "Sega Master System VGM rip"
+  },
+  "woody-pop": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/woody-pop/03%20-%20Main%20Music%201.mp3",
+   "title": "Main Music 1",
+   "album": "Woody Pop",
+   "artist": "Sega Master System VGM rip"
+  },
+  "marble-madness": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/marble-madness/02%20-%20Beginner%20Race.mp3",
+   "title": "Beginner Race",
+   "album": "Marble Madness",
+   "artist": "Sega Master System VGM rip"
+  },
+  "montezumas-revenge": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/montezumas-revenge/01%20-%20Title%20Screen.mp3",
+   "title": "Title Screen",
+   "album": "Montezuma's Revenge",
+   "artist": "Sega Master System VGM rip"
+  },
+  "columns": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/columns/02%20-%20Clotho.mp3",
+   "title": "Clotho",
+   "album": "Columns",
+   "artist": "Sega Master System VGM rip"
+  },
+  "penguin-land": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/penguin-land/04%20-%20In%20Game.mp3",
+   "title": "In Game",
+   "album": "Penguin Land",
+   "artist": "Sega Master System VGM rip"
+  },
+  "teddy-boy": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/teddy-boy/02%20-%20Round.mp3",
+   "title": "Round",
+   "album": "Teddy Boy",
+   "artist": "Sega Master System VGM rip"
+  },
+  "krustys-fun-house": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/krustys-fun-house/03%20-%20Section%201.mp3",
+   "title": "Section 1",
+   "album": "Krusty's Fun House",
+   "artist": "Sega Master System VGM rip"
+  },
+  "lemmings": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/lemmings/03%20-%20Levels%202%20%26%2019.mp3",
+   "title": "Levels 2 & 19",
+   "album": "Lemmings",
+   "artist": "Sega Master System VGM rip"
+  }
+ },
+ "tunes": {
+  "maze hunter 3 d": {
+   "file": "maze-hunter-3-d.mp3",
+   "title": "Metal Area"
+  },
+  "dr robotnik s mean bean machine": {
+   "file": "dr-robotniks-mean-bean-machine.mp3",
+   "title": "Puzzle"
+  },
+  "solomon no kagi oujo rihita no namida": {
+   "file": "solomon-no-kagi-oujo-rihita-no-namida.mp3",
+   "title": "Main Theme"
+  },
+  "fantasy zone maze": {
+   "file": "fantasy-zone-the-maze.mp3",
+   "title": "Mockstar"
+  },
+  "final bubble bobble": {
+   "file": "final-bubble-bobble.mp3",
+   "title": "Main Theme"
+  },
+  "woody pop": {
+   "file": "woody-pop.mp3",
+   "title": "Main Music 1"
+  },
+  "marble madness": {
+   "file": "marble-madness.mp3",
+   "title": "Beginner Race"
+  },
+  "montezuma s revenge": {
+   "file": "montezumas-revenge.mp3",
+   "title": "Title Screen"
+  },
+  "columns": {
+   "file": "columns.mp3",
+   "title": "Clotho"
+  },
+  "penguin land": {
+   "file": "penguin-land.mp3",
+   "title": "In Game"
+  },
+  "teddy boy": {
+   "file": "teddy-boy.mp3",
+   "title": "Round"
+  },
+  "krusty s fun house": {
+   "file": "krustys-fun-house.mp3",
+   "title": "Section 1"
+  },
+  "lemmings": {
+   "file": "lemmings.mp3",
+   "title": "Levels 2 & 19"
+  }
+ }
+}

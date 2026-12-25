@@ -1,0 +1,136 @@
+{
+ "clips": {
+  "phantasy-star": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/phantasy-star/05%20-%20Palma.mp3",
+   "title": "Palma",
+   "album": "Phantasy Star",
+   "artist": "Sega Master System VGM rip"
+  },
+  "gauntlet": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/gauntlet/03%20-%20Hidden%20Room.mp3",
+   "title": "Hidden Room",
+   "album": "Gauntlet",
+   "artist": "Sega Master System VGM rip"
+  },
+  "gain-ground": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/gain-ground/02%20-%20The%20Primitive%20Age.mp3",
+   "title": "The Primitive Age",
+   "album": "Gain Ground",
+   "artist": "Sega Master System VGM rip"
+  },
+  "golden-axe-warrior": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/golden-axe-warrior/06%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Golden Axe Warrior",
+   "artist": "Sega Master System VGM rip"
+  },
+  "spellcaster": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/spellcaster/02%20-%20Adventure%20Screen.mp3",
+   "title": "Adventure Screen",
+   "album": "SpellCaster",
+   "artist": "Sega Master System VGM rip"
+  },
+  "miracle-warriors-seal-of-the-dark-lord": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/miracle-warriors/03%20-%20Overhead.mp3",
+   "title": "Overhead",
+   "album": "Miracle Warriors: Seal of the Dark Lord",
+   "artist": "Sega Master System VGM rip"
+  },
+  "ys-the-vanished-omens": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/ys/01%20-%20Feena.mp3",
+   "title": "Feena",
+   "album": "Ys: The Vanished Omens",
+   "artist": "Sega Master System VGM rip"
+  },
+  "populous": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/populous/02%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Populous",
+   "artist": "Sega Master System VGM rip"
+  },
+  "kenseiden": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/kenseiden/02%20-%20Higo%2C%20Nagato%2C%20Settsu%2C%20Owari%20and%20Echyu.mp3",
+   "title": "Higo, Nagato, Settsu, Owari and Echyu",
+   "album": "Kenseiden",
+   "artist": "Sega Master System VGM rip"
+  },
+  "golvellius-valley-of-doom": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/golvellius/03%20-%20Overworld%201.mp3",
+   "title": "Overworld 1",
+   "album": "Golvellius: Valley of Doom",
+   "artist": "Sega Master System VGM rip"
+  },
+  "dragon-crystal": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/dragon-crystal/02%20-%20Levels%201%20to%2010.mp3",
+   "title": "Levels 1 to 10",
+   "album": "Dragon Crystal",
+   "artist": "Sega Master System VGM rip"
+  },
+  "wonder-boy-in-monster-land": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/wonder-boy-in-monster-land/01%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Wonder Boy in Monster Land",
+   "artist": "Sega Master System VGM rip"
+  },
+  "wonder-boy-in-monster-world": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/wonder-boy-in-monster-world/02%20-%20Home%20Stage.mp3",
+   "title": "Home Stage",
+   "album": "Wonder Boy in Monster World",
+   "artist": "Sega Master System VGM rip"
+  }
+ },
+ "tunes": {
+  "phantasy star": {
+   "file": "phantasy-star.mp3",
+   "title": "Palma"
+  },
+  "gauntlet": {
+   "file": "gauntlet.mp3",
+   "title": "Hidden Room"
+  },
+  "gain ground": {
+   "file": "gain-ground.mp3",
+   "title": "The Primitive Age"
+  },
+  "golden axe warrior": {
+   "file": "golden-axe-warrior.mp3",
+   "title": "Overworld"
+  },
+  "spellcaster": {
+   "file": "spellcaster.mp3",
+   "title": "Adventure Screen"
+  },
+  "miracle warriors seal of dark lord": {
+   "file": "miracle-warriors-seal-of-the-dark-lord.mp3",
+   "title": "Overhead"
+  },
+  "ys vanished omens": {
+   "file": "ys-the-vanished-omens.mp3",
+   "title": "Feena"
+  },
+  "populous": {
+   "file": "populous.mp3",
+   "title": "Main Theme"
+  },
+  "kenseiden": {
+   "file": "kenseiden.mp3",
+   "title": "Higo, Nagato, Settsu, Owari and Echyu"
+  },
+  "golvellius valley of doom": {
+   "file": "golvellius-valley-of-doom.mp3",
+   "title": "Overworld 1"
+  },
+  "dragon crystal": {
+   "file": "dragon-crystal.mp3",
+   "title": "Levels 1 to 10"
+  },
+  "wonder boy in monster land": {
+   "file": "wonder-boy-in-monster-land.mp3",
+   "title": "Main Theme"
+  },
+  "wonder boy in monster world": {
+   "file": "wonder-boy-in-monster-world.mp3",
+   "title": "Home Stage"
+  }
+ }
+}

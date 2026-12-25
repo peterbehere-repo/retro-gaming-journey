@@ -155,7 +155,7 @@ def main():
     else:
         path = ROOT / f"journey-map-{map_id}.html"
     picks = json.loads((ROOT / "tools" / "tune-picks" / f"{map_id}.json").read_text())
-    rip = {"nes": "NSF", "snes": "SPC", "genesis": "VGM"}[map_id.split("-")[0]]
+    rip = {"nes": "NSF", "snes": "SPC", "genesis": "VGM", "sms": "VGM"}[map_id.split("-")[0]]
     inject(path, picks["tunes"], f"assets/audio/{map_id}/", rip)
 
 

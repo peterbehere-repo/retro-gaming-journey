@@ -1,0 +1,186 @@
+{
+ "clips": {
+  "spider-man-vs-the-kingpin": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/spider-man-vs-the-kingpin/01%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Spider-Man vs. The Kingpin",
+   "artist": "Sega Master System VGM rip"
+  },
+  "indiana-jones-and-the-last-crusade": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/indiana-jones-and-the-last-crusade/01%20-%20The%20Raiders%27%20March.mp3",
+   "title": "The Raiders' March",
+   "album": "Indiana Jones and the Last Crusade",
+   "artist": "Sega Master System VGM rip"
+  },
+  "jurassic-park": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/jurassic-park/01%20-%20Intro.mp3",
+   "title": "Intro",
+   "album": "Jurassic Park",
+   "artist": "Sega Master System VGM rip"
+  },
+  "zillion": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/zillion/01%20-%20Pure%20Stone%20%28Title%20Screen%29.mp3",
+   "title": "Pure Stone",
+   "album": "Zillion",
+   "artist": "Sega Master System VGM rip"
+  },
+  "zillion-ii-the-tri-formation": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/zillion-ii/02%20-%20Pure%20Stone.mp3",
+   "title": "Pure Stone",
+   "album": "Zillion II: The Tri Formation",
+   "artist": "Sega Master System VGM rip"
+  },
+  "lord-of-the-sword": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/lord-of-the-sword/05%20-%20Battling.mp3",
+   "title": "Battling",
+   "album": "Lord of the Sword",
+   "artist": "Sega Master System VGM rip"
+  },
+  "golden-axe": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/golden-axe/03%20-%20Wilderness.mp3",
+   "title": "Wilderness",
+   "album": "Golden Axe",
+   "artist": "Sega Master System VGM rip"
+  },
+  "michael-jacksons-moonwalker": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/moonwalker/01%20-%20Smooth%20Criminal.mp3",
+   "title": "Smooth Criminal",
+   "album": "Michael Jackson's Moonwalker",
+   "artist": "Sega Master System VGM rip"
+  },
+  "batman-returns": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/batman-returns/05%20-%20Stage%201.mp3",
+   "title": "Stage 1",
+   "album": "Batman Returns",
+   "artist": "Sega Master System VGM rip"
+  },
+  "ninja-gaiden": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/ninja-gaiden/05%20-%20Escape%20in%20a%20Forest.mp3",
+   "title": "Escape in a Forest",
+   "album": "Ninja Gaiden",
+   "artist": "Sega Master System VGM rip"
+  },
+  "vampire-master-of-darkness": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/master-of-darkness/04%20-%20Thames%20River.mp3",
+   "title": "Thames River",
+   "album": "Vampire: Master of Darkness",
+   "artist": "Sega Master System VGM rip"
+  },
+  "streets-of-rage-2": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/streets-of-rage-ii/03%20-%20Go%20Straight.mp3",
+   "title": "Go Straight",
+   "album": "Streets of Rage 2",
+   "artist": "Sega Master System VGM rip"
+  },
+  "alien-3": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/alien-3/04%20-%20Episode%201.mp3",
+   "title": "Episode 1",
+   "album": "Alien 3",
+   "artist": "Sega Master System VGM rip"
+  },
+  "rastan": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/rastan/02%20-%20Outside.mp3",
+   "title": "Outside",
+   "album": "Rastan",
+   "artist": "Sega Master System VGM rip"
+  },
+  "vigilante": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/vigilante/04%20-%20City%20Streets.mp3",
+   "title": "City Streets",
+   "album": "Vigilante",
+   "artist": "Sega Master System VGM rip"
+  },
+  "flintstones-the": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/flintstones/01%20-%20Theme.mp3",
+   "title": "Theme",
+   "album": "The Flintstones",
+   "artist": "Sega Master System VGM rip"
+  },
+  "addams-family-the": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/addams-family-the/01%20-%20MainTheme.mp3",
+   "title": "MainTheme",
+   "album": "The Addams Family",
+   "artist": "Sega Master System VGM rip"
+  },
+  "star-wars": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/star-wars/01%20-%20Title%20Screen.mp3",
+   "title": "Title Screen",
+   "album": "Star Wars",
+   "artist": "Sega Master System VGM rip"
+  }
+ },
+ "tunes": {
+  "spider man vs kingpin": {
+   "file": "spider-man-vs-the-kingpin.mp3",
+   "title": "Main Theme"
+  },
+  "indiana jones and last crusade": {
+   "file": "indiana-jones-and-the-last-crusade.mp3",
+   "title": "The Raiders' March"
+  },
+  "jurassic park": {
+   "file": "jurassic-park.mp3",
+   "title": "Intro"
+  },
+  "zillion": {
+   "file": "zillion.mp3",
+   "title": "Pure Stone"
+  },
+  "zillion ii tri formation": {
+   "file": "zillion-ii-the-tri-formation.mp3",
+   "title": "Pure Stone"
+  },
+  "lord of sword": {
+   "file": "lord-of-the-sword.mp3",
+   "title": "Battling"
+  },
+  "golden axe": {
+   "file": "golden-axe.mp3",
+   "title": "Wilderness"
+  },
+  "michael jackson s moonwalker": {
+   "file": "michael-jacksons-moonwalker.mp3",
+   "title": "Smooth Criminal"
+  },
+  "batman returns": {
+   "file": "batman-returns.mp3",
+   "title": "Stage 1"
+  },
+  "ninja gaiden": {
+   "file": "ninja-gaiden.mp3",
+   "title": "Escape in a Forest"
+  },
+  "vampire master of darkness": {
+   "file": "vampire-master-of-darkness.mp3",
+   "title": "Thames River"
+  },
+  "streets of rage 2": {
+   "file": "streets-of-rage-2.mp3",
+   "title": "Go Straight"
+  },
+  "alien 3": {
+   "file": "alien-3.mp3",
+   "title": "Episode 1"
+  },
+  "rastan": {
+   "file": "rastan.mp3",
+   "title": "Outside"
+  },
+  "vigilante": {
+   "file": "vigilante.mp3",
+   "title": "City Streets"
+  },
+  "flintstones": {
+   "file": "flintstones-the.mp3",
+   "title": "Theme"
+  },
+  "addams family": {
+   "file": "addams-family-the.mp3",
+   "title": "MainTheme"
+  },
+  "star wars": {
+   "file": "star-wars.mp3",
+   "title": "Title Screen"
+  }
+ }
+}

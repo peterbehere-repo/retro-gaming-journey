@@ -1,0 +1,96 @@
+{
+ "clips": {
+  "dick-tracy": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/dick-tracy/04%20-%20Street%2C%20Harbor.mp3",
+   "title": "Street, Harbor",
+   "album": "Dick Tracy",
+   "artist": "Sega Master System VGM rip"
+  },
+  "back-to-the-future-part-ii": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/back-to-the-future-part-ii/01%20-%20Title%20Screen.mp3",
+   "title": "Title Screen",
+   "album": "Back to the Future Part II",
+   "artist": "Sega Master System VGM rip"
+  },
+  "prince-of-persia": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/prince-of-persia/03%20-%20Hourglass.mp3",
+   "title": "Hourglass",
+   "album": "Prince of Persia",
+   "artist": "Sega Master System VGM rip"
+  },
+  "satellite-7": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/satellite-7/02%20-%20In-Game%20Music.mp3",
+   "title": "In-Game Music",
+   "album": "Satellite 7",
+   "artist": "Sega Master System VGM rip"
+  },
+  "high-school-kimengumi": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/high-school-kimengumi/03%20-%20In%20Game.mp3",
+   "title": "In Game",
+   "album": "High School! Kimengumi",
+   "artist": "Sega Master System VGM rip"
+  },
+  "sukeban-deka-ii-shoujo-tekkamen-densetsu": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/sukeban-deka-ii/04%20-%20In%20Search%20of%20Freedom.mp3",
+   "title": "In Search of Freedom",
+   "album": "Sukeban Deka II: Shoujo Tekkamen Densetsu",
+   "artist": "Sega Master System VGM rip"
+  },
+  "fantastic-dizzy": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/fantastic-dizzy/03%20-%20Yolkfolk%20Treehouse%20Village.mp3",
+   "title": "Yolkfolk Treehouse Village",
+   "album": "Fantastic Dizzy",
+   "artist": "Sega Master System VGM rip"
+  },
+  "where-in-the-world-is-carmen-sandiego": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/where-in-the-world-is-carmen-sandiego/01%20-%20Title%20Screen.mp3",
+   "title": "Title Screen",
+   "album": "Where in the World is Carmen Sandiego?",
+   "artist": "Sega Master System VGM rip"
+  },
+  "aztec-adventure-the-golden-road-to-paradise": {
+   "url": "https://fi.zophar.net/soundfiles/sega-master-system-vgm/aztec-adventure/03%20-%20Forest.mp3",
+   "title": "Forest",
+   "album": "Aztec Adventure: The Golden Road to Paradise",
+   "artist": "Sega Master System VGM rip"
+  }
+ },
+ "tunes": {
+  "dick tracy": {
+   "file": "dick-tracy.mp3",
+   "title": "Street, Harbor"
+  },
+  "back to future part ii": {
+   "file": "back-to-the-future-part-ii.mp3",
+   "title": "Title Screen"
+  },
+  "prince of persia": {
+   "file": "prince-of-persia.mp3",
+   "title": "Hourglass"
+  },
+  "satellite 7": {
+   "file": "satellite-7.mp3",
+   "title": "In-Game Music"
+  },
+  "high school kimengumi": {
+   "file": "high-school-kimengumi.mp3",
+   "title": "In Game"
+  },
+  "sukeban deka ii shoujo tekkamen densetsu": {
+   "file": "sukeban-deka-ii-shoujo-tekkamen-densetsu.mp3",
+   "title": "In Search of Freedom"
+  },
+  "fantastic dizzy": {
+   "file": "fantastic-dizzy.mp3",
+   "title": "Yolkfolk Treehouse Village"
+  },
+  "where in world is carmen sandiego": {
+   "file": "where-in-the-world-is-carmen-sandiego.mp3",
+   "title": "Title Screen"
+  },
+  "aztec adventure golden road to paradise": {
+   "file": "aztec-adventure-the-golden-road-to-paradise.mp3",
+   "title": "Forest"
+  }
+ }
+}
