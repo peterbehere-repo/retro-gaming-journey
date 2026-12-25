@@ -1,0 +1,136 @@
+{
+ "clips": {
+  "dungeon-explorer": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dungeon-explorer/06%20Field%201.mp3",
+   "title": "Field 1",
+   "album": "Dungeon Explorer",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "neutopia-ii": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/neutopia-ii/11%20Sphere%201.mp3",
+   "title": "Sphere 1",
+   "album": "Neutopia II",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "neutopia": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/neutopia/10%20Sphere%201.mp3",
+   "title": "Sphere 1",
+   "album": "Neutopia",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "cadash": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/cadash/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Cadash",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "somer-assault": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/somer-assault/01%20Title.mp3",
+   "title": "Title",
+   "album": "Somer Assault",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "military-madness": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/military-madness/07%20Player%27s%20Turn.mp3",
+   "title": "Player's Turn",
+   "album": "Military Madness",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "legend-of-hero-tonma": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/legend-of-hero-tonma/03%20Stage%201%20%28Chotto%20Omachi%29.mp3",
+   "title": "Stage 1 — Chotto Omachi",
+   "album": "Legend of Hero Tonma",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "double-dungeons": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/double-dungeons/02%20Field.mp3",
+   "title": "Field",
+   "album": "Double Dungeons",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "magical-chase": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/magical-chase/01%20Azure%20Way.mp3",
+   "title": "Azure Way",
+   "album": "Magical Chase",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "dragons-curse": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dragons-curse/11%20Adventure%20Zone.mp3",
+   "title": "Adventure Zone",
+   "album": "Dragon's Curse",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bravoman": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bravoman/03%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Bravoman",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "order-of-the-griffon": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dungeons-dragons-order-of-the-griffon/03%20Karameikos.mp3",
+   "title": "Karameikos",
+   "album": "Order of the Griffon",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "shockman": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/shockman/03%20Stage%201%20%28Schbibinman%29.mp3",
+   "title": "Stage 1 — Schbibinman",
+   "album": "Shockman",
+   "artist": "TurboGrafx-16 HES rip"
+  }
+ },
+ "tunes": {
+  "dungeon explorer": {
+   "file": "dungeon-explorer.mp3",
+   "title": "Field 1"
+  },
+  "neutopia ii": {
+   "file": "neutopia-ii.mp3",
+   "title": "Sphere 1"
+  },
+  "neutopia": {
+   "file": "neutopia.mp3",
+   "title": "Sphere 1"
+  },
+  "cadash": {
+   "file": "cadash.mp3",
+   "title": "BGM #01"
+  },
+  "somer assault": {
+   "file": "somer-assault.mp3",
+   "title": "Title"
+  },
+  "military madness": {
+   "file": "military-madness.mp3",
+   "title": "Player's Turn"
+  },
+  "legend of hero tonma": {
+   "file": "legend-of-hero-tonma.mp3",
+   "title": "Stage 1 — Chotto Omachi"
+  },
+  "double dungeons": {
+   "file": "double-dungeons.mp3",
+   "title": "Field"
+  },
+  "magical chase": {
+   "file": "magical-chase.mp3",
+   "title": "Azure Way"
+  },
+  "dragon s curse": {
+   "file": "dragons-curse.mp3",
+   "title": "Adventure Zone"
+  },
+  "bravoman": {
+   "file": "bravoman.mp3",
+   "title": "Main Theme"
+  },
+  "order of griffon": {
+   "file": "order-of-the-griffon.mp3",
+   "title": "Karameikos"
+  },
+  "shockman": {
+   "file": "shockman.mp3",
+   "title": "Stage 1 — Schbibinman"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "clips": {
+  "dragons-curse": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dragons-curse/11%20Adventure%20Zone.mp3",
+   "title": "Adventure Zone",
+   "album": "Dragon's Curse",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "cratermaze": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/cratermaze/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Cratermaze",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "military-madness": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/military-madness/07%20Player%27s%20Turn.mp3",
+   "title": "Player's Turn",
+   "album": "Military Madness",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "tiger-road": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/tiger-road/02%20Stage%201%20%28Gyojin%29.mp3",
+   "title": "Stage 1 — Gyojin",
+   "album": "Tiger Road",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "new-adventure-island": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/new-adventure-island/05%20Stage%201-1.mp3",
+   "title": "Stage 1-1",
+   "album": "New Adventure Island",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bravoman": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bravoman/03%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Bravoman",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "cadash": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/cadash/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Cadash",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "the-legendary-axe-ii": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/legendary-axe-ii/02%20Level%201.mp3",
+   "title": "Level 1",
+   "album": "The Legendary Axe II",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "neutopia": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/neutopia/10%20Sphere%201.mp3",
+   "title": "Sphere 1",
+   "album": "Neutopia",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "dungeon-explorer": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dungeon-explorer/06%20Field%201.mp3",
+   "title": "Field 1",
+   "album": "Dungeon Explorer",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "neutopia-ii": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/neutopia-ii/11%20Sphere%201.mp3",
+   "title": "Sphere 1",
+   "album": "Neutopia II",
+   "artist": "TurboGrafx-16 HES rip"
+  }
+ },
+ "tunes": {
+  "dragon s curse": {
+   "file": "dragons-curse.mp3",
+   "title": "Adventure Zone"
+  },
+  "cratermaze": {
+   "file": "cratermaze.mp3",
+   "title": "BGM #01"
+  },
+  "military madness": {
+   "file": "military-madness.mp3",
+   "title": "Player's Turn"
+  },
+  "tiger road": {
+   "file": "tiger-road.mp3",
+   "title": "Stage 1 — Gyojin"
+  },
+  "new adventure island": {
+   "file": "new-adventure-island.mp3",
+   "title": "Stage 1-1"
+  },
+  "bravoman": {
+   "file": "bravoman.mp3",
+   "title": "Main Theme"
+  },
+  "cadash": {
+   "file": "cadash.mp3",
+   "title": "BGM #01"
+  },
+  "legendary axe ii": {
+   "file": "the-legendary-axe-ii.mp3",
+   "title": "Level 1"
+  },
+  "neutopia": {
+   "file": "neutopia.mp3",
+   "title": "Sphere 1"
+  },
+  "dungeon explorer": {
+   "file": "dungeon-explorer.mp3",
+   "title": "Field 1"
+  },
+  "neutopia ii": {
+   "file": "neutopia-ii.mp3",
+   "title": "Sphere 1"
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "clips": {
+  "time-cruise": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/time-cruise/05%20Main%20Stage%20BGM%201.mp3",
+   "title": "Main Stage BGM 1",
+   "album": "Time Cruise",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "drop-off": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/drop-off/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Drop Off",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "chew-man-fu": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/chew-man-fu/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Chew Man Fu",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bomberman-94": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bomberman-94/06%20Area%201-%20Jammin%27%20Jungle.mp3",
+   "title": "Jammin' Jungle — Area 1",
+   "album": "Bomberman '94",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "boxy-boy": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/boxyboy/01%20Title.mp3",
+   "title": "Title",
+   "album": "Boxy Boy",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bomberman": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bomberman/04%20BGM%20%2304.mp3",
+   "title": "BGM #04",
+   "album": "Bomberman",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bomberman-93": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bomberman-93/02%20BGM%20%2302.mp3",
+   "title": "BGM #02",
+   "album": "Bomberman '93",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "devils-crush": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/devils-crush/02%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Devil's Crush",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "alien-crush": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/alien-crush/02%20Lunar%20Eclipse.mp3",
+   "title": "Lunar Eclipse",
+   "album": "Alien Crush",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "columns": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/columns/02%20Clotho%20%28BGM%201%29.mp3",
+   "title": "Clotho",
+   "album": "Columns",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "hatris": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/hatris/02%20Stages%200%20%26%201.mp3",
+   "title": "Stages 0 & 1",
+   "album": "Hatris",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "tricky-kick": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/tricky-kick/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Tricky Kick",
+   "artist": "TurboGrafx-16 HES rip"
+  }
+ },
+ "tunes": {
+  "time cruise": {
+   "file": "time-cruise.mp3",
+   "title": "Main Stage BGM 1"
+  },
+  "drop off": {
+   "file": "drop-off.mp3",
+   "title": "BGM #01"
+  },
+  "chew man fu": {
+   "file": "chew-man-fu.mp3",
+   "title": "BGM #01"
+  },
+  "bomberman 94": {
+   "file": "bomberman-94.mp3",
+   "title": "Jammin' Jungle — Area 1"
+  },
+  "boxy boy": {
+   "file": "boxy-boy.mp3",
+   "title": "Title"
+  },
+  "bomberman": {
+   "file": "bomberman.mp3",
+   "title": "BGM #04"
+  },
+  "bomberman 93": {
+   "file": "bomberman-93.mp3",
+   "title": "BGM #02"
+  },
+  "devil s crush": {
+   "file": "devils-crush.mp3",
+   "title": "Main Theme"
+  },
+  "alien crush": {
+   "file": "alien-crush.mp3",
+   "title": "Lunar Eclipse"
+  },
+  "columns": {
+   "file": "columns.mp3",
+   "title": "Clotho"
+  },
+  "hatris": {
+   "file": "hatris.mp3",
+   "title": "Stages 0 & 1"
+  },
+  "tricky kick": {
+   "file": "tricky-kick.mp3",
+   "title": "BGM #01"
+  }
+ }
+}

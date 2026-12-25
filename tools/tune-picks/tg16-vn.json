@@ -1,0 +1,116 @@
+{
+ "clips": {
+  "keith-courage-in-alpha-zones": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/keith-courage-in-alpha-zones/06%20Battle%20Stage%201.mp3",
+   "title": "Battle Stage 1",
+   "album": "Keith Courage in Alpha Zones",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "samurai-ghost": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/samurai-ghost/07%20Ingame%201.mp3",
+   "title": "Ingame 1",
+   "album": "Samurai Ghost",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "jackie-chans-action-kung-fu": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/jackie-chan/05%20Stage%201-1.mp3",
+   "title": "Stage 1-1",
+   "album": "Jackie Chan's Action Kung Fu",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "turrican": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/turrican/01%20Title.mp3",
+   "title": "Title",
+   "album": "Turrican",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "marchen-maze": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/maerchen-maze/01%20BGM%20%2301.mp3",
+   "title": "BGM #01",
+   "album": "Marchen Maze",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "silent-debuggers": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/silent-debuggers/01%20Opening.mp3",
+   "title": "Opening",
+   "album": "Silent Debuggers",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "impossamole": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/impossamole/02%20The%20Orient.mp3",
+   "title": "The Orient",
+   "album": "Impossamole",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "dead-moon": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dead-moon/04%20Scene%201%20-%20City.mp3",
+   "title": "Scene 1 — City",
+   "album": "Dead Moon",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bonks-revenge": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bonks-revenge/02%20Round%201.mp3",
+   "title": "Round 1",
+   "album": "Bonk's Revenge",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bonk-3-bonks-big-adventure": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bonk-3-bonks-big-adventure/02%20Round%201.mp3",
+   "title": "Round 1",
+   "album": "Bonk 3: Bonk's Big Adventure",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "j-j-and-jeff": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/jj-jeff/02%20Field%201.mp3",
+   "title": "Field 1",
+   "album": "J.J. & Jeff",
+   "artist": "TurboGrafx-16 HES rip"
+  }
+ },
+ "tunes": {
+  "keith courage in alpha zones": {
+   "file": "keith-courage-in-alpha-zones.mp3",
+   "title": "Battle Stage 1"
+  },
+  "samurai ghost": {
+   "file": "samurai-ghost.mp3",
+   "title": "Ingame 1"
+  },
+  "jackie chan s action kung fu": {
+   "file": "jackie-chans-action-kung-fu.mp3",
+   "title": "Stage 1-1"
+  },
+  "turrican": {
+   "file": "turrican.mp3",
+   "title": "Title"
+  },
+  "marchen maze": {
+   "file": "marchen-maze.mp3",
+   "title": "BGM #01"
+  },
+  "silent debuggers": {
+   "file": "silent-debuggers.mp3",
+   "title": "Opening"
+  },
+  "impossamole": {
+   "file": "impossamole.mp3",
+   "title": "The Orient"
+  },
+  "dead moon": {
+   "file": "dead-moon.mp3",
+   "title": "Scene 1 — City"
+  },
+  "bonk s revenge": {
+   "file": "bonks-revenge.mp3",
+   "title": "Round 1"
+  },
+  "bonk 3 bonk s big adventure": {
+   "file": "bonk-3-bonks-big-adventure.mp3",
+   "title": "Round 1"
+  },
+  "j j and jeff": {
+   "file": "j-j-and-jeff.mp3",
+   "title": "Field 1"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "clips": {
+  "legendary-axe": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/legendary-axe-the/01%20Level%201.mp3",
+   "title": "Level 1",
+   "album": "Legendary Axe",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bonks-adventure": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bonks-adventure/02%20Round%201.mp3",
+   "title": "Round 1",
+   "album": "Bonk's Adventure",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "air-zonk": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/air-zonk/05%20Stage%201%20%28Aqua%20Base%29.mp3",
+   "title": "Stage 1 — Aqua Base",
+   "album": "Air Zonk",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "r-type": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/r-type/02%20Battle%20Theme%20%5BStage%201%5D.mp3",
+   "title": "Battle Theme — Stage 1",
+   "album": "R-Type",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "aero-blasters": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/aero-blasters/01%20Stage%201%20%28Seaside%20Front%29.mp3",
+   "title": "Stage 1 — Seaside Front",
+   "album": "Aero Blasters",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "super-star-soldier": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/super-star-soldier/02%20Into%20The%20Super%20Battle%20%5BStage%201%5D.mp3",
+   "title": "Into the Super Battle — Stage 1",
+   "album": "Super Star Soldier",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "galaga-90": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/galaga-90/09%20BGM%20%2309.mp3",
+   "title": "BGM #09",
+   "album": "Galaga '90",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "blazing-lazers": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/blazing-lazers/02%20Thunder%20Blaze%20%5BArea%201%5D.mp3",
+   "title": "Thunder Blaze — Area 1",
+   "album": "Blazing Lazers",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "soldier-blade": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/soldier-blade/02%20Operation%201.mp3",
+   "title": "Operation 1",
+   "album": "Soldier Blade",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "splatterhouse": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/splatterhouse/02%20Dungeon.mp3",
+   "title": "Dungeon",
+   "album": "Splatterhouse",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "ninja-spirit": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/ninja-spirit/05%20Butsuzo%20%5BRound%201%5D.mp3",
+   "title": "Butsuzo — Round 1",
+   "album": "Ninja Spirit",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "dragon-spirit": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/dragon-spirit/02%20Kodai.mp3",
+   "title": "Kodai",
+   "album": "Dragon Spirit",
+   "artist": "TurboGrafx-16 HES rip"
+  },
+  "bloody-wolf": {
+   "url": "https://fi.zophar.net/soundfiles/turbografx-16-hes/bloody-wolf/03%20Stage%201.mp3",
+   "title": "Stage 1",
+   "album": "Bloody Wolf",
+   "artist": "TurboGrafx-16 HES rip"
+  }
+ },
+ "tunes": {
+  "legendary axe": {
+   "file": "legendary-axe.mp3",
+   "title": "Level 1"
+  },
+  "bonk s adventure": {
+   "file": "bonks-adventure.mp3",
+   "title": "Round 1"
+  },
+  "air zonk": {
+   "file": "air-zonk.mp3",
+   "title": "Stage 1 — Aqua Base"
+  },
+  "r type": {
+   "file": "r-type.mp3",
+   "title": "Battle Theme — Stage 1"
+  },
+  "aero blasters": {
+   "file": "aero-blasters.mp3",
+   "title": "Stage 1 — Seaside Front"
+  },
+  "super star soldier": {
+   "file": "super-star-soldier.mp3",
+   "title": "Into the Super Battle — Stage 1"
+  },
+  "galaga 90": {
+   "file": "galaga-90.mp3",
+   "title": "BGM #09"
+  },
+  "blazing lazers": {
+   "file": "blazing-lazers.mp3",
+   "title": "Thunder Blaze — Area 1"
+  },
+  "soldier blade": {
+   "file": "soldier-blade.mp3",
+   "title": "Operation 1"
+  },
+  "splatterhouse": {
+   "file": "splatterhouse.mp3",
+   "title": "Dungeon"
+  },
+  "ninja spirit": {
+   "file": "ninja-spirit.mp3",
+   "title": "Butsuzo — Round 1"
+  },
+  "dragon spirit": {
+   "file": "dragon-spirit.mp3",
+   "title": "Kodai"
+  },
+  "bloody wolf": {
+   "file": "bloody-wolf.mp3",
+   "title": "Stage 1"
+  }
+ }
+}
