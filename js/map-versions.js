@@ -2,14 +2,14 @@
    Content hash per journey map so a changed map gets a new URL and can
    never be served stale from the 10-minute HTML cache. */
 window.MAP_VERSIONS = {
- "journey-map-adventure.html": "c56af780ad",
+ "journey-map-adventure.html": "44aadb0d4d",
  "journey-map-genesis-action.html": "c3500489aa",
  "journey-map-genesis-adventure.html": "963ab3e181",
  "journey-map-genesis-puzzle.html": "717bf35b5f",
  "journey-map-genesis-rpg.html": "f43cea6004",
  "journey-map-genesis-vn.html": "98dade8271",
- "journey-map-puzzle.html": "e0f5773101",
- "journey-map-rpg.html": "8a16a7d7ad",
+ "journey-map-puzzle.html": "d84298fa97",
+ "journey-map-rpg.html": "a4ada73d7c",
  "journey-map-sms-action.html": "511b6f9314",
  "journey-map-sms-adventure.html": "6eb3f84147",
  "journey-map-sms-puzzle.html": "07eaebb549",
@@ -25,6 +25,6 @@ window.MAP_VERSIONS = {
  "journey-map-tg16-puzzle.html": "55f5cfe34a",
  "journey-map-tg16-rpg.html": "d7851f5e37",
  "journey-map-tg16-vn.html": "297fd245b8",
- "journey-map-vn.html": "bc5d317764",
+ "journey-map-vn.html": "9108d3190e",
  "journey-map.html": "a2228af053"
 };

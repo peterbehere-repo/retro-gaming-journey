@@ -2,7 +2,7 @@
  "clips": {
   "tetris": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/tetris-1989-Nintendo/1%20-%20Music%201.mp3",
-   "title": "Music 1",
+   "title": "Unused Title Screen Music",
    "album": "Tetris",
    "artist": "NES NSF rip"
   },
@@ -20,7 +20,7 @@
   },
   "warios-woods": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/warios-woods/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Title Screen",
    "album": "Wario's Woods",
    "artist": "NES NSF rip"
   },
@@ -32,7 +32,7 @@
   },
   "pipe-dream": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/pipe-dream/2%20-%20Music%201.mp3",
-   "title": "Music 1",
+   "title": "Title Screen",
    "album": "Pipe Dream",
    "artist": "NES NSF rip"
   },
@@ -56,7 +56,7 @@
   },
   "lode-runner": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/lode-runner/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Stage Theme",
    "album": "Lode Runner",
    "artist": "NES NSF rip"
   },
@@ -68,7 +68,7 @@
   },
   "solomons-key": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/solomons-key/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Room Theme 1",
    "album": "Solomon's Key",
    "artist": "NES NSF rip"
   },
@@ -86,7 +86,7 @@
   },
   "q-bert": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/q-bert/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Control Select",
    "album": "Q*bert",
    "artist": "NES NSF rip"
   },
@@ -104,7 +104,7 @@
   },
   "mendel-palace": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/mendel-palace/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Stage Select",
    "album": "Mendel Palace",
    "artist": "NES NSF rip"
   },

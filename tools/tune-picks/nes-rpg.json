@@ -62,7 +62,7 @@
   },
   "ultima-iii-exodus": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/ultima-exodus/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Title Screen / Labyrinth",
    "album": "Ultima III: Exodus",
    "artist": "NES NSF rip"
   },
@@ -110,13 +110,13 @@
   },
   "willow": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/willow/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Overworld",
    "album": "Willow",
    "artist": "NES NSF rip"
   },
   "faxanadu": {
    "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/faxanadu/1%20-%20Track%201.mp3",
-   "title": "Track 1",
+   "title": "Opening",
    "album": "Faxanadu",
    "artist": "NES NSF rip"
   }
