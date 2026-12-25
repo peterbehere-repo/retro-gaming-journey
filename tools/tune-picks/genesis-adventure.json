@@ -1,0 +1,166 @@
+{
+ "clips": {
+  "beyond-oasis": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/beyond-oasis/06%20-%20The%20Story%20of%20Thor.mp3",
+   "title": "The Story of Thor",
+   "album": "Beyond Oasis",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "monster-world-iv": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/monster-world-iv/04%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Monster World IV",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "wonder-boy-in-monster-world": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/wonder-boy-in-monster-world/02%20-%20Beginning.mp3",
+   "title": "Beginning",
+   "album": "Wonder Boy in Monster World",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "landstalker-the-treasures-of-king-nole": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/landstalker-the-treasures-of-king-nole/03%20-%20Let%27s%20Go%20on%20an%20Adventure.mp3",
+   "title": "Let's Go on an Adventure",
+   "album": "Landstalker - The Treasures of King Nole",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "alisia-dragoon": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/alisia-dragoon/05%20-%20Stage%201-1.mp3",
+   "title": "Stage 1-1",
+   "album": "Alisia Dragoon",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "ecco-the-dolphin": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/ecco-the-dolphin/02%20-%20The%20Lagoon.mp3",
+   "title": "The Lagoon",
+   "album": "Ecco the Dolphin",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "ecco-the-tides-of-time": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/ecco-the-tides-of-time/02%20-%20Crystal%20Springs.mp3",
+   "title": "Crystal Springs",
+   "album": "Ecco - The Tides of Time",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "light-crusader": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/light-crusader/06%20-%20Dungeon%201%2C%20Dungeon%206.mp3",
+   "title": "Dungeon 1, Dungeon 6",
+   "album": "Light Crusader",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "flashback": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/flashback/06%20-%20Conrad%27s%20Memories.mp3",
+   "title": "Conrad's Memories",
+   "album": "Flashback",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "quack-shot": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/quack-shot/04%20-%20Duckburg.mp3",
+   "title": "Duckburg",
+   "album": "Quack Shot",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "castle-of-illusion-starring-mickey-mouse": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/castle-of-illusion-starring-mickey-mouse/03%20-%20Stage%201%20-%201.mp3",
+   "title": "Stage 1 - 1",
+   "album": "Castle of Illusion Starring Mickey Mouse",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "chakan-the-forever-man": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/chakan-the-forever-man/01%20-%20Intro%20Theme.mp3",
+   "title": "Intro Theme",
+   "album": "Chakan - The Forever Man",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "jurassic-park": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/jurassic-park/06%20-%20Jungle.mp3",
+   "title": "Jungle",
+   "album": "Jurassic Park",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "cadash": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/cadash/05%20-%20Beginning%20of%20the%20Battle%20%28Rocks%20Scene%29.mp3",
+   "title": "Beginning of the Battle (Rocks Scene)",
+   "album": "Cadash",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "crusader-of-centy": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/crusader-of-centy-[soleil]/01%20-%20Opening%20Theme.mp3",
+   "title": "Opening Theme",
+   "album": "Crusader of Centy  [Soleil]",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "x-men-2-clone-wars": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/x-men-2-clone-wars/01%20-%20Opening%20Level.mp3",
+   "title": "Opening Level",
+   "album": "X-Men 2 - Clone Wars",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  }
+ },
+ "tunes": {
+  "beyond oasis": {
+   "file": "beyond-oasis.mp3",
+   "title": "The Story of Thor"
+  },
+  "monster world iv": {
+   "file": "monster-world-iv.mp3",
+   "title": "Main Theme"
+  },
+  "wonder boy in monster world": {
+   "file": "wonder-boy-in-monster-world.mp3",
+   "title": "Beginning"
+  },
+  "landstalker": {
+   "file": "landstalker-the-treasures-of-king-nole.mp3",
+   "title": "Let's Go on an Adventure"
+  },
+  "alisia dragoon": {
+   "file": "alisia-dragoon.mp3",
+   "title": "Stage 1-1"
+  },
+  "ecco dolphin": {
+   "file": "ecco-the-dolphin.mp3",
+   "title": "The Lagoon"
+  },
+  "ecco tides of time": {
+   "file": "ecco-the-tides-of-time.mp3",
+   "title": "Crystal Springs"
+  },
+  "light crusader": {
+   "file": "light-crusader.mp3",
+   "title": "Dungeon 1, Dungeon 6"
+  },
+  "flashback": {
+   "file": "flashback.mp3",
+   "title": "Conrad's Memories"
+  },
+  "quackshot": {
+   "file": "quack-shot.mp3",
+   "title": "Duckburg"
+  },
+  "castle of illusion": {
+   "file": "castle-of-illusion-starring-mickey-mouse.mp3",
+   "title": "Stage 1 - 1"
+  },
+  "chakan forever man": {
+   "file": "chakan-the-forever-man.mp3",
+   "title": "Intro Theme"
+  },
+  "jurassic park": {
+   "file": "jurassic-park.mp3",
+   "title": "Jungle"
+  },
+  "cadash": {
+   "file": "cadash.mp3",
+   "title": "Beginning of the Battle (Rocks Scene)"
+  },
+  "crusader of centy": {
+   "file": "crusader-of-centy.mp3",
+   "title": "Opening Theme"
+  },
+  "x men 2 clone wars": {
+   "file": "x-men-2-clone-wars.mp3",
+   "title": "Opening Level"
+  }
+ }
+}

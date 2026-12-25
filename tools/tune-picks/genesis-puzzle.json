@@ -1,0 +1,176 @@
+{
+ "clips": {
+  "columns-iii": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/columns-iii/10%20-%20Columns%20March.mp3",
+   "title": "Columns March",
+   "album": "Columns III",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "pac-attack": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/pac-attack/03%20-%20Normal%20Mode.mp3",
+   "title": "Normal Mode",
+   "album": "Pac-Attack",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "lost-vikings-the": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/lost-vikings-the/04%20-%20Prehistoria.mp3",
+   "title": "Prehistoria",
+   "album": "Lost Vikings, The",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "dr-robotniks-mean-bean-machine": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/dr-robotniks-mean-bean-machine/05%20-%20Stages%201-4.mp3",
+   "title": "Stages 1-4",
+   "album": "Dr. Robotnik's Mean Bean Machine",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "blockout": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/blockout/01%20-%20Title%20Theme.mp3",
+   "title": "Title Theme",
+   "album": "Blockout",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "shove-it-the-warehouse-game": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/shove-it-the-warehouse-game/02%20-%20Main%20BGM.mp3",
+   "title": "Main BGM",
+   "album": "Shove It! - The Warehouse Game",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "flicky": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/flicky/02%20-%20Main%20BGM.mp3",
+   "title": "Main BGM",
+   "album": "Flicky",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "marble-madness": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/marble-madness/01%20-%20Title.mp3",
+   "title": "Title",
+   "album": "Marble Madness",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "klax": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/klax/01%20-%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Klax",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "puyo-puyo-tsuu": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/puyo-puyo-tsuu/05%20-%20Area%20A.mp3",
+   "title": "Area A",
+   "album": "Puyo Puyo Tsuu",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "trampoline-terror": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/trampoline-terror/02%20-%20Stages%201-4.mp3",
+   "title": "Stages 1-4",
+   "album": "Trampoline Terror!",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "lemmings": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/lemmings/01%20-%20Opening%20Theme.mp3",
+   "title": "Opening Theme",
+   "album": "Lemmings",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "bonanza-brothers": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/bonanza-brothers/03%20-%20Bonanza%20Brother%27s%20Duty%20%28BGM%201%29.mp3",
+   "title": "Bonanza Brother's Duty (BGM 1)",
+   "album": "Bonanza Brothers",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "zoom": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/zoom/04%20-%20Main%20BGM0.mp3",
+   "title": "Main BGM0",
+   "album": "Zoom!",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "columns": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/columns/03%20-%20Clotho.mp3",
+   "title": "Clotho",
+   "album": "Columns",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "mega-bomberman": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/mega-bomberman/06%20-%20Area%201%20-%20Jammin%27%20Jungle.mp3",
+   "title": "Area 1 - Jammin' Jungle",
+   "album": "Mega Bomberman",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  },
+  "dune-ii-the-battle-for-arrakis": {
+   "url": "https://fi.zophar.net/soundfiles/sega-mega-drive-genesis/dune-ii-the-battle-for-arrakis/01%20-%20Opening.mp3",
+   "title": "Opening",
+   "album": "Dune II - The Battle for Arrakis",
+   "artist": "Sega Mega Drive / Genesis VGM rip"
+  }
+ },
+ "tunes": {
+  "columns iii": {
+   "file": "columns-iii.mp3",
+   "title": "Columns March"
+  },
+  "pac attack": {
+   "file": "pac-attack.mp3",
+   "title": "Normal Mode"
+  },
+  "lost vikings": {
+   "file": "lost-vikings-the.mp3",
+   "title": "Prehistoria"
+  },
+  "dr robotnik s mean bean machine": {
+   "file": "dr-robotniks-mean-bean-machine.mp3",
+   "title": "Stages 1-4"
+  },
+  "blockout": {
+   "file": "blockout.mp3",
+   "title": "Title Theme"
+  },
+  "shove it warehouse game": {
+   "file": "shove-it-the-warehouse-game.mp3",
+   "title": "Main BGM"
+  },
+  "flicky": {
+   "file": "flicky.mp3",
+   "title": "Main BGM"
+  },
+  "marble madness": {
+   "file": "marble-madness.mp3",
+   "title": "Title"
+  },
+  "klax": {
+   "file": "klax.mp3",
+   "title": "Main Theme"
+  },
+  "puyo puyo 2": {
+   "file": "puyo-puyo-tsuu.mp3",
+   "title": "Area A"
+  },
+  "trampoline terror": {
+   "file": "trampoline-terror.mp3",
+   "title": "Stages 1-4"
+  },
+  "lemmings": {
+   "file": "lemmings.mp3",
+   "title": "Opening Theme"
+  },
+  "bonanza bros": {
+   "file": "bonanza-brothers.mp3",
+   "title": "Bonanza Brother's Duty (BGM 1)"
+  },
+  "zoom": {
+   "file": "zoom.mp3",
+   "title": "Main BGM0"
+  },
+  "columns": {
+   "file": "columns.mp3",
+   "title": "Clotho"
+  },
+  "mega bomberman": {
+   "file": "mega-bomberman.mp3",
+   "title": "Area 1 - Jammin' Jungle"
+  },
+  "dune ii battle for arrakis": {
+   "file": "dune-ii-the-battle-for-arrakis.mp3",
+   "title": "Opening"
+  }
+ }
+}
