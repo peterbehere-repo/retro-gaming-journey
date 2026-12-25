@@ -293,6 +293,7 @@ function hidePop(fromHistory){
 function showPop(){
   if(popOpen()) return;
   pop.classList.add("open");
+  card.scrollTop = 0;   // a card always opens at the top of its own scroll
   if(!popPushed){ try{ history.pushState({rgjPop:1}, ""); popPushed = true; }catch(e){} }
 }
 window.addEventListener("popstate", ()=>{
