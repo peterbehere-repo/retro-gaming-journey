@@ -1,0 +1,196 @@
+{
+ "clips": {
+  "tetris": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/tetris-1989-Nintendo/1%20-%20Music%201.mp3",
+   "title": "Music 1",
+   "album": "Tetris",
+   "artist": "NES NSF rip"
+  },
+  "dr-mario": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/dr-mario/3%20-%20Fever.mp3",
+   "title": "Fever",
+   "album": "Dr. Mario",
+   "artist": "NES NSF rip"
+  },
+  "yoshis-cookie": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/yoshis-cookie/3%20-%201P%20Music%20Type%20A.mp3",
+   "title": "1P Music Type A",
+   "album": "Yoshi's Cookie",
+   "artist": "NES NSF rip"
+  },
+  "warios-woods": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/warios-woods/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Wario's Woods",
+   "artist": "NES NSF rip"
+  },
+  "kickle-cubicle": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/kickle-cubicle/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Kickle Cubicle",
+   "artist": "NES NSF rip"
+  },
+  "pipe-dream": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/pipe-dream/2%20-%20Music%201.mp3",
+   "title": "Music 1",
+   "album": "Pipe Dream",
+   "artist": "NES NSF rip"
+  },
+  "adventures-in-the-magic-kingdom": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/adventures-in-the-magic-kingdom/1%20-%20Title.mp3",
+   "title": "Title",
+   "album": "Adventures in the Magic Kingdom",
+   "artist": "NES NSF rip"
+  },
+  "adventures-of-lolo-3": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/adventures-of-lolo-3/3%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Adventures of Lolo 3",
+   "artist": "NES NSF rip"
+  },
+  "wrecking-crew": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/wrecking-crew/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Wrecking Crew",
+   "artist": "NES NSF rip"
+  },
+  "lode-runner": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/lode-runner/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Lode Runner",
+   "artist": "NES NSF rip"
+  },
+  "puzznic": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/puzznic/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Puzznic",
+   "artist": "NES NSF rip"
+  },
+  "solomons-key": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/solomons-key/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Solomon's Key",
+   "artist": "NES NSF rip"
+  },
+  "fire-n-ice": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/fire-n-ice/7%20-%20World%201%20%28Ice%20Rock%20Island%29.mp3",
+   "title": "World 1 (Ice Rock Island)",
+   "album": "Fire 'n Ice",
+   "artist": "NES NSF rip"
+  },
+  "bomberman": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/bomberman/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Bomberman",
+   "artist": "NES NSF rip"
+  },
+  "q-bert": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/q-bert/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Q*bert",
+   "artist": "NES NSF rip"
+  },
+  "bomberman-ii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/bomberman-ii/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Bomberman II",
+   "artist": "NES NSF rip"
+  },
+  "boulder-dash": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/boulder-dash/3%20-%20Boulder%20World%20%28Moderato%29.mp3",
+   "title": "Boulder World (Moderato)",
+   "album": "Boulder Dash",
+   "artist": "NES NSF rip"
+  },
+  "mendel-palace": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/mendel-palace/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Mendel Palace",
+   "artist": "NES NSF rip"
+  },
+  "yoshi": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/yoshi-[mario-yoshi]/2%20-%20Mushroom%20%28Music%20A%29.mp3",
+   "title": "Mushroom (Music A)",
+   "album": "Yoshi",
+   "artist": "NES NSF rip"
+  }
+ },
+ "tunes": {
+  "tetris": {
+   "file": "tetris.mp3",
+   "title": "Music 1"
+  },
+  "dr mario": {
+   "file": "dr-mario.mp3",
+   "title": "Fever"
+  },
+  "yoshi s cookie": {
+   "file": "yoshis-cookie.mp3",
+   "title": "1P Music Type A"
+  },
+  "wario s woods": {
+   "file": "warios-woods.mp3",
+   "title": "Track 1"
+  },
+  "kickle cubicle": {
+   "file": "kickle-cubicle.mp3",
+   "title": "Track 1"
+  },
+  "pipe dream": {
+   "file": "pipe-dream.mp3",
+   "title": "Music 1"
+  },
+  "adventures in magic kingdom": {
+   "file": "adventures-in-the-magic-kingdom.mp3",
+   "title": "Title"
+  },
+  "adventures of lolo 3": {
+   "file": "adventures-of-lolo-3.mp3",
+   "title": "Overworld"
+  },
+  "wrecking crew": {
+   "file": "wrecking-crew.mp3",
+   "title": "Track 1"
+  },
+  "lode runner": {
+   "file": "lode-runner.mp3",
+   "title": "Track 3"
+  },
+  "puzznic": {
+   "file": "puzznic.mp3",
+   "title": "Track 2"
+  },
+  "solomon s key": {
+   "file": "solomons-key.mp3",
+   "title": "Track 1"
+  },
+  "fire n ice": {
+   "file": "fire-n-ice.mp3",
+   "title": "World 1"
+  },
+  "bomberman": {
+   "file": "bomberman.mp3",
+   "title": "Track 3"
+  },
+  "q bert": {
+   "file": "q-bert.mp3",
+   "title": "Track 1"
+  },
+  "bomberman ii": {
+   "file": "bomberman-ii.mp3",
+   "title": "Track 2"
+  },
+  "boulder dash": {
+   "file": "boulder-dash.mp3",
+   "title": "Boulder World"
+  },
+  "mendel palace": {
+   "file": "mendel-palace.mp3",
+   "title": "Track 1"
+  },
+  "yoshi": {
+   "file": "yoshi.mp3",
+   "title": "Mushroom"
+  }
+ }
+}

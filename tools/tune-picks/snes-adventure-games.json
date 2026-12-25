@@ -1,0 +1,136 @@
+{
+ "clips": {
+  "clock-tower": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/clock-tower/01%20Midnight.mp3",
+   "title": "Midnight",
+   "album": "Clock Tower",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "dark-half": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/dark-half/03%20Opening.mp3",
+   "title": "Opening",
+   "album": "Dark Half",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "ganpuru-gunmans-proof": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/gunple-strange-world-gunmans-proof/02%20Title%20Theme.mp3",
+   "title": "Title Theme",
+   "album": "Ganpuru: Gunman's Proof",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "harvest-moon": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/harvest-moon/07%20Spring.mp3",
+   "title": "Spring",
+   "album": "Harvest Moon",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "metal-max-2": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/metal-max-2/02%20Title.mp3",
+   "title": "Title",
+   "album": "Metal Max 2",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "shadowrun": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/shadowrun/01a%20Seattle%202050%20%28American%29.mp3",
+   "title": "Seattle 2050",
+   "album": "Shadowrun",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "firemen": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/firemen-the/03%20Fire%20at%20Metro%20Chemical.mp3",
+   "title": "Fire at Metro Chemical",
+   "album": "The Firemen",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "dragons-lair": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/dragons-lair/02%20Dragon%27s%20Lair.mp3",
+   "title": "Dragon's Lair",
+   "album": "Dragon's Lair",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "sos": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/sos/01%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "SOS",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "scooby-doo-mystery": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/scooby-doo-mystery/01%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Scooby-Doo Mystery",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "kamaitachi-no-yoru": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/kamaitachi-no-yoru/01%20Kamaitachi%20no%20Yoru.mp3",
+   "title": "Kamaitachi no Yoru",
+   "album": "Kamaitachi no Yoru",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "otogirisou": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/otogirisou/01%20Otogirisou%20~Main%20Theme~.mp3",
+   "title": "Otogirisou ~Main Theme~",
+   "album": "Otogirisou",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "uncharted-waters-new-horizons": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/uncharted-waters-new-horizons/01%20Wind%20Ahead.mp3",
+   "title": "Wind Ahead",
+   "album": "Uncharted Waters: New Horizons",
+   "artist": "Super Nintendo SPC rip"
+  }
+ },
+ "tunes": {
+  "clock tower": {
+   "file": "clock-tower.mp3",
+   "title": "Midnight"
+  },
+  "dark half": {
+   "file": "dark-half.mp3",
+   "title": "Opening"
+  },
+  "ganpuru gunman s proof": {
+   "file": "ganpuru-gunmans-proof.mp3",
+   "title": "Title Theme"
+  },
+  "harvest moon": {
+   "file": "harvest-moon.mp3",
+   "title": "Spring"
+  },
+  "metal max 2": {
+   "file": "metal-max-2.mp3",
+   "title": "Title"
+  },
+  "shadowrun": {
+   "file": "shadowrun.mp3",
+   "title": "Seattle 2050"
+  },
+  "firemen": {
+   "file": "firemen.mp3",
+   "title": "Fire at Metro Chemical"
+  },
+  "dragon s lair": {
+   "file": "dragons-lair.mp3",
+   "title": "Dragon's Lair"
+  },
+  "sos": {
+   "file": "sos.mp3",
+   "title": "Main Theme"
+  },
+  "scooby doo mystery": {
+   "file": "scooby-doo-mystery.mp3",
+   "title": "Main Theme"
+  },
+  "kamaitachi no yoru": {
+   "file": "kamaitachi-no-yoru.mp3",
+   "title": "Kamaitachi no Yoru"
+  },
+  "otogirisou": {
+   "file": "otogirisou.mp3",
+   "title": "Otogirisou ~Main Theme~"
+  },
+  "uncharted waters new horizons": {
+   "file": "uncharted-waters-new-horizons.mp3",
+   "title": "Wind Ahead"
+  }
+ }
+}

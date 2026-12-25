@@ -1,0 +1,167 @@
+{
+ "clips": {
+  "terranigma": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/terranigma/02%20Light%20and%20Darkness.mp3",
+   "title": "Light and Darkness",
+   "album": "Terranigma",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "illusion-of-gaia": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/illusion-of-gaia-[illusion-of-time]/01%20Illusion%20of%20Gaia.mp3",
+   "title": "Illusion of Gaia",
+   "album": "Illusion of Gaia",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "flashback-the-quest-for-identity": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/flashback-the-quest-for-identity/06%20Conrad%27s%20Memories.mp3",
+   "title": "Conrad's Memories",
+   "album": "Flashback: The Quest for Identity",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "legend-of-zelda-a-link-to-the-past": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/legend-of-zelda-the-a-link-to-the-past/08%20Hyrule%20Field%20Main%20Theme.mp3",
+   "title": "Hyrule Field Main Theme",
+   "album": "The Legend of Zelda: A Link to the Past",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "brain-lord": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/brain-lord/02%20Dragon%20Legend.mp3",
+   "title": "Dragon Legend",
+   "album": "Brain Lord",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "goof-troop": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/goof-troop/01%20Let%27s%20Start.mp3",
+   "title": "Let's Start",
+   "album": "Goof Troop",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "equinox": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/equinox/02%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Equinox",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "young-merlin": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/young-merlin/03%20Vast%20Plains.mp3",
+   "title": "Vast Plains",
+   "album": "Young Merlin",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "super-adventure-island-ii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/super-adventure-island-ii/09%20On%20the%20Open%20Seas.mp3",
+   "title": "On the Open Seas",
+   "album": "Super Adventure Island II",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "legend-of-the-mystical-ninja": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/legend-of-the-mystical-ninja-the/03%20Title%20~%20Theme%20of%20Goemon.mp3",
+   "title": "Title ~ Theme of Goemon",
+   "album": "The Legend of the Mystical Ninja",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "jurassic-park": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/jurassic-park/02%20Main%20Title.mp3",
+   "title": "Main Title",
+   "album": "Jurassic Park",
+   "artist": "Super Nintendo SPC rip",
+   "trim": 28.2
+  },
+  "nosferatu": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/nosferatu/03%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Nosferatu",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "alcahest": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/alcahest/02%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Alcahest",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "prince-of-persia": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/prince-of-persia/01%20Prologue.mp3",
+   "title": "Prologue",
+   "album": "Prince of Persia",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "soul-blazer": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/soul-blazer/01%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Soul Blazer",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "secret-of-evermore": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/secret-of-evermore/04%20A%20Boy%20and%20His%20Dog.mp3",
+   "title": "A Boy and His Dog",
+   "album": "Secret of Evermore",
+   "artist": "Super Nintendo SPC rip"
+  }
+ },
+ "tunes": {
+  "terranigma": {
+   "file": "terranigma.mp3",
+   "title": "Light and Darkness"
+  },
+  "illusion of gaia": {
+   "file": "illusion-of-gaia.mp3",
+   "title": "Illusion of Gaia"
+  },
+  "flashback quest for identity": {
+   "file": "flashback-the-quest-for-identity.mp3",
+   "title": "Conrad's Memories"
+  },
+  "legend of zelda link to past": {
+   "file": "legend-of-zelda-a-link-to-the-past.mp3",
+   "title": "Hyrule Field Main Theme"
+  },
+  "brain lord": {
+   "file": "brain-lord.mp3",
+   "title": "Dragon Legend"
+  },
+  "goof troop": {
+   "file": "goof-troop.mp3",
+   "title": "Let's Start"
+  },
+  "equinox": {
+   "file": "equinox.mp3",
+   "title": "Overworld"
+  },
+  "young merlin": {
+   "file": "young-merlin.mp3",
+   "title": "Vast Plains"
+  },
+  "super adventure island ii": {
+   "file": "super-adventure-island-ii.mp3",
+   "title": "On the Open Seas"
+  },
+  "legend of mystical ninja": {
+   "file": "legend-of-the-mystical-ninja.mp3",
+   "title": "Title ~ Theme of Goemon"
+  },
+  "jurassic park": {
+   "file": "jurassic-park.mp3",
+   "title": "Main Title"
+  },
+  "nosferatu": {
+   "file": "nosferatu.mp3",
+   "title": "Main Theme"
+  },
+  "alcahest": {
+   "file": "alcahest.mp3",
+   "title": "Main Theme"
+  },
+  "prince of persia": {
+   "file": "prince-of-persia.mp3",
+   "title": "Prologue"
+  },
+  "soul blazer": {
+   "file": "soul-blazer.mp3",
+   "title": "Main Theme"
+  },
+  "secret of evermore": {
+   "file": "secret-of-evermore.mp3",
+   "title": "A Boy and His Dog"
+  }
+ }
+}

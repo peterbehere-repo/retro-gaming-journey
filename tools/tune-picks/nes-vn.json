@@ -1,0 +1,192 @@
+{
+ "clips": {
+  "shadowgate": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/shadowgate/1%20-%20Title.mp3",
+   "title": "Title",
+   "album": "Shadowgate",
+   "artist": "NES NSF rip"
+  },
+  "the-uninvited": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/uninvited/1%20-%20Title.mp3",
+   "title": "Title",
+   "album": "The Uninvited",
+   "artist": "NES NSF rip"
+  },
+  "deja-vu": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/deja-vu/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Déjà Vu",
+   "artist": "NES NSF rip"
+  },
+  "maniac-mansion": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/maniac-mansion-1990/1%20-%20Opening%20Theme.mp3",
+   "title": "Opening Theme",
+   "album": "Maniac Mansion",
+   "artist": "NES NSF rip"
+  },
+  "princess-tomato": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/princess-tomato-in-salad-kingdom/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Princess Tomato in the Salad Kingdom",
+   "artist": "NES NSF rip"
+  },
+  "famicom-detective-club-ii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/famicom-tantei-club-ii-ushiro-ni-tatsu-shoujo/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Famicom Detective Club Part II",
+   "artist": "NES NSF rip"
+  },
+  "portopia": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/portopia-renzoku-satsujin-jiken-enix/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Portopia Serial Murder Case",
+   "artist": "NES NSF rip"
+  },
+  "nightshade": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/nightshade/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Nightshade",
+   "artist": "NES NSF rip"
+  },
+  "tombs-and-treasure": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/tombs-and-treasure/1%20-%20Title.mp3",
+   "title": "Title",
+   "album": "Tombs & Treasure",
+   "artist": "NES NSF rip"
+  },
+  "kings-quest-v": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/kings-quest-v/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "King's Quest V",
+   "artist": "NES NSF rip"
+  },
+  "famicom-detective-club": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/famicom-tantei-club-kieta-koukeisha/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Famicom Detective Club",
+   "artist": "NES NSF rip"
+  },
+  "sweet-home": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/sweet-home/1%20-%20Ichirou%20and%20Mamiya.mp3",
+   "title": "Ichirou and Mamiya",
+   "album": "Sweet Home",
+   "artist": "NES NSF rip"
+  },
+  "jesus-bio-monster": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/jesus-kyoufu-no-bio-monster/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Jesus: Dreadful Bio-Monster",
+   "artist": "NES NSF rip"
+  },
+  "linus-spacehead": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/linus-spaceheads-cosmic-crusade/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Linus Spacehead's Cosmic Crusade",
+   "artist": "NES NSF rip"
+  },
+  "dr-jekyll-and-mr-hyde": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/dr-jekyll-and-mr-hyde/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Dr. Jekyll and Mr. Hyde",
+   "artist": "NES NSF rip"
+  },
+  "home-alone": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/home-alone/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Home Alone",
+   "artist": "NES NSF rip"
+  },
+  "north-and-south": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/north-south/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "North and South",
+   "artist": "NES NSF rip"
+  },
+  "hudson-hawk": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/hudson-hawk/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Hudson Hawk",
+   "artist": "NES NSF rip"
+  },
+  "gargoyles-quest-ii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/gargoyles-quest-ii/1%20-%20Red%20Arremer%202%20%28Title%20Screen%29.mp3",
+   "title": "Red Arremer 2 (Title Screen)",
+   "album": "Gargoyle's Quest II",
+   "artist": "NES NSF rip"
+  }
+ },
+ "tunes": {
+  "shadowgate": {
+   "file": "shadowgate.mp3",
+   "title": "Title"
+  },
+  "uninvited": {
+   "file": "the-uninvited.mp3",
+   "title": "Title"
+  },
+  "d j vu": {
+   "file": "deja-vu.mp3",
+   "title": "Track 1"
+  },
+  "maniac mansion": {
+   "file": "maniac-mansion.mp3",
+   "title": "Opening Theme"
+  },
+  "princess tomato in salad kingdom": {
+   "file": "princess-tomato.mp3",
+   "title": "Track 1"
+  },
+  "famicom detective club part ii": {
+   "file": "famicom-detective-club-ii.mp3",
+   "title": "Track 1"
+  },
+  "nightshade": {
+   "file": "nightshade.mp3",
+   "title": "Track 1"
+  },
+  "tombs and treasure": {
+   "file": "tombs-and-treasure.mp3",
+   "title": "Title"
+  },
+  "king s quest v": {
+   "file": "kings-quest-v.mp3",
+   "title": "Track 1"
+  },
+  "famicom detective club": {
+   "file": "famicom-detective-club.mp3",
+   "title": "Track 1"
+  },
+  "sweet home": {
+   "file": "sweet-home.mp3",
+   "title": "Ichirou and Mamiya"
+  },
+  "jesus dreadful bio monster": {
+   "file": "jesus-bio-monster.mp3",
+   "title": "Track 1"
+  },
+  "linus spacehead s cosmic crusade": {
+   "file": "linus-spacehead.mp3",
+   "title": "Track 1"
+  },
+  "dr jekyll and mr hyde": {
+   "file": "dr-jekyll-and-mr-hyde.mp3",
+   "title": "Track 1"
+  },
+  "home alone": {
+   "file": "home-alone.mp3",
+   "title": "Track 1"
+  },
+  "north and south": {
+   "file": "north-and-south.mp3",
+   "title": "Track 1"
+  },
+  "hudson hawk": {
+   "file": "hudson-hawk.mp3",
+   "title": "Track 1"
+  },
+  "gargoyle s quest ii": {
+   "file": "gargoyles-quest-ii.mp3",
+   "title": "Red Arremer 2"
+  }
+ }
+}

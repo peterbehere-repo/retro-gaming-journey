@@ -1,0 +1,206 @@
+{
+ "clips": {
+  "final-fantasy": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/final-fantasy/2%20-%20Opening%20Theme.mp3",
+   "title": "Opening Theme",
+   "album": "Final Fantasy",
+   "artist": "NES NSF rip"
+  },
+  "dragon-warrior": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/dragon-warrior/5%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Dragon Warrior",
+   "artist": "NES NSF rip"
+  },
+  "dragon-warrior-ii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/dragon-warrior-ii/1%20-%20Overture.mp3",
+   "title": "Overture",
+   "album": "Dragon Warrior II",
+   "artist": "NES NSF rip"
+  },
+  "dragon-warrior-iii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/dragon-warrior-iii/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Dragon Warrior III",
+   "artist": "NES NSF rip"
+  },
+  "dragon-warrior-iv": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/dragon-warrior-iv/1%20-%20Overture.mp3",
+   "title": "Overture",
+   "album": "Dragon Warrior IV",
+   "artist": "NES NSF rip"
+  },
+  "pool-of-radiance": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/add-pool-of-radiance/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Pool of Radiance",
+   "artist": "NES NSF rip"
+  },
+  "destiny-of-an-emperor": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/destiny-of-an-emperor/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Destiny of an Emperor",
+   "artist": "NES NSF rip"
+  },
+  "magic-of-scheherazade": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/magic-of-scheherazade-the/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "The Magic of Scheherazade",
+   "artist": "NES NSF rip"
+  },
+  "earthbound-beginnings": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/mother/4%20-%20Field%201%20~%20Pollyanna%20%28I%20Believe%20in%20You%29.mp3",
+   "title": "Pollyanna (Field 1)",
+   "album": "EarthBound Beginnings",
+   "artist": "NES NSF rip"
+  },
+  "crystalis": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/crystalis/6%20-%20Fields.mp3",
+   "title": "Fields",
+   "album": "Crystalis",
+   "artist": "NES NSF rip"
+  },
+  "ultima-iii-exodus": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/ultima-exodus/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Ultima III: Exodus",
+   "artist": "NES NSF rip"
+  },
+  "ultima-iv": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/ultima-quest-of-the-avatar/5%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Ultima IV: Quest of the Avatar",
+   "artist": "NES NSF rip"
+  },
+  "bards-tale": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/bards-tale-tales-of-the-unknown/1%20-%20Falkentyne%27s%20Fury.mp3",
+   "title": "Falkentyne's Fury",
+   "album": "Bard's Tale",
+   "artist": "NES NSF rip"
+  },
+  "wizardry": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/wizardry-proving-grounds-of-mad-overlord/2%20-%20Castle.mp3",
+   "title": "Castle",
+   "album": "Wizardry: Proving Grounds",
+   "artist": "NES NSF rip"
+  },
+  "sweet-home": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/sweet-home/1%20-%20Ichirou%20and%20Mamiya.mp3",
+   "title": "Ichirou and Mamiya",
+   "album": "Sweet Home",
+   "artist": "NES NSF rip"
+  },
+  "tombs-and-treasure": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/tombs-and-treasure/1%20-%20Title.mp3",
+   "title": "Title",
+   "album": "Tombs & Treasure",
+   "artist": "NES NSF rip"
+  },
+  "might-and-magic": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/might-and-magic-secret-of-the-inner-sanctum/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Might and Magic Book One",
+   "artist": "NES NSF rip"
+  },
+  "legacy-of-the-wizard": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/legacy-of-the-wizard-jp/4%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Legacy of the Wizard",
+   "artist": "NES NSF rip"
+  },
+  "willow": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/willow/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Willow",
+   "artist": "NES NSF rip"
+  },
+  "faxanadu": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/faxanadu/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Faxanadu",
+   "artist": "NES NSF rip"
+  }
+ },
+ "tunes": {
+  "final fantasy": {
+   "file": "final-fantasy.mp3",
+   "title": "Opening Theme"
+  },
+  "dragon warrior": {
+   "file": "dragon-warrior.mp3",
+   "title": "Overworld"
+  },
+  "dragon warrior ii": {
+   "file": "dragon-warrior-ii.mp3",
+   "title": "Overture"
+  },
+  "dragon warrior iii": {
+   "file": "dragon-warrior-iii.mp3",
+   "title": "Track 1"
+  },
+  "dragon warrior iv": {
+   "file": "dragon-warrior-iv.mp3",
+   "title": "Overture"
+  },
+  "pool of radiance": {
+   "file": "pool-of-radiance.mp3",
+   "title": "Track 1"
+  },
+  "destiny of emperor": {
+   "file": "destiny-of-an-emperor.mp3",
+   "title": "Track 5"
+  },
+  "magic of scheherazade": {
+   "file": "magic-of-scheherazade.mp3",
+   "title": "Track 1"
+  },
+  "earthbound beginnings": {
+   "file": "earthbound-beginnings.mp3",
+   "title": "Field 1 ~ Pollyanna"
+  },
+  "crystalis": {
+   "file": "crystalis.mp3",
+   "title": "Fields"
+  },
+  "ultima iii exodus": {
+   "file": "ultima-iii-exodus.mp3",
+   "title": "Track 1"
+  },
+  "ultima iv quest of avatar": {
+   "file": "ultima-iv.mp3",
+   "title": "Overworld"
+  },
+  "bard s tale": {
+   "file": "bards-tale.mp3",
+   "title": "Falkentyne's Fury"
+  },
+  "wizardry proving grounds": {
+   "file": "wizardry.mp3",
+   "title": "Castle"
+  },
+  "sweet home": {
+   "file": "sweet-home.mp3",
+   "title": "Ichirou and Mamiya"
+  },
+  "tombs and treasure": {
+   "file": "tombs-and-treasure.mp3",
+   "title": "Title"
+  },
+  "might and magic book one": {
+   "file": "might-and-magic.mp3",
+   "title": "Track 1"
+  },
+  "legacy of wizard": {
+   "file": "legacy-of-the-wizard.mp3",
+   "title": "Overworld"
+  },
+  "willow": {
+   "file": "willow.mp3",
+   "title": "Track 1"
+  },
+  "faxanadu": {
+   "file": "faxanadu.mp3",
+   "title": "Track 1"
+  }
+ }
+}

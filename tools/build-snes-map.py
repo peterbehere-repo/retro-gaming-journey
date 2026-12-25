@@ -96,6 +96,11 @@ def build(genre):
         if not g["box"] and not g["snap"]:
             print("  WARNING no art:", g["name"])
 
+    # a rebuild replaces the page: put the music wiring (tools/tune-picks/snes-<genre>.json) back
+    if (ROOT / "tools" / "tune-picks" / f"snes-{genre}.json").exists():
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT / "tools" / "add-map-music.py"), f"snes-{genre}"], check=True)
+
 
 if __name__ == "__main__":
     for g in (sys.argv[1:] or ["action"]):

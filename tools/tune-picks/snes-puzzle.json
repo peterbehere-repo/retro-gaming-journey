@@ -1,0 +1,176 @@
+{
+ "clips": {
+  "kirbys-avalanche": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/kirbys-avalanche-[kirbys-ghost-trap]/104%20Stage%20Theme%201.mp3",
+   "title": "Stage Theme 1",
+   "album": "Kirby's Avalanche",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "tetris-and-dr-mario": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/tetris-dr-mario/12%20Fever.mp3",
+   "title": "Fever",
+   "album": "Tetris & Dr. Mario",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "super-puyo-puyo-tsuu-remix": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/super-puyo-puyo-tsuu-remix/07%201st%20Floor.mp3",
+   "title": "1st Floor",
+   "album": "Super Puyo Puyo Tsuu Remix",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "tetris-attack": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/tetris-attack/102a%20Opening%20~%20Main%20Theme.mp3",
+   "title": "Opening ~ Main Theme",
+   "album": "Tetris Attack",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "lemmings": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/lemmings/01%20Title%20Screen.mp3",
+   "title": "Title Screen",
+   "album": "Lemmings",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "lemmings-2-the-tribes": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/lemmings-2-the-tribes/05%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Lemmings 2: The Tribes",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "arkanoid-doh-it-again": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/arkanoid-doh-it-again/09%20The%20Journey%20Continues.mp3",
+   "title": "The Journey Continues",
+   "album": "Arkanoid: Doh It Again",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "super-bomberman-3": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/super-bomberman-3/04%20BGM%201.mp3",
+   "title": "BGM 1",
+   "album": "Super Bomberman 3",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "super-bomberman-4": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/super-bomberman-4/16%20World%201.mp3",
+   "title": "World 1",
+   "album": "Super Bomberman 4",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "pac-attack": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/pac-attack/01%20Title%20Theme.mp3",
+   "title": "Title Theme",
+   "album": "Pac-Attack",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "bust-a-move": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/bust-a-move/02%20Bubble%20Bustin%27.mp3",
+   "title": "Bubble Bustin'",
+   "album": "Bust-A-Move",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "krustys-super-fun-house": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/krustys-super-fun-house/01%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Krusty's Super Fun House",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "pieces": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/pieces/04%20Puzzle%20Music%201.mp3",
+   "title": "Puzzle Music 1",
+   "album": "Pieces",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "super-solitaire": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/super-solitaire/01%20Funky.mp3",
+   "title": "Funky",
+   "album": "Super Solitaire",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "zoop": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/zoop/01%20Main%20Theme.mp3",
+   "title": "Main Theme",
+   "album": "Zoop",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "yoshis-cookie": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/yoshis-cookie/02%20Yoshi%27s%20Cookie.mp3",
+   "title": "Yoshi's Cookie",
+   "album": "Yoshi's Cookie",
+   "artist": "Super Nintendo SPC rip"
+  },
+  "on-the-ball": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-snes-spc/on-the-ball/05%20Turn%20and%20Try.mp3",
+   "title": "Turn and Try",
+   "album": "On the Ball",
+   "artist": "Super Nintendo SPC rip"
+  }
+ },
+ "tunes": {
+  "kirby s avalanche": {
+   "file": "kirbys-avalanche.mp3",
+   "title": "Stage Theme 1"
+  },
+  "tetris and dr mario": {
+   "file": "tetris-and-dr-mario.mp3",
+   "title": "Fever"
+  },
+  "super puyo puyo tsuu remix": {
+   "file": "super-puyo-puyo-tsuu-remix.mp3",
+   "title": "1st Floor"
+  },
+  "tetris attack": {
+   "file": "tetris-attack.mp3",
+   "title": "Opening ~ Main Theme"
+  },
+  "lemmings": {
+   "file": "lemmings.mp3",
+   "title": "Title Screen"
+  },
+  "lemmings 2 tribes": {
+   "file": "lemmings-2-the-tribes.mp3",
+   "title": "Main Theme"
+  },
+  "arkanoid doh it again": {
+   "file": "arkanoid-doh-it-again.mp3",
+   "title": "The Journey Continues"
+  },
+  "super bomberman 3": {
+   "file": "super-bomberman-3.mp3",
+   "title": "BGM 1"
+  },
+  "super bomberman 4": {
+   "file": "super-bomberman-4.mp3",
+   "title": "World 1"
+  },
+  "pac attack": {
+   "file": "pac-attack.mp3",
+   "title": "Title Theme"
+  },
+  "bust move": {
+   "file": "bust-a-move.mp3",
+   "title": "Bubble Bustin'"
+  },
+  "krusty s super fun house": {
+   "file": "krustys-super-fun-house.mp3",
+   "title": "Main Theme"
+  },
+  "pieces": {
+   "file": "pieces.mp3",
+   "title": "Puzzle Music 1"
+  },
+  "super solitaire": {
+   "file": "super-solitaire.mp3",
+   "title": "Funky"
+  },
+  "zoop": {
+   "file": "zoop.mp3",
+   "title": "Main Theme"
+  },
+  "yoshi s cookie": {
+   "file": "yoshis-cookie.mp3",
+   "title": "Yoshi's Cookie"
+  },
+  "on ball": {
+   "file": "on-the-ball.mp3",
+   "title": "Turn and Try"
+  }
+ }
+}

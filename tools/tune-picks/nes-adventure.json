@@ -1,0 +1,206 @@
+{
+ "clips": {
+  "xexyz": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/xexyz/2%20-%20Area%20Music%20%28Outside%29.mp3",
+   "title": "Area Music (Outside)",
+   "album": "Xexyz",
+   "artist": "NES NSF rip"
+  },
+  "blaster-master": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/blaster-master/2%20-%20Area%201.mp3",
+   "title": "Area 1",
+   "album": "Blaster Master",
+   "artist": "NES NSF rip"
+  },
+  "the-goonies-ii": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/goonies-ii-the/1%20-%20Good%20Enough%20-%20Main%20Theme.mp3",
+   "title": "Good Enough (Main Theme)",
+   "album": "The Goonies II",
+   "artist": "NES NSF rip"
+  },
+  "rygar": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/rygar/2%20-%20Mountain.mp3",
+   "title": "Gran Mountain",
+   "album": "Rygar",
+   "artist": "NES NSF rip"
+  },
+  "castlevania-ii-simons-quest": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/castlevania-2-simons-quest/2%20-%20Bloody%20Tears%20%28Street%20-%20Day%20time%20BGM%29.mp3",
+   "title": "Bloody Tears",
+   "album": "Castlevania II: Simon's Quest",
+   "artist": "NES NSF rip"
+  },
+  "zelda-ii-adventure-of-link": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/zelda-ii-the-adventure-of-link/2%20-%20Overworld%20BGM.mp3",
+   "title": "Overworld BGM",
+   "album": "Zelda II: The Adventure of Link",
+   "artist": "NES NSF rip"
+  },
+  "startropics": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/startropics/2%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "StarTropics",
+   "artist": "NES NSF rip"
+  },
+  "maniac-mansion": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/maniac-mansion-1990/1%20-%20Opening%20Theme.mp3",
+   "title": "Opening Theme",
+   "album": "Maniac Mansion",
+   "artist": "NES NSF rip"
+  },
+  "the-goonies": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/goonies-the/1%20-%20Good%20Enough%20Main%20Theme.mp3",
+   "title": "Good Enough (Main Theme)",
+   "album": "The Goonies",
+   "artist": "NES NSF rip"
+  },
+  "monster-party": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/monster-party/4%20-%20Entrance%20to%20the%20Dark%20World%20%28Round%201%20A%29.mp3",
+   "title": "Entrance to the Dark World",
+   "album": "Monster Party",
+   "artist": "NES NSF rip"
+  },
+  "battle-of-olympus": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/battle-of-olympus/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Battle of Olympus",
+   "artist": "NES NSF rip"
+  },
+  "willow": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/willow/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Willow",
+   "artist": "NES NSF rip"
+  },
+  "legend-of-zelda": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/legend-of-zelda-the/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "The Legend of Zelda",
+   "artist": "NES NSF rip"
+  },
+  "clash-at-demonhead": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/clash-at-demonhead/4%20-%20Route%20Music.mp3",
+   "title": "Route Music",
+   "album": "Clash at Demonhead",
+   "artist": "NES NSF rip"
+  },
+  "legacy-of-the-wizard": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/legacy-of-the-wizard-jp/4%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Legacy of the Wizard",
+   "artist": "NES NSF rip"
+  },
+  "kid-icarus": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/kid-icarus-nintendo/3%20-%20Overworld.mp3",
+   "title": "Overworld",
+   "album": "Kid Icarus",
+   "artist": "NES NSF rip"
+  },
+  "faxanadu": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/faxanadu/1%20-%20Track%201.mp3",
+   "title": "Track 1",
+   "album": "Faxanadu",
+   "artist": "NES NSF rip"
+  },
+  "crystalis": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/crystalis/6%20-%20Fields.mp3",
+   "title": "Fields",
+   "album": "Crystalis",
+   "artist": "NES NSF rip"
+  },
+  "metroid": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/metroid-1986/3%20-%20Brinstar.mp3",
+   "title": "Brinstar",
+   "album": "Metroid",
+   "artist": "NES NSF rip"
+  },
+  "tombs-and-treasure": {
+   "url": "https://fi.zophar.net/soundfiles/nintendo-nes-nsf/tombs-and-treasure/1%20-%20Title.mp3",
+   "title": "Title",
+   "album": "Tombs & Treasure",
+   "artist": "NES NSF rip"
+  }
+ },
+ "tunes": {
+  "xexyz": {
+   "file": "xexyz.mp3",
+   "title": "Area Music"
+  },
+  "blaster master": {
+   "file": "blaster-master.mp3",
+   "title": "Area 1"
+  },
+  "goonies ii": {
+   "file": "the-goonies-ii.mp3",
+   "title": "Good Enough - Main Theme"
+  },
+  "rygar": {
+   "file": "rygar.mp3",
+   "title": "Mountain"
+  },
+  "castlevania ii simon s quest": {
+   "file": "castlevania-ii-simons-quest.mp3",
+   "title": "Bloody Tears"
+  },
+  "zelda ii adventure of link": {
+   "file": "zelda-ii-adventure-of-link.mp3",
+   "title": "Overworld BGM"
+  },
+  "startropics": {
+   "file": "startropics.mp3",
+   "title": "Overworld"
+  },
+  "maniac mansion": {
+   "file": "maniac-mansion.mp3",
+   "title": "Opening Theme"
+  },
+  "goonies": {
+   "file": "the-goonies.mp3",
+   "title": "\"Good Enough\" Main Theme"
+  },
+  "monster party": {
+   "file": "monster-party.mp3",
+   "title": "Entrance to the Dark World"
+  },
+  "battle of olympus": {
+   "file": "battle-of-olympus.mp3",
+   "title": "Track 1"
+  },
+  "willow": {
+   "file": "willow.mp3",
+   "title": "Track 1"
+  },
+  "legend of zelda": {
+   "file": "legend-of-zelda.mp3",
+   "title": "Overworld BGM"
+  },
+  "clash at demonhead": {
+   "file": "clash-at-demonhead.mp3",
+   "title": "Route Music"
+  },
+  "legacy of wizard": {
+   "file": "legacy-of-the-wizard.mp3",
+   "title": "Overworld"
+  },
+  "kid icarus": {
+   "file": "kid-icarus.mp3",
+   "title": "Overworld"
+  },
+  "faxanadu": {
+   "file": "faxanadu.mp3",
+   "title": "Track 1"
+  },
+  "crystalis": {
+   "file": "crystalis.mp3",
+   "title": "Fields"
+  },
+  "metroid": {
+   "file": "metroid.mp3",
+   "title": "Brinstar"
+  },
+  "tombs and treasure": {
+   "file": "tombs-and-treasure.mp3",
+   "title": "Title"
+  }
+ }
+}
