@@ -291,7 +291,7 @@ let popPushed = false, popSelfBack = false;
 function popOpen(){ return pop.classList.contains("open"); }
 function hidePop(fromHistory){
   const was = popOpen();
-  if(was){ pop.classList.remove("open"); stopTune(); }
+  if(was){ pop.classList.remove("open"); stopTune(); wakeAll(); }
   if(popPushed){
     popPushed = false;
     // Tap or Escape: give the entry back. The traversal it starts is ours, not the user's Back,
@@ -414,7 +414,8 @@ function setSound(on){
    the map is alive when you arrive. The moment you point at a stop (or tap it),
    the others hold their own first frame and only the stop you are looking at
    walks: twenty characters marching at once is a crowd, not a world. Closing a
-   card or pressing Escape rests them all. */
+   card (tap, Escape or the phone's Back) puts the map back the way it arrived:
+   every sprite walking again. */
 const stillP = new Map();
 function stillOf(src){
   if(stillP.has(src)) return stillP.get(src);
@@ -481,7 +482,7 @@ window.addEventListener("storage", e=>{
   if(e.key && e.key.indexOf("rgj-ach-earned-v1")===0 || e.key==="rgj-ach-v1"){ drawNodes();
     if(currentGame && pop.classList.contains("open")) openCard(currentGame); }
 });
-pop.addEventListener("click", ()=>{ if(hidePop(false)) restAll(); });
+pop.addEventListener("click", ()=>{ hidePop(false); });
 card.addEventListener("click", e=>{
   const tb = e.target.closest(".tune");
   if(tb){ e.stopPropagation(); setSound(!soundOn()); return; }
@@ -493,7 +494,7 @@ card.addEventListener("click", e=>{
 const sndBtn = document.getElementById("sndbtn");
 if(sndBtn) sndBtn.addEventListener("click", e=>{ e.stopPropagation(); setSound(!soundOn()); });
 paintSound();
-document.addEventListener("keydown", e=>{ if(e.key==="Escape" && hidePop(false)) restAll(); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") hidePop(false); });
 
 // ---------- zoom & pan ----------
 const vp = document.getElementById("viewport"), inner = document.getElementById("inner"), zl = document.getElementById("zl");
