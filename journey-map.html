@@ -113,6 +113,17 @@ image.sprite { image-rendering: pixelated; }
 .arttog button[disabled] { opacity:.35; cursor:default; }
 .artnote { font-size:.6rem; color:var(--muted); letter-spacing:.02em; }
 
+/* the tune pill on the card: names the track, tap to mute / unmute */
+.pop-card .tune { display:inline-flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:.3rem;
+                  max-width:100%; font:inherit; font-size:.7rem; line-height:1.3; padding:.28rem .7rem; margin:0 0 .5rem;
+                  color:var(--gold); background:#0d1126; border:1px solid var(--gold); border-radius:999px; cursor:pointer; }
+.pop-card .tune:hover { background:#1c2250; }
+.pop-card .tune.off { color:var(--muted); border-color:#2a3057; }
+.pop-card .tune .tunemuted { font-size:.62rem; letter-spacing:.04em; }
+/* the note in the zoom bar: mutes the music without opening a card */
+.zoombar button#sndbtn { min-width:0; padding:.3rem .55rem; }
+.zoombar button#sndbtn[aria-pressed="false"] { color:var(--muted); border-color:#2a3057; text-decoration:line-through; }
+
 </style></head><body>
 <div class="map-wrap" id="viewport"><div class="jm-legend">
   <span>&#9679; gold ring = fully completed</span>
@@ -122,6 +133,7 @@ image.sprite { image-rendering: pixelated; }
 </div>
 <div class="zoombar">
   <button id="zin" title="zoom in">+</button><button id="zout" title="zoom out">&minus;</button>
+  <button id="sndbtn" title="Mute the music" aria-pressed="true">&#9834;</button>
   <select id="ptsel" title="jump to a path point"></select>
 </div><div class="zoomlabel" id="zl"></div><div class="map-inner" id="inner">
   <img class="world" id="world" alt="worldmap"/>
@@ -279,7 +291,7 @@ let popPushed = false, popSelfBack = false;
 function popOpen(){ return pop.classList.contains("open"); }
 function hidePop(fromHistory){
   const was = popOpen();
-  if(was) pop.classList.remove("open");
+  if(was){ pop.classList.remove("open"); stopTune(); }
   if(popPushed){
     popPushed = false;
     // Tap or Escape: give the entry back. The traversal it starts is ours, not the user's Back,
@@ -305,6 +317,7 @@ function openCard(g){
   card.innerHTML = `<div class="pc-body"><div class="pc-art"><img id="pcImg" data-gi="${DATA.games.indexOf(g)}" src="${artSrc(g)}"/>${artTog(g)}</div><div class="pc-info">
     <div class="pname">${esc(g.name)}</div>
     <div class="pnum">Path point ${DATA.games.indexOf(g)+1} of ${DATA.games.length} &middot; NES &middot; Action</div>
+    ${tuneHTML(g)}
     <div class="bigstars">${[0,1,2].map(k=>k<got?"&#9733;":"&#9734;").join("")}</div>
     ${a
       ? a.picks.map(p=>`<div class="tier ${p.earned?'earned':'locked'}">${p.earned?'&#9733;':'&#9734;'} <b>${esc(p.tier)}</b> &mdash; ${esc(p.title)}${p.desc?`<div class="tier-desc">${esc(p.desc)}</div>`:''}</div>`).join("")
@@ -314,6 +327,87 @@ function openCard(g){
         : `<div class="tier locked">&#9734; <b>No RetroAchievements set</b><div class="tier-desc">RetroAchievements has no set for this title, so there is nothing to unlock at this point.</div></div>`}
     <div class="hint">click anywhere to close</div></div></div>`;
   showPop();
+  playTune(g);
+}
+/* ---- music: one notable tune per game, played when its path point is opened ----
+   Each clip is 40 s cut from the start of the game's NSF rip on Zophar's Domain
+   (faded out); the files sit in assets/audio/nes-action/. One Audio element is reused.
+   Nothing plays on load — opening a card is the gesture the browser needs — and
+   closing the card stops the tune. The sound switch (the pill on the card, or the ♪
+   in the zoom bar) is remembered per browser. */
+const TUNE_DIR = "assets/audio/nes-action/";
+const TUNES = {
+  "contra":             {file:"contra.mp3",             title:"Jungle & Hangar (Stages 1 & 7)"},
+  "ikari warriors":     {file:"ikari-warriors.mp3",     title:"Theme of Ikari (area theme)"},
+  "super mario bros 3": {file:"super-mario-bros-3.mp3", title:"Overworld 1"},
+  "strider":            {file:"strider.mp3",            title:"Strider Hiryu Opening Theme"},
+  "mega man 2":         {file:"mega-man-2.mp3",         title:"Dr. Wily's Castle"},
+  "ninja gaiden":       {file:"ninja-gaiden.mp3",       title:"Pushing Onward (Stage 1-1)"},
+  "castlevania iii":    {file:"castlevania-iii.mp3",    title:"Beginning (Block 1)"},
+  "section z":          {file:"section-z.mp3",          title:"Area 1"},
+  "double dragon ii":   {file:"double-dragon-ii.mp3",   title:"Mission 1 — Into the Turf"},
+  "life force":         {file:"life-force.mp3",         title:"Stage 1 — Life Force"},
+  "gradius":            {file:"gradius.mp3",            title:"Stage 1 — Mountains"},
+  "duck tales":         {file:"duck-tales.mp3",         title:"Moon Surface (The Moon)"},
+  "river city ransom":  {file:"river-city-ransom.mp3",  title:"Running Around"},
+  "blaster master":     {file:"blaster-master.mp3",     title:"Area 1"},
+  "bubble bobble":      {file:"bubble-bobble.mp3",      title:"The Quest Begins…"},
+  "rygar":              {file:"rygar.mp3",              title:"Gran Mountain"},
+  "bionic commando":    {file:"bionic-commando.mp3",    title:"Enemy Base Theme"},
+  "jackal":             {file:"jackal.mp3",             title:"Stage 1"},
+  "skate or die":       {file:"skate-or-die.mp3",       title:"Title Screen"},
+  "punch out":          {file:"punch-out.mp3",          title:"Main Theme"}
+};
+const SOUND_KEY = "rgj-map-sound";
+let soundMem = null;
+function soundOn(){
+  if(soundMem !== null) return soundMem;
+  try{ soundMem = localStorage.getItem(SOUND_KEY) !== "off"; }catch(e){ soundMem = true; }
+  return soundMem;
+}
+const tuneEl = new Audio();
+tuneEl.preload = "none";
+let tuneFile = "";
+function tuneFor(g){ return g ? (TUNES[normT(g.name)] || null) : null; }
+function stopTune(){
+  if(!tuneEl.paused){ try{ tuneEl.pause(); }catch(e){} }
+  try{ tuneEl.currentTime = 0; }catch(e){}
+}
+function playTune(g){
+  const t = tuneFor(g);
+  if(!t || !soundOn()) return;
+  if(tuneFile !== t.file){ tuneFile = t.file; tuneEl.src = TUNE_DIR + t.file; }
+  else if(!tuneEl.paused) return;                    // that tune is already playing
+  try{ const p = tuneEl.play(); if(p && p.catch) p.catch(()=>{}); }catch(e){}
+}
+function tuneHTML(g){
+  const t = tuneFor(g);
+  if(!t) return "";
+  const on = soundOn();
+  return `<button type="button" class="tune${on ? "" : " off"}" id="tuneBtn" aria-pressed="${on}"`
+    + ` title="${on ? "Mute the music" : "Play the music"}">&#9834; ${esc(t.title)}`
+    + (on ? "" : ` <span class="tunemuted">muted</span>`) + `</button>`;
+}
+function paintSound(){
+  const on = soundOn();
+  const b = document.getElementById("tuneBtn");
+  if(b && currentGame){
+    const t = tuneFor(currentGame);
+    if(t){
+      b.classList.toggle("off", !on);
+      b.setAttribute("aria-pressed", String(on));
+      b.title = on ? "Mute the music" : "Play the music";
+      b.innerHTML = `&#9834; ${esc(t.title)}` + (on ? "" : ` <span class="tunemuted">muted</span>`);
+    }
+  }
+  const s = document.getElementById("sndbtn");
+  if(s){ s.setAttribute("aria-pressed", String(on)); s.title = on ? "Mute the music" : "Play the music"; }
+}
+function setSound(on){
+  soundMem = on;
+  try{ localStorage.setItem(SOUND_KEY, on ? "on" : "off"); }catch(e){}
+  paintSound();
+  if(on) playTune(currentGame); else stopTune();
 }
 /* ---- sprites walk on load, then one stop at a time ----
    Every earned sprite is a looping walk-cycle GIF. On page load they all walk, so
@@ -389,11 +483,16 @@ window.addEventListener("storage", e=>{
 });
 pop.addEventListener("click", ()=>{ if(hidePop(false)) restAll(); });
 card.addEventListener("click", e=>{
+  const tb = e.target.closest(".tune");
+  if(tb){ e.stopPropagation(); setSound(!soundOn()); return; }
   const b = e.target.closest(".arttog button");
   if(!b || b.disabled) return;
   e.stopPropagation();
   setArtMode(b.dataset.art);
 });
+const sndBtn = document.getElementById("sndbtn");
+if(sndBtn) sndBtn.addEventListener("click", e=>{ e.stopPropagation(); setSound(!soundOn()); });
+paintSound();
 document.addEventListener("keydown", e=>{ if(e.key==="Escape" && hidePop(false)) restAll(); });
 
 // ---------- zoom & pan ----------

@@ -26,5 +26,5 @@ window.MAP_VERSIONS = {
  "journey-map-tg16-rpg.html": "db3216ee02",
  "journey-map-tg16-vn.html": "597c9f5bda",
  "journey-map-vn.html": "216e6d6572",
- "journey-map.html": "1219783023"
+ "journey-map.html": "d39f38582f"
 };
