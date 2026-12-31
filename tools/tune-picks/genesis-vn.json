@@ -181,6 +181,10 @@
   "gargoyles": {
    "file": "gargoyles.mp3",
    "title": "Siege of the Rookery"
+  },
+  "scooby doo mystery": {
+   "file": "scooby-doo-mystery.mp3",
+   "title": "Scooby Doo Theme (Title, Main Menu)"
   }
  }
 }

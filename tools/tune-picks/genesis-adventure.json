@@ -161,6 +161,10 @@
   "x men 2 clone wars": {
    "file": "x-men-2-clone-wars.mp3",
    "title": "Opening Level"
+  },
+  "lost world jurassic park": {
+   "file": "the-lost-world-jurassic-park.mp3",
+   "title": "Title Screen"
   }
  }
 }

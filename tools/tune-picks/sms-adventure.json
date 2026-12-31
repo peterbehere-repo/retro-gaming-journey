@@ -181,6 +181,14 @@
   "star wars": {
    "file": "star-wars.mp3",
    "title": "Title Screen"
+  },
+  "streets of rage": {
+   "file": "streets-of-rage.mp3",
+   "title": "The Streets of Rage"
+  },
+  "lion king": {
+   "file": "the-lion-king.mp3",
+   "title": "Title Screen (The Circle of Life)"
   }
  }
 }

@@ -131,6 +131,34 @@
   "lemmings": {
    "file": "lemmings.mp3",
    "title": "Levels 2 & 19"
+  },
+  "shanghai": {
+   "file": "shanghai.mp3",
+   "title": "Title Screen"
+  },
+  "trivial pursuit": {
+   "file": "trivial-pursuit.mp3",
+   "title": "Title Screen"
+  },
+  "baku baku animal": {
+   "file": "baku-baku-animal.mp3",
+   "title": "BGM 1 (Dreaming Princess (Cute Pets))"
+  },
+  "fire and ice": {
+   "file": "fire-and-ice.mp3",
+   "title": "Title Screen"
+  },
+  "pac mania": {
+   "file": "pac-mania.mp3",
+   "title": "Pac-Man's Park"
+  },
+  "klax": {
+   "file": "klax.mp3",
+   "title": "Main Theme"
+  },
+  "sonic spinball": {
+   "file": "sonic-spinball.mp3",
+   "title": "Toxic Pools"
   }
  }
 }

@@ -171,6 +171,10 @@
   "dune ii battle for arrakis": {
    "file": "dune-ii-the-battle-for-arrakis.mp3",
    "title": "Opening"
+  },
+  "paperboy": {
+   "file": "paperboy.mp3",
+   "title": "Paper Route"
   }
  }
 }
